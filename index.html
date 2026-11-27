@@ -2465,7 +2465,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 <a href="#speakers">Speakers</a>
 <a href="#themes">Three halls</a>
 <a href="#experience">Festival experience</a>
-<a href="#venue">Venue</a>
+<a href="#about-pov">About</a>
 </div>
 </div>
 </nav>
@@ -2680,7 +2680,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
   </div>
   <div class="experience-bullets-compact" aria-label="Festival experience highlights">
     <p><span class="experience-star star-blue">✳</span> Bells ring after every lecture <span class="experience-star star-pink">✳</span> The food court is called the <strong>Canteen</strong>.</p>
-    <p><span class="experience-star star-green">✳</span> <span class="labs-line">Labs are where deep-tech startups &amp; tinkerers showcase their work.</span><br/><span class="experience-star star-blue">✳</span> <span class="cooler-line">Alongside the water cooler, we have the <strong>beer cooler</strong>.</span></p>
+    <p><span class="experience-star star-green">✳</span> <span class="labs-line"><strong>Lab</strong> is where deep-tech startups and tinkerers showcase their work.</span><br/><span class="experience-star star-blue">✳</span> <span class="cooler-line">Alongside the water cooler, we have the <strong>beer cooler</strong>.</span></p>
   </div>
   <div class="experience-slider" aria-label="Festival experience gallery">
   <div class="experience-slides">
@@ -2822,7 +2822,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 <div class="section-label"><span>Curated by <a class="pov-link" href="https://pintofview.club" rel="noopener noreferrer" target="_blank">Pint of View</a><span class="pov-tm">™</span></span><br/><span>India's largest lecture community</span></div>
 </div>
 </section>
-<section class="about-pov">
+<section class="about-pov" id="about-pov">
 <div class="wrap about-pov-inner">
 <div class="section-label">About Pint of View™</div>
 <h2 class="headline">From packed lecture halls <span class="white-phrase">to a festival of ideas.</span></h2>
@@ -3189,5 +3189,70 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
     letter-spacing:.11em!important;
     text-align:center!important;
   }
+}
+</style>
+
+<style id="mobile-nav-partners-lab-v27">
+@media(max-width:700px){
+  /* Keep all four navigation links in one centered row. */
+  nav .navin{justify-content:center!important}
+  nav .navlinks{
+    width:100%!important;
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    justify-content:center!important;
+    align-items:center!important;
+    gap:clamp(8px,2.2vw,15px)!important;
+    text-align:center!important;
+  }
+  nav .navlinks a{
+    display:inline-block!important;
+    white-space:nowrap!important;
+    font-size:clamp(8px,2.45vw,10px)!important;
+    letter-spacing:.06em!important;
+    text-align:center!important;
+  }
+
+  /* Push partner marks lower so Geist is less prominent in the first view. */
+  .festival-partners{
+    padding-top:34px!important;
+    margin-top:24px!important;
+  }
+  .festival-partners .partner-logos{
+    margin-top:10px!important;
+  }
+
+  /* Keep Lab bold and the requested line compact. */
+  .experience .experience-bullets-compact .labs-line strong{
+    font-weight:800!important;
+  }
+}
+</style>
+
+<style id="academic-manifesto-mobile-v28">
+@media(max-width:600px){
+  .only-lectures h2 em{
+    font-size:1.1em!important;
+    line-height:1.05!important;
+    max-width:100%!important;
+    letter-spacing:-.055em!important;
+    margin-top:6px!important;
+  }
+}
+</style>
+
+<style id="carousel-arrow-centering-v29">
+/* Centre arrow glyphs precisely inside both circular carousel controls. */
+.carousel-btn,
+.experience-prev,
+.experience-next{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:0!important;
+  line-height:1!important;
+  text-align:center!important;
+  vertical-align:middle!important;
 }
 </style>
