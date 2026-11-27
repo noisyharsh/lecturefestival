@@ -2680,7 +2680,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
   </div>
   <div class="experience-bullets-compact" aria-label="Festival experience highlights">
     <p><span class="experience-star star-blue">✳</span> Bells ring after every lecture <span class="experience-star star-pink">✳</span> The food court is called the <strong>Canteen</strong>.</p>
-    <p><span class="experience-star star-green">✳</span> The <strong>Labs</strong> are where deep-tech startups and tinkerers showcase their work <span class="experience-star star-blue">✳</span> Alongside the water cooler, we have the <strong>beer cooler</strong>.</p>
+    <p><span class="experience-star star-green">✳</span> <span class="labs-line">Labs are where deep-tech startups &amp; tinkerers showcase their work.</span><br/><span class="experience-star star-blue">✳</span> <span class="cooler-line">Alongside the water cooler, we have the <strong>beer cooler</strong>.</span></p>
   </div>
   <div class="experience-slider" aria-label="Festival experience gallery">
   <div class="experience-slides">
@@ -2817,9 +2817,9 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 </div>
 </div>
 </section>
-<section>
+<section class="festival-credit">
 <div class="wrap">
-<div class="section-label">Curated by <a class="pov-link" href="https://pintofview.club" rel="noopener noreferrer" target="_blank">Pint of View</a><span class="pov-tm">™</span>—India's largest lecture community</div>
+<div class="section-label"><span>Curated by <a class="pov-link" href="https://pintofview.club" rel="noopener noreferrer" target="_blank">Pint of View</a><span class="pov-tm">™</span></span><br/><span>India's largest lecture community</span></div>
 </div>
 </section>
 <section class="about-pov">
@@ -3142,4 +3142,52 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 .experience .experience-star.star-blue{color:#09B2E4!important}
 .experience .experience-star.star-pink{color:#FF538F!important}
 .experience .experience-star.star-green{color:#25AC06!important}
+</style>
+
+<style id="mobile-spacing-refinements-v26">
+@media(max-width:700px){
+  /* Keep the hero headline to two deliberate lines with comfortable side margins. */
+  .hero .wrap{padding-left:16px!important;padding-right:16px!important}
+  .hero h1{
+    width:100%!important;
+    max-width:100%!important;
+    padding:0 2px!important;
+    font-size:clamp(25px,6.15vw,30px)!important;
+    line-height:1.08!important;
+    letter-spacing:-.025em!important;
+    overflow-wrap:normal!important;
+    word-break:normal!important;
+  }
+  .hero-tagline-first{white-space:normal!important}
+  .hero .sub{margin-top:10px!important}
+
+  /* Compact, legible highlights. Keep the Labs description on one line. */
+  .experience .experience-bullets-compact{
+    padding:0 10px!important;
+    margin-top:7px!important;
+    margin-bottom:13px!important;
+    gap:5px!important;
+  }
+  .experience .experience-bullets-compact p{
+    font-size:10.5px!important;
+    line-height:1.45!important;
+  }
+  .experience .experience-bullets-compact .labs-line{
+    white-space:nowrap!important;
+    font-size:9.7px!important;
+    letter-spacing:-.015em!important;
+  }
+  .experience .experience-bullets-compact .cooler-line{
+    white-space:nowrap!important;
+    font-size:10px!important;
+  }
+
+  /* Two-line footer credit, with breathing room between the lines. */
+  .festival-credit .section-label{
+    font-size:12px!important;
+    line-height:1.8!important;
+    letter-spacing:.11em!important;
+    text-align:center!important;
+  }
+}
 </style>
