@@ -3256,3 +3256,48 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
   vertical-align:middle!important;
 }
 </style>
+
+<style id="nav-asterisk-separators-v30">
+/* Brand-colour asterisks separate the four primary navigation links. */
+nav .navlinks a{
+  display:inline-flex!important;
+  align-items:center!important;
+  white-space:nowrap!important;
+}
+nav .navlinks a:not(:last-child)::after{
+  content:"✳";
+  display:inline-block;
+  margin-left:clamp(10px,1.6vw,20px);
+  font-size:.95em;
+  line-height:1;
+  color:#FF538F;
+}
+nav .navlinks a:nth-child(2)::after{color:#09B2E4}
+nav .navlinks a:nth-child(3)::after{color:#25AC06}
+@media(max-width:700px){
+  nav .navlinks{
+    gap:0!important;
+    justify-content:center!important;
+    width:100%!important;
+  }
+  nav .navlinks a{
+    font-size:clamp(8px,2.35vw,10px)!important;
+    padding:7px 0!important;
+  }
+  nav .navlinks a:not(:last-child)::after{
+    margin-left:clamp(7px,2vw,12px)!important;
+    margin-right:clamp(7px,2vw,12px)!important;
+    font-size:1em!important;
+  }
+}
+</style>
+
+<style id="nav-asterisk-mobile-only-v31">
+/* Desktop navigation remains clean; asterisk separators are mobile-only. */
+@media(min-width:701px){
+  nav .navlinks a:not(:last-child)::after{
+    content:none!important;
+    display:none!important;
+  }
+}
+</style>
