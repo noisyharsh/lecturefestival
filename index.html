@@ -2564,6 +2564,18 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
     },
     {
       "@type": "CreativeWork",
+      "name": "Fusion Energy in a Bottle",
+      "description": "How magnetic fields could make confining fusion energy possible on Earth",
+      "creator": {
+        "@type": "Person",
+        "name": "Amitava Bhattacharjee"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
       "name": "A Brief History of the Electric Guitar",
       "description": "Chronicling the 100 years of innovation",
       "creator": {
@@ -2928,7 +2940,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 .timetable-section>.wrap{width:100%;max-width:none;margin:0;padding:0}
 .timetable-heading{text-align:center;margin:0 auto 34px;padding:0 24px}
 .timetable-heading .headline{margin:0 0 10px;color:#F9EFDC}
-.timetable-heading p{font-family:'Epilogue',Arial,sans-serif;margin:0;font-size:clamp(15px,1.5vw,19px);color:#F9EFDC}
+.timetable-heading p{font-family:'Epilogue',Arial,sans-serif;margin:0 auto;font-size:clamp(13px,1.2vw,16px);line-height:1.35;max-width:900px;color:#F9EFDC}
 .timetable-carousel-wrap{position:relative;width:100%;max-width:none;margin:0;padding:0 25px 25px;box-sizing:border-box}
 .timetable-carousel{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:0;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:0}
 .timetable-carousel::-webkit-scrollbar{display:none}
@@ -3112,12 +3124,13 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 <div aria-label="Festival speakers" class="speakers-grid">
 <article class="speaker-card" data-subjects="political-science" data-hall="people"><img alt="Zoya Hasan speaker announcement" loading="lazy" src="assets/zoya-hasan.png"/></article>
 <article class="speaker-card" data-subjects="ai" data-hall="things"><img alt="Paras Chopra speaker announcement" loading="lazy" src="assets/paras-chopra.png"/></article>
-<article class="speaker-card" data-subjects="ecology sociology anthropology" data-hall="planet"><img alt="Amita Baviskar speaker announcement" loading="lazy" src="assets/k-sridhar.png"/></article>
+<article class="speaker-card" data-subjects="ecology sociology anthropology physics" data-hall="planet"><img alt="Amita Baviskar speaker announcement" loading="lazy" src="assets/k-sridhar.png"/></article>
+<article class="speaker-card" data-subjects="physics plasma-physics" data-hall="things"><img alt="Amitava Bhattacharjee speaker announcement" loading="lazy" src="assets/amitava-bhattacharjee.webp"/></article>
 <article class="speaker-card" data-subjects="data" data-hall="people"><img alt="Rukmini S. speaker announcement" loading="lazy" src="assets/rukmini-s.png"/></article>
 <article class="speaker-card" data-subjects="biology chemistry history-of-science" data-hall="planet"><img alt="Shashi Thutupalli speaker announcement" loading="lazy" src="assets/shashi-thutupalli.png"/></article>
 <article class="speaker-card" data-subjects="space" data-hall="things"><img alt="Nimisha Mittal speaker announcement" loading="lazy" src="assets/nimisha-mittal.jpg"/></article>
 <article class="speaker-card" data-subjects="music history" data-hall="people"><img alt="Bruce Lee Mani speaker announcement" loading="lazy" src="assets/bruce-lee-mani.png"/></article>
-<article class="speaker-card" data-subjects="physics" data-hall="things"><img alt="Parameswaran Ajith speaker announcement" loading="lazy" src="assets/parameswaran-ajith.png"/></article>
+
 <article class="speaker-card" data-subjects="ecology wildlife" data-hall="planet"><img alt="Maria Thaker speaker announcement" loading="lazy" src="assets/maria-thakker.png"/></article>
 <article class="speaker-card" data-subjects="sociology gender-studies" data-hall="people"><img alt="Gita Chadha speaker announcement" loading="lazy" src="assets/gita-chadha.png"/></article>
 <article class="speaker-card" data-subjects="ai neuroscience biology" data-hall="things"><img alt="Sarthak Chandra speaker announcement" loading="lazy" src="assets/sarthak-chandra.png"/></article>
@@ -3145,10 +3158,11 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 <article class="speaker-card" data-subjects="data films" data-hall="people"><img alt="Surbhi Bhatia speaker announcement" loading="lazy" src="assets/surbhi-bhatia.png"/></article>
 <article class="speaker-card" data-subjects="design" data-hall="people"><img alt="Kaustubh Khare speaker announcement" loading="lazy" src="assets/kaustubh-khare.png"/></article>
 <article class="speaker-card" data-subjects="history" data-hall="people"><img alt="T. R. Raghunandan speaker announcement" loading="lazy" src="assets/t-r-raghunandan.png"/></article>
-<div class="speaker-teaser" aria-label="35/36 done. Last speaker announcement on 10 December." hidden>
+<article class="speaker-card" data-subjects="physics" data-hall="things"><img alt="Parameswaran Ajith speaker announcement" loading="lazy" src="assets/parameswaran-ajith.png"/></article>
+<div class="speaker-teaser" aria-label="36/36 done. Check the time-table to catch your favourite talk." hidden>
   <div class="teaser-copy">
-    <strong>35/36 done.</strong>
-    <p>The last speaker to be announced on 10th Dec.</p>
+    <strong>36/36 done!</strong>
+    <p>Check the time-table to catch your favourite talk.</p>
   </div>
 </div>
 </div>
@@ -3165,7 +3179,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
   <div class="wrap">
     <div class="section-head timetable-heading">
       <h2 class="headline" id="time-table-title">Time-table</h2>
-      <p>Yes, back to back lectures just like the school-days!</p>
+      <p><em>Each talk has one hour of lecture, followed by an hour of discussion. Use the discussion hour to explore talks in other halls.</em></p>
     </div>
     <div class="timetable-carousel-wrap">
       <button class="timetable-arrow timetable-prev" type="button" aria-label="Previous timetable" data-timetable-prev>←</button>
@@ -3474,41 +3488,59 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 </script>
 <script id="speaker-subject-filter-script">
 (function(){
+ const grid=document.querySelector('.speakers-grid');
+ if(!grid) return;
  const subjectButtons=[...document.querySelectorAll('.speaker-filter')];
  const hallButtons=[...document.querySelectorAll('.hall-dot')];
- const cards=[...document.querySelectorAll('.speakers-grid .speaker-card')];
- const grid=document.querySelector('.speakers-grid');
+ const cards=[...grid.querySelectorAll('.speaker-card')];
+ const teaser=grid.querySelector('.speaker-teaser');
  const prev=document.querySelector('[data-speaker-prev]');
  const next=document.querySelector('[data-speaker-next]');
  const status=document.querySelector('.speaker-page-status');
+ if(!cards.length || !prev || !next || !status) return;
+
  let selectedSubject='all';
  let selectedHalls=new Set(['things','people','planet']);
  let page=0;
- const pageSize=10;
+ let pageSize=10;
+ let touchStartX=null;
+
+ function getPageSize(){
+   return window.matchMedia('(max-width: 650px)').matches ? 1 : 10;
+ }
  function matchingCards(){
    return cards.filter(card=>{
      const tags=(card.dataset.subjects||'').trim().split(/\s+/);
-     return (selectedSubject==='all'||tags.includes(selectedSubject)) && selectedHalls.has(card.dataset.hall);
+     return (selectedSubject==='all'||tags.includes(selectedSubject)) &&
+       selectedHalls.has(card.dataset.hall);
    });
  }
- function applyFilters(resetPage=true){
+ function applyFilters(resetPage){
    const matches=matchingCards();
+   pageSize=getPageSize();
    const pageCount=Math.max(1,Math.ceil(matches.length/pageSize));
    if(resetPage) page=0;
-   page=Math.min(page,pageCount-1);
-   const visible=new Set(matches.slice(page*pageSize,(page+1)*pageSize));
+   page=Math.max(0,Math.min(page,pageCount-1));
+   const first=page*pageSize;
+   const visible=new Set(matches.slice(first,first+pageSize));
    cards.forEach(card=>{card.hidden=!visible.has(card)});
-   const teaser=grid ? grid.querySelector('.speaker-teaser') : null;
-   if(teaser) teaser.hidden = !(page===pageCount-1 && selectedSubject==='all' && selectedHalls.size===3);
-   if(status) status.textContent=(page+1)+' / '+pageCount;
-   if(prev) prev.disabled=page===0;
-   if(next) next.disabled=page>=pageCount-1;
-   hallButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.hallFilter==='all' ? selectedHalls.size===3 : selectedHalls.has(button.dataset.hallFilter))));
+   if(teaser){
+     teaser.hidden=!(selectedSubject==='all' && selectedHalls.size===3 &&
+       page===pageCount-1);
+   }
+   status.textContent=(page+1)+' / '+pageCount;
+   prev.disabled=page===0;
+   next.disabled=page>=pageCount-1;
+   hallButtons.forEach(button=>{
+     const hall=button.dataset.hallFilter;
+     button.setAttribute('aria-pressed',String(
+       hall==='all' ? selectedHalls.size===3 : selectedHalls.size===1 && selectedHalls.has(hall)
+     ));
+   });
    if(grid) grid.setAttribute('aria-label','Festival speakers, page '+(page+1)+' of '+pageCount);
  }
  subjectButtons.forEach(button=>button.addEventListener('click',()=>{
-   selectedSubject=button.dataset.filter;
-   /* Subject filters always search across all three halls. */
+   selectedSubject=button.dataset.filter||'all';
    selectedHalls=new Set(['things','people','planet']);
    subjectButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
    applyFilters(true);
@@ -3524,8 +3556,21 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
    }
    applyFilters(true);
  }));
- if(prev) prev.addEventListener('click',()=>{page=Math.max(0,page-1);applyFilters(false)});
- if(next) next.addEventListener('click',()=>{page=page+1;applyFilters(false)});
+ prev.addEventListener('click',()=>{page--;applyFilters(false)});
+ next.addEventListener('click',()=>{page++;applyFilters(false)});
+ grid.addEventListener('touchstart',event=>{
+   if(event.changedTouches && event.changedTouches.length) touchStartX=event.changedTouches[0].clientX;
+ },{passive:true});
+ grid.addEventListener('touchend',event=>{
+   if(touchStartX===null || !event.changedTouches || !event.changedTouches.length) return;
+   const delta=event.changedTouches[0].clientX-touchStartX;
+   touchStartX=null;
+   if(Math.abs(delta)<45) return;
+   const count=Math.max(1,Math.ceil(matchingCards().length/getPageSize()));
+   if(delta<0 && page<count-1){page++;applyFilters(false)}
+   else if(delta>0 && page>0){page--;applyFilters(false)}
+ },{passive:true});
+ window.addEventListener('resize',()=>applyFilters(false),{passive:true});
  applyFilters(true);
 })();
 </script>
