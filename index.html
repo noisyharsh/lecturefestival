@@ -1691,7 +1691,7 @@ h1, h2, h3,
 .speaker-page-arrow:disabled{opacity:.28;cursor:not-allowed;transform:none}
 .speaker-page-status{font:600 12px/1 'Epilogue',Arial,sans-serif;letter-spacing:.08em}
 @media(max-width:1000px){.speakers-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}}
-@media(max-width:700px){.speakers-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.speaker-teaser{min-height:220px;aspect-ratio:auto}.festival-topbar-track{font-size:9px}}
+@media(max-width:700px){.speakers-grid{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px}.speaker-card{display:block;min-width:0}.speaker-card[hidden]{display:none !important}.speaker-teaser{min-height:220px;aspect-ratio:auto}.festival-topbar-track{font-size:9px}}
 /* District and BookMyShow stay chalk/off-white; hover reverses to white, not dark */
 .ticket-partner{
   background:var(--chalk) !important;
@@ -2957,6 +2957,40 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 @media(prefers-reduced-motion:reduce){.timetable-carousel{scroll-behavior:auto}.timetable-arrow{transition:none}}
 </style>
 </style>
+
+<style id="mobile-speakers-grid-final-fix">
+@media screen and (max-width:700px){
+  #speakers .speakers-grid{
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    grid-auto-flow:row !important;
+    gap:12px !important;
+    width:100% !important;
+  }
+  #speakers .speakers-grid > .speaker-card{
+    display:block !important;
+    width:auto !important;
+    min-width:0 !important;
+  }
+  #speakers .speakers-grid > .speaker-card[hidden]{
+    display:none !important;
+  }
+  #speakers .speaker-pagination{
+    display:flex !important;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+    margin:24px auto 0;
+  }
+  #speakers .speaker-page-arrow{
+    display:grid !important;
+    place-items:center;
+    width:42px;
+    height:42px;
+  }
+}
+</style>
+
 </head>
 <body>
 <div class="topbar brand-band" aria-hidden="true"></div>
@@ -3509,7 +3543,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
  let touchStartX=null;
 
  function getPageSize(){
-   return window.matchMedia('(max-width: 650px)').matches ? 1 : 10;
+   return 10;
  }
  function matchingCards(){
    return cards.filter(card=>{
