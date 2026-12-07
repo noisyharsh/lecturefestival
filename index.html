@@ -1,0 +1,3924 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#F9EFDC" name="theme-color"/>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png"/>
+<link rel="icon" type="image/png" sizes="144x144" href="/favicon.png"/>
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"/>
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png"/>
+<meta name="description" content="Join Lecture Festival in Bengaluru on 19–20 December 2026 for 36 talks across science, culture and public life."/>
+<title>Lecture Festival™ | 19–20 December 2026, Bengaluru</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --slate:#050505;
+  --chalk:#F9EFDC;
+  --pink:#FF538F;
+  --splash:#09B2E4;
+  --sprout:#25AC06;
+  --serif:'Fraunces', Georgia, serif;
+  --sans:'Epilogue', Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--slate);font-family:var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+.serif{font-family:var(--serif)}
+
+.topbar{
+  height:10px;
+  background:linear-gradient(90deg,
+    var(--slate) 0 20%,
+    #ffffff 20% 40%,
+    var(--pink) 40% 60%,
+    var(--splash) 60% 80%,
+    var(--sprout) 80%);
+}
+
+nav{
+  position:absolute;top:10px;left:0;right:0;z-index:10;
+  padding:24px 0;
+}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{width:155px;height:auto;display:block}.logo-svg{overflow:visible}
+.navlinks{
+  display:flex;gap:25px;
+  font-size:10px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.11em;
+}
+.navlinks a:hover{text-decoration:underline;text-decoration-color:var(--pink)}
+.cta{
+  display:inline-block;
+  background:var(--slate);color:var(--chalk);
+  border:1.5px solid var(--slate);
+  padding:12px 15px;
+  font-size:10px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.1em;
+}
+.cta:hover{background:var(--pink);border-color:var(--pink);color:var(--slate)}
+
+.hero{
+  min-height:100vh;
+  padding:150px 0 90px;
+  display:grid;align-items:center;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;align-items:center;
+}
+.hero h1{
+  font:700 clamp(40px,4.2vw,48px)/1.4 var(--serif);
+  letter-spacing:-.065em;
+  max-width:800px;
+}
+.hero h1 em{font-style:normal;color:var(--pink)}
+.hero .sub{
+  font-size:17px;line-height:1.6;
+  max-width:610px;margin-top:8px;
+}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}
+.pill{
+  border:1px solid var(--slate);
+  padding:9px 11px;
+  font-size:10px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.hero-actions{display:flex;gap:10px;margin-top:28px}
+
+.marquee{
+  background:var(--chalk);
+  color:var(--slate);
+  overflow:hidden;
+  border-top:1px solid var(--slate);
+  border-bottom:1px solid var(--slate);
+  padding:24px 0 30px;
+}
+.track{
+  width:max-content;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:70px;
+  animation:lectureTicker 34s linear infinite;
+  will-change:transform;
+}
+.track span{
+  white-space:nowrap;
+  display:inline-flex;
+  align-items:baseline;
+  font-family:var(--serif);
+  font-weight:700;
+  letter-spacing:-.055em;
+}
+.ticker-seriously{
+  font-size:clamp(48px,5.2vw,78px);
+  line-height:.78;
+}
+.ticker-seriously i{
+  color:var(--pink);
+  font-style:italic;
+  font-weight:600;
+  margin-left:9px;
+}
+.ticker-dive{
+  font-size:clamp(48px,5.2vw,78px);
+  line-height:.78;
+}
+.ticker-dive span{
+  color:var(--splash);
+  margin-left:2px;
+}
+.ticker-everyone{
+  flex-direction:column;
+  align-items:flex-start !important;
+  font-size:clamp(25px,2.6vw,40px);
+  line-height:.78;
+}
+.ticker-everyone strong{
+  color:var(--sprout);
+  font-size:clamp(55px,6vw,88px);
+  line-height:.75;
+  letter-spacing:-.065em;
+}
+
+
+@keyframes lectureTicker{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+.marquee:hover .track{animation-play-state:paused}
+
+section{padding:115px 0}
+.section-label{
+  font-size:10px;font-weight:700;
+  letter-spacing:.15em;text-transform:uppercase;
+  margin-bottom:22px;
+}
+.headline{
+  font:700 clamp(55px,7vw,100px)/.84 var(--serif);
+  letter-spacing:-.065em;
+}
+.headline em{font-style:normal;color:var(--pink)}
+
+.why{background:var(--chalk)}
+.why-grid{
+  display:grid;grid-template-columns:1fr .85fr;
+  gap:100px;
+}
+.why-copy{
+  font-size:17px;line-height:1.7;
+  padding-top:45px;
+}
+.why-copy p{margin-bottom:22px}
+.why-note{
+  font:600 28px/1.05 var(--serif);
+  color:var(--splash);
+  margin-top:35px;
+}
+
+
+.punchline{
+  background:var(--pink);
+  padding:95px 0;
+}
+.punchline .section-label{color:var(--slate)}
+.punchline h2{
+  font:700 clamp(70px,10vw,145px)/.78 var(--serif);
+  letter-spacing:-.075em;
+}
+.punchline h2 em{
+  font-style:normal;
+  color:var(--chalk);
+}
+
+/* Lecture Festival™ brand-guide typography: play with scale and use bright colours to accent meaning. */
+.type-showcase{
+  background:var(--chalk);
+  padding:100px 0;
+  border-bottom:1px solid var(--slate);
+}
+.type-wordmark{
+  font-family:var(--serif);
+  font-weight:700;
+  line-height:.76;
+  letter-spacing:-.07em;
+  margin:0 0 52px;
+}
+.type-wordmark .seriously{
+  font-size:clamp(72px,11vw,150px);
+}
+.type-wordmark .fun{
+  font-size:clamp(70px,10vw,135px);
+  color:var(--pink);
+  font-style:italic;
+  font-weight:600;
+  margin-left:30px;
+}
+.dive-show{
+  font-size:clamp(80px,12vw,165px);
+  margin-left:8%;
+}
+.dive-show span{color:var(--splash)}
+.invited-show{margin-left:16%;margin-bottom:0}
+.invited-show .small{
+  font-size:clamp(42px,5vw,68px);
+  letter-spacing:-.055em;
+}
+.invited-show .invited{
+  font-size:clamp(76px,11vw,150px);
+  color:var(--sprout);
+}
+.brand-lockup{
+  width:100%;
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  gap:25px;
+}
+.brand-lockup .stats{
+  padding:0;
+  border-top:1px solid var(--slate);
+  border-bottom:1px solid var(--slate);
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+.stat{padding:30px 18px;border-right:1px solid var(--slate)}
+.stat:last-child{border-right:0}
+.stat strong{
+  display:block;
+  font:700 clamp(48px,5.5vw,76px)/.85 var(--serif);
+  letter-spacing:-.05em;
+}
+.stat:nth-child(1) strong{color:var(--pink)}
+.stat:nth-child(2) strong{color:var(--splash)}
+.stat:nth-child(3) strong{color:var(--sprout)}
+.stat span{
+  display:block;margin-top:13px;
+  font-size:10px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.08em;
+}
+
+.themes{background:#fff}
+.section-head{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+  margin-bottom:50px;
+  text-align:center;
+}
+.section-head p{
+  max-width:500px;
+  margin:0 auto;
+  font-size:14px;
+  line-height:1.65;
+  text-align:center;
+}
+.theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.theme{
+  min-height:465px;padding:30px;
+  border:1.5px solid var(--slate);
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.things{background:var(--splash)}
+.people{background:var(--pink)}
+.planet{background:var(--sprout)}
+.theme-num{font:600 18px var(--serif)}
+.theme h3{
+  margin-bottom:24px;
+  font:700 clamp(58px,6.5vw,90px)/.8 var(--serif);
+  letter-spacing:-.065em;
+}
+.theme p{
+  font:600 20px/1.05 var(--serif);
+  max-width:310px;
+}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{
+  border:1px solid var(--slate);
+  padding:6px 8px;font-size:8px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.06em;
+}
+
+.experience{background:var(--slate);color:var(--chalk)}
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px}
+.experience .headline{color:var(--chalk)}
+.experience .headline .pink{color:var(--pink)}
+.exp-list{border-top:1px solid rgba(249,239,220,.35)}
+.exp{
+  display:grid;grid-template-columns:45px 1fr;gap:20px;
+  padding:24px 0;
+  border-bottom:1px solid rgba(249,239,220,.35);
+}
+.exp b{font:600 22px var(--serif);color:var(--pink)}
+.exp p{font-size:14px;line-height:1.65;color:var(--chalk)}
+
+.audience{background:var(--chalk)}
+.aud-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:100px}
+.aud-list{border-top:1px solid var(--slate)}
+.aud{
+  padding:25px 0;
+  border-bottom:1px solid var(--slate);
+  display:grid;grid-template-columns:180px 1fr;gap:20px;
+}
+.aud strong{font:600 25px var(--serif)}
+.aud p{font-size:14px;line-height:1.6}
+
+.venue{background:#fff}
+.venue-box{
+  display:grid;grid-template-columns:1fr 1fr;
+  border:1.5px solid var(--slate);
+}
+.venue-copy{
+  background:var(--slate);color:var(--chalk);
+  padding:45px;min-height:500px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.venue-copy h2{
+  font:700 clamp(55px,6.5vw,88px)/.82 var(--serif);
+  letter-spacing:-.065em;
+}
+.venue-copy p{font-size:14px;line-height:1.65;max-width:470px}
+.venue-art{
+  min-height:500px;background:var(--chalk);
+  display:grid;place-items:center;
+  position:relative;overflow:hidden;
+}
+.circle{
+  width:360px;height:360px;
+  border:2px solid var(--slate);border-radius:50%;
+  position:absolute;
+}
+.venue-art h3{
+  font:700 58px/.82 var(--serif);
+  text-align:center;position:relative;z-index:2;
+}
+.dot{
+  width:20px;height:20px;border-radius:50%;
+  background:var(--pink);border:2px solid var(--slate);
+  position:absolute;top:26%;left:30%;
+  box-shadow:100px 80px 0 var(--splash),-90px 120px 0 var(--sprout);
+}
+
+.tickets{background:var(--pink)}
+.tickets h2{
+  font:700 clamp(65px,9vw,125px)/.8 var(--serif);
+  letter-spacing:-.07em;
+}
+.tickets h2 em{font-style:normal;color:var(--chalk)}
+.tickets p{font-size:16px;line-height:1.6;margin-top:22px}
+
+
+@media(max-width:900px){
+  .brand-lockup{grid-template-columns:1fr;gap:18px}
+      .type-wordmark.fun{margin-left:15px}
+
+  .hero-grid,.why-grid,.exp-grid,.aud-grid,.venue-box{grid-template-columns:1fr}
+  .navlinks{display:none}
+  .hero{padding-top:125px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--slate)}
+  .theme-grid{grid-template-columns:1fr}
+  .theme{min-height:320px}
+  .section-head{display:block}
+  .section-head p{margin-top:20px}
+  .aud{grid-template-columns:1fr}
+}
+
+@media(max-width:560px){
+  .track{gap:35px;animation-duration:28s}
+  .marquee{padding:19px 0 24px}
+  .ticker-seriously{font-size:48px}
+  .ticker-dive{font-size:48px}
+  .ticker-everyone{font-size:24px}
+  .ticker-everyone strong{font-size:54px}
+    
+  .hero-logo-space{margin-bottom:36px}
+  .hero-logo-space .hero-logo{width:135px !important}
+}
+
+@media(max-width:560px){
+  .wrap{width:calc(100% - 28px)}
+  nav{padding:18px 0}
+  .logo{width:125px}
+  .hero{padding:105px 0 60px}
+  .hero h1{font-size:58px}
+  .hero-actions{flex-wrap:wrap}
+                .track span{font-size:23px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:22px 12px}
+  .stat strong{font-size:43px}
+  .theme{min-height:290px}
+  .venue-copy{padding:30px;min-height:390px}
+  .venue-art{min-height:320px}
+  .venue-art h3{font-size:45px}
+  .circle{width:260px;height:260px}
+  .footerin{display:block}
+  .footerlinks{margin:20px 0}
+  .footnote{text-align:left}
+}
+
+.hero-logo-space{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:0 auto 58px;
+  text-align:center;
+}
+.hero-logo-space .hero-logo{
+  width:190px !important;
+  height:auto;
+  display:block;
+}
+.navin{
+  justify-content:flex-end;
+}
+
+
+
+
+.subscribe-cta,
+.ticket-subscribe{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+}
+.subscribe-cta img,
+.ticket-subscribe img{
+  width:20px;
+  height:20px;
+  object-fit:contain;
+}
+.partner{
+  background:var(--splash);
+  border-top:1px solid var(--slate);
+}
+.partner-inner{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:center;
+}
+.partner-copy{
+  font-size:16px;
+  line-height:1.6;
+}
+.partner-copy .cta{
+  margin-top:22px;
+}
+.ticket-subscribe{
+  margin-top:30px;
+  background:var(--chalk);
+  color:var(--slate);
+  border-color:var(--slate);
+}
+.ticket-subscribe:hover{
+  background:var(--slate);
+  color:var(--chalk);
+}
+@media(max-width:900px){
+  .partner-inner{grid-template-columns:1fr;gap:35px;text-align:center}
+  .partner-copy{display:flex;flex-direction:column;align-items:center}
+}
+
+
+.theme{
+  text-align:center;
+}
+.theme > div{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.theme h3{
+  margin-bottom:24px;
+}
+.theme p{
+  margin:0 auto;
+  text-align:center;
+}
+.tags{
+  justify-content:center;
+}
+
+
+.no-panels-section{
+  background:var(--pink);
+  padding:105px 0;
+  text-align:center;
+}
+.no-panels-section h2{
+  font:700 clamp(65px,8vw,115px)/.88 var(--serif);
+  letter-spacing:-.07em;
+}
+.no-panels-section h2 em{
+  color:var(--chalk);
+  font-style:normal;
+}
+
+
+.site-footer{
+  background:var(--slate);
+  color:var(--chalk);
+  padding:22px 0;
+}
+.footerin{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+.footer-brand{
+  font:600 24px/1 var(--serif);
+  letter-spacing:-.035em;
+  color:var(--chalk);
+}
+.footer-brand:hover{text-decoration:underline}
+.footer-contact{
+  display:flex;
+  align-items:center;
+  gap:28px;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.08em;
+}
+.footer-contact a:hover{text-decoration:underline}
+
+@media(max-width:560px){
+  .site-footer{padding:20px 0}
+  .footerin{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:16px;
+  }
+  .footer-contact{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+
+
+.festival-carousel{
+  background:#fff;
+  padding:95px 0;
+}
+.carousel-frame{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.carousel-viewport{
+  overflow:hidden;
+  width:100%;
+  border:1.5px solid var(--slate);
+  background:var(--chalk);
+}
+.carousel-track{
+  display:flex;
+  transition:transform .55s ease;
+}
+.carousel-slide{
+  min-width:100%;
+  aspect-ratio:16/9;
+  background:var(--slate);
+  overflow:hidden;
+}
+.carousel-slide img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+  transform:none !important;
+  rotate:none !important;
+}
+.carousel-btn{
+  flex:0 0 42px;
+  width:42px;
+  height:42px;
+  border:1.5px solid var(--slate);
+  background:var(--chalk);
+  color:var(--slate);
+  font:500 22px/1 var(--sans);
+  cursor:pointer;
+}
+.carousel-btn:hover{
+  background:var(--pink);
+}
+.carousel-dots{
+  display:flex;
+  justify-content:center;
+  gap:7px;
+  margin-top:18px;
+}
+.carousel-dot{
+  width:8px;
+  height:8px;
+  border:1px solid var(--slate);
+  background:transparent;
+  border-radius:50%;
+  padding:0;
+  cursor:pointer;
+}
+.carousel-dot.is-active{
+  background:var(--slate);
+}
+@media(max-width:560px){
+  .festival-carousel{padding:70px 0}
+  .carousel-btn{
+    position:absolute;
+    z-index:2;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(249,239,220,.9);
+  }
+  .carousel-prev{left:10px}
+  .carousel-next{right:10px}
+}
+
+
+/* Global consumer-facing alignment */
+body,
+nav,
+main,
+section,
+footer,
+.hero,
+.hero-grid,
+.hero-grid > div,
+.hero-logo-space,
+.marquee,
+.track,
+.theme,
+.theme > div,
+.theme-grid,
+.section-head,
+.section-head > div,
+.section-head p,
+.stats,
+.stat,
+.experience,
+.exp-grid,
+.exp-list,
+.exp,
+.audience,
+.aud-grid,
+.aud-list,
+.aud,
+.partner,
+.partner-inner,
+.partner-inner > div,
+.partner-copy,
+.tickets,
+.festival-carousel,
+.carousel-frame,
+.carousel-viewport,
+.carousel-slide,
+.carousel-dots,
+.site-footer,
+.footerin,
+.footer-contact {
+  text-align:center;
+}
+
+.hero h1,
+.hero .sub,
+.meta,
+.hero-actions,
+.headline,
+.section-label,
+.theme h3,
+.theme p,
+.tags,
+.exp p,
+.aud strong,
+.aud p,
+.partner-copy p,
+.tickets p,
+.footer-brand,
+.footer-contact,
+.venue-copy,
+.venue-art,
+.venue-art h3 {
+  text-align:center;
+}
+
+.hero-grid > div:first-child {
+  width:100%;
+}
+
+.meta,
+.hero-actions,
+.tags,
+.footer-contact {
+  justify-content:center;
+}
+
+.hero-logo-space {
+  justify-content:center;
+}
+
+.section-head {
+  justify-content:center;
+}
+
+.stat {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.exp {
+  justify-items:center;
+}
+
+.aud {
+  justify-items:center;
+}
+
+.partner-inner {
+  justify-items:center;
+}
+
+.partner-copy {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.carousel-frame {
+  justify-content:center;
+}
+
+
+/* Final hero centering override */
+.hero,
+.hero .wrap,
+.hero-grid,
+.hero-grid > div:first-child {
+  width:100%;
+  max-width:none;
+  margin-left:auto;
+  margin-right:auto;
+  text-align:center !important;
+}
+
+.hero-grid {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:45px;
+}
+
+.hero-grid > div:first-child {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+}
+
+.hero h1,
+.hero .sub,
+.hero .meta,
+.hero .hero-actions {
+  width:100%;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  text-align:center !important;
+}
+
+.hero h1 {
+  max-width:760px !important;
+}
+
+.hero .sub {
+  max-width:610px !important;
+}
+
+.hero .meta {
+  display:flex !important;
+  justify-content:center !important;
+  align-items:center !important;
+}
+
+.hero .hero-actions {
+  display:flex !important;
+  justify-content:center !important;
+  align-items:center !important;
+}
+
+
+#themes .section-head,
+#themes .section-head > div,
+#themes .section-head p {
+  width:100%;
+  text-align:center !important;
+  margin-left:auto;
+  margin-right:auto;
+}
+#themes .section-head p {
+  margin-top:22px;
+}
+.theme-num {
+  text-align:center !important;
+  width:100%;
+}
+
+
+.stats .bangalore-stat{
+  border-top:1px solid var(--slate);
+}
+@media(min-width:901px){
+  .stats .bangalore-stat{
+    border-top:0;
+  }
+}
+
+
+.subscribe-cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+}
+.substack-mark{
+  width:20px;
+  height:20px;
+  display:inline-grid;
+  place-items:center;
+  background:#FF6719;
+  color:#fff;
+  font:700 12px/1 var(--sans);
+  border-radius:3px;
+}
+
+
+.partner .headline{
+  color:var(--slate);
+}
+.partner .headline em{
+  color:var(--chalk);
+  font-style:normal;
+}
+.partner .partner-copy p{
+  color:var(--slate);
+}
+
+
+.stats{
+  margin-top:24px !important;
+  margin-bottom:24px !important;
+}
+.stat{
+  padding-top:16px !important;
+  padding-bottom:16px !important;
+}
+
+
+/* Header five-colour strip: second segment is white */
+header .color-bar > :nth-child(2),
+.nav-color-bar > :nth-child(2),
+.color-bar > :nth-child(2){
+  background:var(--chalk) !important;
+}
+
+
+/* Five-colour header strip: second segment is literal white */
+.color-bar > :nth-child(2),
+header .color-bar > :nth-child(2),
+.nav-color-bar > :nth-child(2) {
+  background-color:#ffffff !important;
+  background:#ffffff !important;
+  opacity:1 !important;
+}
+
+
+/* Five-colour top strip: force the SECOND segment to solid white */
+header > .color-bar > div:nth-child(2),
+header .color-bar > div:nth-child(2),
+.color-bar > div:nth-child(2),
+.color-strip > div:nth-child(2),
+.top-colors > div:nth-child(2),
+.colors > div:nth-child(2){
+  background:#fff !important;
+  background-color:#fff !important;
+  opacity:1 !important;
+}
+
+
+header .color-bar > span:nth-child(2),
+.color-bar > span:nth-child(2),
+.color-strip > span:nth-child(2),
+.top-colors > span:nth-child(2),
+.colors > span:nth-child(2){
+  background:#fff !important;
+  background-color:#fff !important;
+  opacity:1 !important;
+}
+
+
+.stats .stat{
+    width:min(100%,280px);
+  }
+  .stats .stat + .stat{
+    border-left:1px solid var(--slate) !important;
+    border-top:0 !important;
+  }
+}
+
+
+/* Stats: clean responsive cards */
+.stats{
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:16px !important;
+  width:min(100%,620px);
+  margin:28px auto !important;
+  padding:0 !important;
+}
+.stats .stat{
+  min-width:0 !important;
+  width:auto !important;
+  min-height:132px;
+  padding:24px 22px !important;
+  margin:0 !important;
+  border:1.5px solid var(--slate) !important;
+  background:var(--chalk);
+  display:flex !important;
+  flex-direction:column;
+  align-items:center !important;
+  justify-content:center;
+  text-align:center !important;
+}
+.stats .stat + .stat,
+.stats .bangalore-stat{
+  border-left:1.5px solid var(--slate) !important;
+  border-top:1.5px solid var(--slate) !important;
+}
+.stats .stat strong{
+  display:block;
+  margin:0 !important;
+  font:700 clamp(34px,4vw,52px)/.95 var(--serif);
+  letter-spacing:-.055em;
+}
+.stats .stat span{
+  display:block;
+  margin:8px 0 0 !important;
+  font:600 11px/1.2 var(--sans);
+  text-transform:uppercase;
+  letter-spacing:.12em;
+}
+@media(max-width:600px){
+  .stats{
+    grid-template-columns:1fr !important;
+    gap:10px !important;
+    width:min(100%,360px);
+    margin:22px auto !important;
+  }
+  .stats .stat{
+    min-height:108px;
+    padding:20px 18px !important;
+  }
+  .stats .stat + .stat,
+  .stats .bangalore-stat{
+    border-left:1.5px solid var(--slate) !important;
+    border-top:1.5px solid var(--slate) !important;
+  }
+}
+
+
+/* Larger hero elements */
+.hero-logo-space .hero-logo{
+  width:218px !important;
+}
+.pill{
+  padding:13px 15px !important;
+  font-size:18px !important;
+  letter-spacing:.045em;
+}
+.hero-actions .cta{
+  padding:20px 23px !important;
+  font-size:18px !important;
+}
+@media(max-width:600px){
+  .hero-logo-space .hero-logo{
+    width:163px !important;
+  }
+  .pill{
+    font-size:14px !important;
+    padding:11px 13px !important;
+  }
+  .hero-actions .cta{
+    font-size:14px !important;
+    padding:15px 17px !important;
+  }
+}
+
+
+/* Refined hero scale */
+.hero .sub{
+  font-size:21px !important;
+  line-height:1.55 !important;
+  max-width:700px !important;
+  margin:24px auto 0 !important;
+  text-align:center !important;
+}
+.hero h1{
+  font-size:clamp(42px,4.5vw,52px) !important;
+}
+
+
+.pill{
+  padding:10px 13px !important;
+  font-size:12px !important;
+  letter-spacing:.075em !important;
+}
+.hero-actions .cta{
+  padding:16px 19px !important;
+  font-size:12px !important;
+}
+@media(max-width:600px){
+  .pill{
+    padding:9px 11px !important;
+    font-size:11px !important;
+  }
+  .hero-actions .cta{
+    padding:13px 15px !important;
+    font-size:11px !important;
+  }
+}
+
+
+/* Who shows up: fully centered */
+.audience,
+.audience .wrap,
+.audience .section-head,
+.audience .section-head > div,
+.audience .aud-grid,
+.audience .aud-list,
+.audience .aud{
+  text-align:center !important;
+}
+.audience .section-head,
+.audience .aud-grid,
+.audience .aud-list{
+  justify-items:center !important;
+  justify-content:center !important;
+}
+.audience .aud-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.audience .aud{
+  width:100%;
+  display:flex !important;
+  flex-direction:column;
+  align-items:center !important;
+  justify-content:center;
+}
+@media(max-width:700px){
+  .audience .aud-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+.only-lectures{
+  background:var(--sprout);
+  padding:105px 0;
+  text-align:center;
+}
+.only-lectures .section-label{
+  color:var(--slate);
+}
+.only-lectures h2{
+  max-width:1050px;
+  margin:0 auto;
+  font:700 clamp(34px,4.4vw,60px)/1.05 var(--serif);
+  letter-spacing:-.06em;
+  text-align:center;
+}
+.only-lectures h2 em{
+  display:inline-block;
+  color:var(--chalk);
+  font-size:1.28em;
+  line-height:.98;
+  font-style:normal;
+  letter-spacing:-.065em;
+  margin-top:8px;
+}
+@media(max-width:600px){
+  .only-lectures{
+    padding:75px 0;
+  }
+  .only-lectures h2{
+    font-size:34px;
+  }
+  .only-lectures h2 em{
+    font-size:1.22em;
+  }
+}
+
+
+.only-lectures h2{
+  color:var(--slate);
+}
+.only-lectures h2 em{
+  color:var(--chalk);
+}
+
+
+/* Final Who Shows Up centering */
+.audience{
+  text-align:center !important;
+}
+.audience > .wrap{
+  width:min(1180px,calc(100% - 40px)) !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  text-align:center !important;
+}
+.audience .section-head{
+  width:100% !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+}
+.audience .section-head > div{
+  width:100% !important;
+  text-align:center !important;
+}
+.audience .section-head p{
+  width:min(700px,100%) !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  text-align:center !important;
+}
+.audience .aud-grid{
+  width:min(900px,100%) !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  display:grid !important;
+  justify-items:center !important;
+  align-items:start !important;
+  text-align:center !important;
+}
+.audience .aud{
+  width:100% !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+}
+.audience .aud strong,
+.audience .aud p{
+  width:100% !important;
+  text-align:center !important;
+}
+
+
+/* Who Shows Up: true centered column */
+.audience .wrap{
+  width:min(760px, calc(100% - 40px)) !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+}
+.audience .section-head{
+  display:block !important;
+  width:100% !important;
+  margin:0 auto 42px !important;
+  text-align:center !important;
+}
+.audience .section-head > div{
+  width:100% !important;
+  margin:0 auto !important;
+  text-align:center !important;
+}
+.audience .section-head .headline,
+.audience .section-head .section-label,
+.audience .section-head p{
+  display:block !important;
+  width:100% !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  text-align:center !important;
+}
+.audience .aud-grid{
+  display:grid !important;
+  grid-template-columns:1fr !important;
+  width:min(680px,100%) !important;
+  margin:0 auto !important;
+  justify-items:center !important;
+}
+.audience .aud{
+  width:100% !important;
+  max-width:680px !important;
+  margin:0 auto !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  text-align:center !important;
+}
+.audience .aud strong,
+.audience .aud p{
+  display:block !important;
+  width:100% !important;
+  text-align:center !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+}
+
+
+.pov-link{
+  text-decoration:underline !important;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+}
+.pov-tm{
+  text-decoration:none !important;
+  display:inline-block;
+}
+
+
+.about-pov{
+  background:var(--sprout);
+  border-top:1px solid var(--slate);
+  padding:100px 0;
+  text-align:center;
+}
+.about-pov-inner{
+  max-width:980px !important;
+  margin:0 auto;
+  text-align:center;
+}
+.about-pov .section-label{
+  text-align:center;
+}
+.about-pov .headline{
+  max-width:900px;
+  margin:16px auto 0;
+  text-align:center;
+}
+.about-pov-copy{
+  max-width:680px;
+  margin:24px auto 0;
+  font-size:18px;
+  line-height:1.6;
+  text-align:center;
+}
+.about-pov-stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  max-width:760px;
+  margin:42px auto 0;
+}
+.about-pov-stats > div{
+  border:1.5px solid var(--slate);
+  padding:22px 16px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.about-pov-stats strong{
+  font:700 clamp(32px,4vw,48px)/1 var(--serif);
+  letter-spacing:-.05em;
+}
+.about-pov-stats span{
+  margin-top:7px;
+  font:600 10px/1.2 var(--sans);
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+@media(max-width:650px){
+  .about-pov{
+    padding:72px 0;
+  }
+  .about-pov-stats{
+    grid-template-columns:1fr;
+    max-width:340px;
+  }
+}
+
+
+/* Brand serif titles: consistent 1.4 line spacing */
+h1, h2, h3,
+.headline,
+.hero h1,
+.only-lectures h2,
+.about-pov .headline,
+.theme h3{
+  line-height:1.08 !important;
+}
+
+
+.audience .headline .rebellious{
+  color:var(--sprout) !important;
+}
+
+
+.about-pov .headline .white-phrase{
+  color:var(--chalk) !important;
+}
+
+
+/* Pint of View stats: white cards against the green section */
+.about-pov-stats > div{
+  background:#ffffff !important;
+}
+
+
+.pov-link{
+  text-decoration:underline !important;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+}
+.pov-tm{
+  text-decoration:none !important;
+  display:inline-block;
+}
+
+
+
+
+/* Three halls: ALL ABOUT headers in white */
+.theme .theme-num{
+  color:var(--chalk) !important;
+}
+
+
+.pov-link{
+  text-decoration:underline !important;
+  text-underline-offset:3px;
+}
+.pov-tm{
+  text-decoration:none !important;
+  display:inline-block;
+}
+
+
+.pov-link{
+  text-decoration:underline !important;
+  text-underline-offset:3px;
+}
+.pov-tm{
+  text-decoration:none !important;
+  display:inline-block;
+}
+
+
+.partner-inner .headline{
+  margin-bottom:12px !important;
+}
+.partner-copy p{
+  margin-top:0 !important;
+}
+
+
+.audience .headline .rebellious{
+  color:var(--sprout) !important;
+}
+.audience .headline .rebellious-amp{
+  color:var(--slate) !important;
+  font-style:normal !important;
+}
+.audience .headline .rebellious i{
+  font-style:italic !important;
+}
+
+
+.theme h3{
+  color:var(--chalk) !important;
+}
+.theme .theme-num{
+  color:var(--slate) !important;
+}
+
+
+.dive-in{
+  background:var(--slate);
+  padding:120px 0;
+  text-align:center;
+}
+.dive-in-inner{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:280px;
+}
+.dive-in h2{
+  margin:0;
+  color:var(--chalk);
+  font:700 clamp(64px,10vw,150px)/1.08 var(--serif);
+  letter-spacing:-.07em;
+  text-align:center;
+}
+@media(max-width:600px){
+  .dive-in{
+    padding:80px 0;
+  }
+  .dive-in-inner{
+    min-height:200px;
+  }
+  .dive-in h2{
+    font-size:72px;
+  }
+}
+
+
+.dive-in h2 span{
+  color:var(--splash);
+}
+
+
+/* All serif display titles use the same responsive size as the hero title */
+h1, h2, h3,
+.headline,
+.only-lectures h2,
+.about-pov .headline,
+.theme h3,
+.dive-in h2{
+  font-size:clamp(42px,4.5vw,52px) !important;
+}
+
+
+.footer-social{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-top:18px;
+}
+.footer-social a{
+  width:24px;
+  height:24px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#000;
+  text-decoration:none !important;
+}
+.footer-social svg{
+  width:20px;
+  height:20px;
+  fill:currentColor;
+  display:block;
+}
+.footer-social a:hover{
+  opacity:.65;
+}
+@media(max-width:600px){
+  .footer-social{
+    justify-content:center;
+  }
+}
+
+
+.site-footer .footer-social{
+  display:flex !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  align-items:center;
+  justify-content:flex-start;
+  gap:16px;
+  margin:18px 0 0;
+}
+.site-footer .footer-social a{
+  display:flex !important;
+  width:28px;
+  height:28px;
+  align-items:center;
+  justify-content:center;
+  color:#000 !important;
+  background:#fff;
+  text-decoration:none !important;
+  border-radius:50%;
+}
+.site-footer .footer-social svg{
+  display:block;
+  width:17px;
+  height:17px;
+  fill:currentColor;
+}
+@media(max-width:700px){
+  .site-footer .footer-social{
+    justify-content:center;
+  }
+}
+
+
+/* Footer: one centered vertical axis and consistent vertical alignment */
+.site-footer .footerin{
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+  gap:12px !important;
+}
+.site-footer .footer-brand,
+.site-footer .footer-contact,
+.site-footer .footer-social{
+  width:auto !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+}
+.site-footer .footer-contact{
+  display:flex !important;
+  flex-direction:column !important;
+  gap:6px !important;
+}
+.site-footer .footer-social{
+  margin-top:4px !important;
+  margin-bottom:4px !important;
+}
+
+
+/* Footer: horizontal axis */
+.site-footer .footerin{
+  display:flex !important;
+  flex-direction:row !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+  gap:28px !important;
+  flex-wrap:wrap;
+}
+.site-footer .footer-brand,
+.site-footer .footer-contact,
+.site-footer .footer-social{
+  width:auto !important;
+  margin:0 !important;
+  align-items:center !important;
+  justify-content:center !important;
+  text-align:center !important;
+}
+.site-footer .footer-contact{
+  display:flex !important;
+  flex-direction:row !important;
+  align-items:center !important;
+  gap:18px !important;
+}
+.site-footer .footer-social{
+  display:flex !important;
+  flex-direction:row !important;
+  gap:12px !important;
+}
+@media(max-width:700px){
+  .site-footer .footerin{
+    flex-direction:row !important;
+    gap:18px !important;
+  }
+  .site-footer .footer-contact{
+    flex-wrap:wrap;
+    justify-content:center !important;
+  }
+}
+
+
+/* Festival partners */
+.festival-partners{background:var(--chalk);padding:34px 0 42px;border-bottom:1px solid var(--slate)}
+.festival-partners .section-label{text-align:center;margin-bottom:20px}
+.partner-logos{display:flex;justify-content:center;align-items:center;gap:clamp(45px,10vw,150px);flex-wrap:wrap}
+.partner-logo{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:190px}
+.partner-logo span{font:700 10px/1.2 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+.partner-logo img{width:auto;height:76px;max-width:210px;object-fit:contain;display:block}
+.partner-logo:first-child img{max-width:190px}
+.partner-logo:last-child img{height:82px;max-width:170px}
+/* Speaker grid becomes a one-card-at-a-time swipe carousel on small screens */
+.speakers-section{background:#fff;padding:95px 0}
+.speakers-section .section-head{margin-bottom:42px}
+.speakers-section .section-head > p{font-family:'Epilogue',Arial,sans-serif}
+.speakers-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.speaker-card{border:0;background:var(--chalk);box-shadow:0 8px 24px rgba(5,5,5,.14);overflow:hidden;min-width:0}
+.speaker-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.speaker-teaser{
+  background:linear-gradient(#050505,#050505) padding-box,
+    linear-gradient(135deg,#09B2E4 0%,#FF538F 50%,#25AC06 100%) border-box!important;
+  border:5px solid transparent!important;
+  color:#FFFFFF!important;
+  padding:22px!important;
+  box-shadow:0 8px 24px rgba(5,5,5,.18)!important;
+}
+
+/* Compact transition from ticket CTA to partner logos; remove decorative labels */
+.hero{min-height:auto !important;padding-bottom:0 !important}
+.festival-partners{padding:28px 0 20px !important;border-bottom:0}
+.festival-partners .section-label{display:none !important}
+.partner-logo span{display:block !important}
+.speakers-section .section-head .section-label{display:none !important}
+.speakers-heading{margin-bottom:42px}
+.speakers-heading .headline{font-size:clamp(42px,5vw,72px);text-align:center}
+
+
+/* Speaker grid: five cards per row on desktop */
+.speakers-grid { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+@media(max-width:1000px){ .speakers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+@media(max-width:700px){ .speakers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+
+.hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.hero-actions .hero-ticket-link { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 16px; border:1px solid currentColor; border-radius:999px; color:inherit; text-decoration:none; font-size:12px; font-weight:700; min-height:48px; }
+.hero-actions .hero-ticket-link img { width:92px; height:25px; object-fit:contain; }
+@media(max-width:700px){ .hero-actions { gap:8px; } .hero-actions .hero-ticket-link { padding:10px 12px; font-size:10px; } }
+
+/* Festival announcement ticker */
+.festival-topbar{
+  height:34px !important;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  background:var(--slate) !important;
+  color:var(--chalk);
+  position:relative;
+  z-index:20;
+}
+.festival-topbar-track{
+  display:flex;
+  align-items:center;
+  gap:28px;
+  width:max-content;
+  white-space:nowrap;
+  animation:festivalTopbarScroll 32s linear infinite;
+  font:700 10px/1 'Epilogue',Arial,sans-serif;
+  letter-spacing:.12em;
+}
+.festival-topbar-track i{font-style:normal;color:var(--pink);font-size:14px}
+.festival-topbar:hover .festival-topbar-track{animation-play-state:paused}
+@keyframes festivalTopbarScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Ten speakers per page, with accessible previous/next controls */
+.speakers-grid{
+  grid-template-columns:repeat(5,minmax(0,1fr)) !important;
+}
+.speaker-card[hidden]{display:none !important}
+.speaker-pagination{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:22px;
+  margin:32px auto 0;
+}
+.speaker-page-arrow{
+  width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--slate);
+  background:var(--chalk);color:var(--slate);
+  font:600 22px/1 'Epilogue',Arial,sans-serif;
+  cursor:pointer;transition:background .2s,color .2s,transform .2s;
+}
+.speaker-page-arrow:hover{background:var(--slate);color:var(--chalk);transform:translateY(-2px)}
+.speaker-page-arrow:disabled{opacity:.28;cursor:not-allowed;transform:none}
+.speaker-page-status{font:600 12px/1 'Epilogue',Arial,sans-serif;letter-spacing:.08em}
+@media(max-width:1000px){.speakers-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}}
+@media(max-width:700px){.speakers-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.speaker-teaser{min-height:220px;aspect-ratio:auto}.festival-topbar-track{font-size:9px}}
+/* District and BookMyShow stay chalk/off-white; hover reverses to white, not dark */
+.ticket-partner{
+  background:var(--chalk) !important;
+  color:var(--slate) !important;
+  border-color:var(--slate) !important;
+}
+.ticket-partner:hover,
+.ticket-partner:focus-visible{
+  background:#fff !important;
+  color:var(--slate) !important;
+  border-color:var(--slate) !important;
+}
+
+
+/* Editorial date and venue line: information, never button-shaped */
+.hero .festival-meta{
+  display:flex;align-items:center;flex-wrap:wrap;gap:13px;
+  margin-top:25px;padding:0;border:0;
+  font:600 12px/1.5 var(--sans);
+  letter-spacing:.04em;text-transform:uppercase;
+}
+.hero .festival-meta span{border:0;padding:0;background:none}
+.hero .festival-meta .meta-divider{color:var(--pink);font-size:16px}
+
+/* Slim, typographic festival ticker */
+.festival-topbar{
+  height:38px !important;
+  background:var(--pink) !important;
+  color:var(--slate) !important;
+  border-bottom:1px solid rgba(5,5,5,.18);
+}
+.festival-topbar-track{
+  gap:24px;
+  font-size:10px;
+  letter-spacing:.13em;
+  font-weight:700;
+}
+.festival-topbar-track i{color:var(--slate);opacity:.7}
+
+/* Speaker announcement */
+.speaker-announcement{
+  margin:18px auto 0;
+  text-align:center;
+  font:500 12px/1.5 var(--sans);
+  letter-spacing:.025em;
+  color:rgba(5,5,5,.72);
+}
+
+/* Ticket partner buttons: exact off-white fill, white on hover, dark logo remains legible */
+.hero-actions.ticket-stack .ticket-secondary a.ticket-partner,
+.ticket-secondary a.ticket-partner,
+a.cta.ticket-partner{
+  background:#F9EFDC !important;
+  background-color:#F9EFDC !important;
+  color:#050505 !important;
+  border:1.5px solid #050505 !important;
+  box-shadow:none !important;
+}
+.hero-actions.ticket-stack .ticket-secondary a.ticket-partner:hover,
+.hero-actions.ticket-stack .ticket-secondary a.ticket-partner:focus-visible,
+.ticket-secondary a.ticket-partner:hover,
+.ticket-secondary a.ticket-partner:focus-visible,
+a.cta.ticket-partner:hover{
+  background:#FFFFFF !important;
+  background-color:#FFFFFF !important;
+  color:#050505 !important;
+  border-color:#050505 !important;
+}
+.ticket-partner img{background:transparent !important;mix-blend-mode:multiply}
+
+/* Social links for the festival itself */
+.lecture-social{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+}
+.lecture-social .social-label{
+  font:600 11px/1.3 var(--sans);
+  letter-spacing:.06em;text-transform:uppercase;
+  margin-right:4px;
+}
+.lecture-social a{
+  width:30px;height:30px;border:1px solid rgba(5,5,5,.45);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:#050505;transition:background .2s,color .2s,border-color .2s;
+}
+.lecture-social a svg{width:15px;height:15px;fill:currentColor;display:block}
+.lecture-social a:hover{background:#fff;border-color:#050505;color:#050505;opacity:1}
+@media(max-width:600px){
+ .hero .festival-meta{gap:8px;font-size:10px}
+ .lecture-social{justify-content:center}
+ .lecture-social .social-label{width:100%;text-align:center;margin-bottom:4px}
+}
+
+
+/* Header ticker: black, white type, brand-colour separators. */
+.festival-topbar{background:#050505!important;color:#fff!important;height:34px!important;max-width:100%;overflow:hidden}
+.festival-topbar-track{color:#fff!important;white-space:nowrap;gap:22px;animation:festivalTopbarScroll 38s linear infinite}
+.festival-topbar-track span{color:#fff!important}
+.festival-topbar-track i{font-style:normal;opacity:1}
+.festival-topbar-track .sep-blue{color:#09B2E4!important}
+.festival-topbar-track .sep-pink{color:#FF538F!important}
+.festival-topbar-track .sep-green{color:#25AC06!important}
+
+/* Hero social icons live between date/venue and booking links. */
+.hero-social{display:flex;align-items:center;gap:10px;margin-top:16px;margin-bottom:2px}
+.hero-social a{width:34px;height:34px;border-radius:50%;border:1px solid #050505;display:flex;align-items:center;justify-content:center;color:#050505;background:transparent}
+.hero-social a svg{width:16px;height:16px;fill:currentColor;display:block}
+.hero-social a:hover{background:#fff;color:#050505}
+@media(max-width:700px){.hero-social{margin-top:12px}}
+
+/* Announcement card sits alongside the speaker cards. */
+.speaker-teaser{
+  min-height:100%; aspect-ratio:4/5; padding:22px;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:16px; text-align:center; border:1px solid rgba(5,5,5,.25);
+  background:linear-gradient(145deg,rgba(9,178,228,.12),rgba(255,83,143,.12),rgba(37,172,6,.12));
+}
+.speaker-teaser p{font:600 15px/1.5 var(--sans);color:#050505}
+.announcement-spark{font-size:28px;color:#FF538F;flex:0 0 auto}
+
+/* Put the academic promise first in the manifesto hierarchy. */
+.manifesto-aside{font-size:.82em;line-height:1.2;opacity:.9}
+
+
+/* Final layout refinements */
+nav{padding-top:18px !important;padding-bottom:18px !important}
+.lecture-social a{border-color:rgba(5,5,5,.15);background:#fff}
+.lecture-social a:hover{transform:translateY(-2px);background:#fff}
+.lecture-social a svg{overflow:visible}
+.speaker-teaser{box-shadow:0 8px 24px rgba(5,5,5,.10)}
+@media(max-width:700px){.speaker-teaser{min-height:220px;aspect-ratio:auto}}
+</style>
+<link href="assets/festival-icon-1.svg" rel="icon" type="image/svg+xml"/>
+<link rel="canonical" href="https://lecturefestival.com/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Lecture Festival"/>
+<meta property="og:title" content="Lecture Festival™ | 19–20 December 2026, Bengaluru"/>
+<meta property="og:description" content="Join Lecture Festival in Bengaluru on 19–20 December 2026 for 36 talks across science, culture and public life."/>
+<meta property="og:url" content="https://lecturefestival.com/"/>
+<meta property="og:image" content="https://lecturefestival.com/assets/og-lecture-festival.png"/>
+<meta property="og:image:secure_url" content="https://lecturefestival.com/assets/og-lecture-festival.png"/>
+<meta property="og:image:type" content="image/png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Lecture Festival logo on a warm cream background with the dates 19–20 December 2026 and Jayamahal Palace, Bengaluru."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Lecture Festival™ | 19–20 December 2026, Bengaluru"/>
+<meta name="twitter:description" content="Join Lecture Festival in Bengaluru on 19–20 December 2026 for 36 talks across science, culture and public life."/>
+<meta name="twitter:image" content="https://lecturefestival.com/assets/og-lecture-festival.png"/>
+<style id="speaker-lightbox-styles">
+.speaker-card:not(.speaker-teaser) img{cursor:zoom-in;transition:transform .2s ease}
+.speaker-card:not(.speaker-teaser):focus-within{outline:2px solid currentColor;outline-offset:4px}
+.speaker-lightbox{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:60px 76px;background:rgba(8,8,8,.94)}
+.speaker-lightbox.is-open{display:flex}
+.speaker-lightbox img{display:block;max-width:min(88vw,1400px);max-height:88vh;width:auto;height:auto;object-fit:contain;box-shadow:0 18px 70px rgba(0,0,0,.45)}
+.speaker-lightbox-close{position:absolute;top:12px;right:18px;border:0;background:transparent;color:#fff;font:300 42px/1 Arial,sans-serif;cursor:pointer;padding:8px 14px;z-index:2}
+.speaker-lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);border:1px solid rgba(255,255,255,.65);border-radius:50%;width:48px;height:48px;background:rgba(255,255,255,.1);color:#fff;font:28px/1 Arial,sans-serif;cursor:pointer;display:grid;place-items:center;z-index:2}
+.speaker-lightbox-prev{left:18px}.speaker-lightbox-next{right:18px}
+.speaker-lightbox-nav:hover{background:rgba(255,255,255,.25)}
+.speaker-lightbox-caption{position:absolute;left:20px;bottom:14px;color:#fff;font:12px/1.4 'Epilogue',Arial,sans-serif;opacity:.8}
+@media(max-width:600px){.speaker-lightbox{padding:54px 48px}.speaker-lightbox img{max-width:88vw;max-height:82vh}.speaker-lightbox-close{top:8px;right:8px}.speaker-lightbox-nav{width:38px;height:38px;font-size:23px}.speaker-lightbox-prev{left:5px}.speaker-lightbox-next{right:5px}}
+</style>
+<style id="speaker-filter-ticket-styles">
+.navlinks{display:flex !important;gap:clamp(10px,2vw,25px);flex-wrap:wrap;justify-content:flex-end}
+.navlinks a{white-space:nowrap}
+.speakers-section{scroll-margin-top:24px}
+.speakers-grid{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:16px}
+.speaker-card[hidden]{display:none !important}
+.speaker-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain !important;object-position:center !important;background:var(--chalk)}
+.speaker-filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 auto 34px;max-width:1080px}
+.speaker-filter{border:1.5px solid var(--slate);background:transparent;color:var(--slate);padding:9px 12px;font:700 10px/1.2 var(--sans);letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+.speaker-filter:hover,.speaker-filter[aria-pressed="true"]{background:var(--slate);color:var(--chalk)}
+.speaker-name-card{aspect-ratio:4/5;display:grid;place-items:center;background:var(--chalk);padding:16px;text-align:center}
+.speaker-name-card strong{display:block;font:700 clamp(20px,2vw,32px)/.95 var(--serif)}
+.speaker-name-card span{display:block;margin-top:12px;font:700 10px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.ticket-options{display:flex;flex-direction:column;align-items:center;gap:15px;margin-top:28px}
+.ticket-primary{min-width:min(100%,360px);min-height:66px;padding:15px 22px;font-size:13px;gap:14px;background:var(--chalk);color:var(--slate)}
+.ticket-primary img{width:100px;height:36px;object-fit:contain}
+.ticket-secondary{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.ticket-partner{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--chalk);color:var(--slate);border:1.5px solid var(--slate);padding:10px 13px}
+.ticket-partner img{width:112px;height:42px;object-fit:contain}
+.ticket-partner:hover{background:var(--slate);color:var(--chalk)}
+@media(max-width:1000px){.speakers-grid{grid-template-columns:repeat(4,minmax(0,1fr)) !important}}
+@media(max-width:700px){
+ .navin{align-items:flex-start}
+ .navlinks{gap:10px;font-size:8px}
+ .speakers-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px}
+ .speaker-filter{padding:8px 9px;font-size:9px}
+ .ticket-options{align-items:stretch}
+ .ticket-primary{width:100%}
+ .ticket-secondary{display:grid;grid-template-columns:1fr}
+ .ticket-partner{width:100%}
+}
+</style>
+
+<style id="final-speaker-order-and-ticket-cta">
+/* Main Offlyn ticket button */
+.hero-actions .subscribe-cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:18px;
+  width:min(100%,390px);min-height:88px;padding:20px 30px;
+  font-size:16px;letter-spacing:.11em;font-weight:800;
+  border-width:2px;
+}
+.hero-actions .subscribe-cta img{
+  display:block;width:142px;height:44px;max-width:45%;
+  object-fit:contain;
+}
+.hero-actions .subscribe-cta span{white-space:nowrap}
+@media(max-width:700px){
+  .hero-actions .subscribe-cta{width:100%;min-height:78px;padding:16px 20px;font-size:14px}
+  .hero-actions .subscribe-cta img{width:122px;height:38px}
+}
+/* Keep the five-column desktop grid and the compact mobile presentation. */
+@media(min-width:1001px){.speakers-grid{grid-template-columns:repeat(5,minmax(0,1fr)) !important}}
+</style>
+
+
+<style id="animated-ticket-booking">
+.ticket-stack{
+  width:min(100%,620px);
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:14px!important;
+  margin:28px auto 0!important;
+}
+.ticket-stack a{
+  box-sizing:border-box;
+  text-decoration:none!important;
+}
+.ticket-stack .ticket-main{
+  width:min(100%,460px)!important;
+  min-height:94px!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:16px!important;
+  padding:18px 30px!important;
+  border:2px solid #211b19!important;
+  border-radius:12px!important;
+  background:#fff8eb!important;
+  color:#211b19!important;
+  box-shadow:0 5px 0 #211b19!important;
+  animation:offlynNudge 3.6s ease-in-out infinite;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.ticket-stack .ticket-book-label{
+  display:inline-block;
+  font-family:inherit;
+  font-size:clamp(16px,2vw,20px);
+  line-height:1;
+  font-weight:800;
+  letter-spacing:0;
+  white-space:nowrap;
+}
+.ticket-stack .ticket-main .ticket-book-label{font-size:23px}
+.ticket-stack .ticket-main img{
+  display:block!important;
+  width:190px!important;
+  max-width:52%!important;
+  height:52px!important;
+  object-fit:contain!important;
+  background:transparent!important;
+}
+.ticket-stack .ticket-secondary{
+  width:min(100%,460px)!important;
+  display:grid!important;
+  grid-template-columns:1fr 1fr!important;
+  gap:12px!important;
+}
+.ticket-stack .ticket-secondary .cta{
+  min-height:62px!important;
+  padding:12px 15px!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+  border:1.5px solid #211b19!important;
+  border-radius:9px!important;
+  background:transparent!important;
+  color:#211b19!important;
+  box-shadow:none!important;
+  font-size:14px!important;
+  font-weight:800!important;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.ticket-stack .ticket-secondary img{
+  display:block!important;
+  width:108px!important;
+  max-width:54%!important;
+  height:30px!important;
+  object-fit:contain!important;
+  background:transparent!important;
+}
+.ticket-stack .ticket-main:hover{
+  animation-play-state:paused;
+  transform:translateY(-4px)!important;
+  box-shadow:0 9px 0 #211b19!important;
+  background:#ffffff!important;
+}
+.ticket-stack .ticket-secondary .cta:hover{
+  transform:translateY(-3px)!important;
+  background:#211b19!important;
+  color:#fff8eb!important;
+}
+@keyframes offlynNudge{
+  0%,88%,100%{transform:translateY(0)}
+  92%{transform:translateY(-3px)}
+  96%{transform:translateY(0)}
+}
+@media(max-width:600px){
+  .ticket-stack{gap:11px!important;margin-top:22px!important}
+  .ticket-stack .ticket-main{min-height:82px!important;padding:15px 18px!important;gap:12px!important}
+  .ticket-stack .ticket-main img{width:145px!important;height:40px!important}
+  .ticket-stack .ticket-main .ticket-book-label{font-size:19px}
+  .ticket-stack .ticket-secondary{gap:8px!important}
+  .ticket-stack .ticket-secondary .cta{min-height:58px!important;padding:10px 7px!important;gap:6px!important}
+  .ticket-stack .ticket-secondary img{width:88px!important;height:25px!important}
+  .ticket-stack .ticket-secondary .ticket-book-label{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .ticket-stack .ticket-main{animation:none!important}
+  .ticket-stack a{transition:none!important}
+}
+</style>
+
+
+<style id="ticket-partner-hover-contrast-fix">
+/* Keep the dark partner wordmarks readable on hover, in both booking areas. */
+.ticket-stack .ticket-secondary .cta,
+.ticket-stack .ticket-secondary .cta:hover,
+.ticket-stack .ticket-secondary .cta:focus-visible{
+  background:#fff8eb!important;
+  color:#211b19!important;
+}
+.ticket-stack .ticket-secondary .cta:hover,
+.ticket-stack .ticket-secondary .cta:focus-visible{
+  transform:translateY(-3px)!important;
+  box-shadow:0 4px 0 rgba(33,27,25,.22)!important;
+}
+.ticket-stack .ticket-secondary .cta img,
+.ticket-stack .ticket-secondary .cta:hover img,
+.ticket-stack .ticket-secondary .cta:focus-visible img{
+  opacity:1!important;
+  filter:none!important;
+  background:transparent!important;
+}
+</style>
+
+
+<style id="three-halls-dot-filters">
+.hall-dot-filters{
+  display:flex;align-items:center;justify-content:center;gap:15px;
+  margin:16px auto 24px;
+}
+.hall-dot{
+  appearance:none;-webkit-appearance:none;
+  width:28px;height:28px;min-width:28px;
+  border:0;border-radius:50%;padding:0;cursor:pointer;
+  opacity:1;transform:scale(1);
+  box-shadow:0 0 0 3px var(--chalk),0 0 0 4px var(--slate);
+  transition:transform .18s ease,opacity .18s ease,box-shadow .18s ease;
+}
+.hall-dot-all{background:var(--slate);display:flex;align-items:center;justify-content:center}
+.hall-dot-all img{width:21px;height:21px;display:block;border-radius:50%;object-fit:cover}
+.hall-dot-things{background:var(--splash)}
+.hall-dot-people{background:var(--pink)}
+.hall-dot-planet{background:var(--sprout)}
+.hall-dot[aria-pressed="true"]{transform:scale(1.12);box-shadow:0 0 0 3px var(--chalk),0 0 0 5px var(--slate)}
+.hall-dot[aria-pressed="false"]{opacity:.28;transform:scale(.86);box-shadow:none}
+.hall-dot:hover{transform:scale(1.2)}
+.hall-dot:focus-visible{outline:2px solid var(--slate);outline-offset:7px}
+@media(prefers-reduced-motion:reduce){.hall-dot{transition:none}}
+</style>
+<style id="partner-buttons-white-hover">
+/* Match the partner-button hover treatment to the Offlyn button. */
+.ticket-stack .ticket-secondary .cta,
+.ticket-stack .ticket-secondary .cta:hover,
+.ticket-stack .ticket-secondary .cta:focus-visible,
+.ticket-partner:hover,
+.ticket-partner:focus-visible{
+  background:#ffffff!important;
+  color:#211b19!important;
+  border-color:#211b19!important;
+}
+.ticket-stack .ticket-secondary .cta:hover,
+.ticket-stack .ticket-secondary .cta:focus-visible,
+.ticket-partner:hover,
+.ticket-partner:focus-visible{
+  transform:translateY(-3px)!important;
+  box-shadow:0 5px 0 #211b19!important;
+}
+.ticket-stack .ticket-secondary .cta img,
+.ticket-stack .ticket-secondary .cta:hover img,
+.ticket-stack .ticket-secondary .cta:focus-visible img,
+.ticket-partner:hover img,
+.ticket-partner:focus-visible img{
+  opacity:1!important;
+  filter:none!important;
+  background:transparent!important;
+}
+</style>
+
+
+
+
+
+<style id="experience-section-redesign">
+/* Font system: Fraunces for display titles, Epilogue for all supporting copy. */
+body, p, li, button, input, .section-label, .meta, .tags,
+.navlinks, .theme-num, .experience-bullets, .experience-slider-controls {
+  font-family:'Epilogue',Arial,sans-serif!important;
+}
+h1,h2,h3,.headline,.no-panels-section h2,.theme h3 {
+  font-family:'Fraunces',Georgia,serif!important;
+}
+.themes{padding-top:85px;padding-bottom:90px}
+.experience{
+  background:var(--slate);
+  color:var(--chalk);
+  padding:88px 0 92px;
+}
+.experience-heading{
+  text-align:center;
+  max-width:900px;
+  margin:0 auto 36px;
+}
+.experience .section-label{color:var(--chalk)!important}
+.experience-heading .headline{
+  color:var(--chalk);
+  font-size:clamp(38px,5.2vw,68px);
+  line-height:1.04;
+  margin:0 auto;
+}
+.experience-heading .pink{color:var(--pink)}
+.experience-bullets{
+  list-style:none;
+  max-width:880px;
+  margin:0 auto 42px;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 38px;
+  border-top:1px solid rgba(249,239,220,.28);
+}
+.experience-bullets li{
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+  padding:20px 0;
+  color:var(--chalk);
+  font-size:clamp(15px,1.4vw,18px);
+  line-height:1.55;
+  border-bottom:1px solid rgba(249,239,220,.28);
+}
+.experience-bullets strong{color:#fff;font-weight:700}
+.experience-bullet{
+  flex:0 0 9px;
+  width:9px;height:9px;
+  margin-top:8px;
+  border-radius:50%;
+  background:var(--sprout);
+  box-shadow:0 0 0 4px rgba(37,172,6,.14);
+}
+.experience-slider{
+  width:min(100%,1040px);
+  margin:0 auto;
+}
+.experience-slides{
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:16/9;
+  background:#161616;
+  border:1px solid rgba(249,239,220,.2);
+}
+.experience-slide{
+  position:absolute;
+  inset:0;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .7s ease,visibility .7s ease;
+}
+.experience-slide.is-active{
+  opacity:1;
+  visibility:visible;
+}
+.experience-slide img{
+  display:block;
+  width:100%;height:100%;
+  object-fit:cover;
+}
+.experience-slider-controls{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+  margin-top:17px;
+}
+.experience-prev,.experience-next{
+  width:36px;height:36px;
+  border:1px solid rgba(249,239,220,.5);
+  border-radius:50%;
+  background:transparent;
+  color:var(--chalk);
+  font-size:18px;
+  cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.experience-prev:hover,.experience-next:hover{
+  background:var(--chalk);color:var(--slate);border-color:var(--chalk);
+}
+.experience-slider-dots{display:flex;align-items:center;gap:8px}
+.experience-slider-dot{
+  width:7px;height:7px;padding:0;
+  border:0;border-radius:50%;
+  background:rgba(249,239,220,.35);
+  cursor:pointer;
+}
+.experience-slider-dot.is-active{
+  background:var(--sprout);
+  transform:scale(1.45);
+}
+@media(max-width:700px){
+  .themes{padding-top:65px;padding-bottom:65px}
+  .experience{padding:66px 0 70px}
+  .experience-heading{margin-bottom:26px}
+  .experience-bullets{grid-template-columns:1fr;margin-bottom:28px}
+  .experience-bullets li{padding:15px 0}
+  .experience-slides{aspect-ratio:4/3}
+  .experience-slider-controls{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .experience-slide{transition:none}
+}
+</style>
+
+
+<style id="requested-layout-corrections-v11">
+/* Keep the four section links fully below the ticker, never underneath it. */
+nav{top:34px!important;padding:12px 0!important;z-index:19!important}
+.navlinks{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:clamp(12px,2.4vw,30px)!important}
+.navlinks a{display:inline-flex;align-items:center;min-height:38px;padding:8px 2px;white-space:nowrap}
+.hero{padding-top:82px!important;padding-bottom:0!important;min-height:auto!important}
+.hero-logo-space{margin:0 auto 24px!important}
+.hero-logo-space .hero-logo{width:190px!important}
+@media(max-width:700px){
+  nav{top:34px!important;padding:8px 0!important}
+  .navlinks{gap:5px 14px!important;font-size:9px!important}
+  .navlinks a{min-height:32px;padding:6px 0}
+  .hero{padding-top:82px!important}
+  .hero-logo-space{margin-bottom:18px!important}
+  .hero-logo-space .hero-logo{width:145px!important}
+}
+/* Three Halls first, on chalk; Speakers follow on white. */
+.themes{background:#F9EFDC!important}
+.speakers-section{background:#fff!important}
+/* The announcement belongs only at the end of the final speaker page. */
+.speaker-teaser[hidden]{display:none!important}
+.speaker-teaser{background:#FF538F!important;border:0!important;box-shadow:none!important}
+/* Keep each of the four experience points left-aligned, including wrapped lines. */
+.experience-bullets{display:grid!important;grid-template-columns:1fr!important;max-width:900px!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
+.experience-bullets li{display:flex!important;align-items:flex-start!important;justify-content:flex-start!important;text-align:left!important;width:100%!important}
+.experience-bullets li > span:last-child{display:block!important;flex:1 1 auto!important;text-align:left!important;margin:0!important}
+.experience-bullet{flex:0 0 9px!important}
+</style>
+
+
+<style id="measured-landing-adjustment-v13">
+/* Preserve the existing hero scale and visual rhythm; reclaim only a little vertical space. */
+.hero{padding-top:70px!important;padding-bottom:0!important;min-height:auto!important}
+.hero-grid{gap:38px!important}
+.hero-logo-space{margin-bottom:20px!important}
+.hero .sub{margin-top:21px!important}
+.hero .festival-meta{margin-top:21px!important}
+.hero-social{margin-top:13px!important}
+.ticket-stack{margin-top:23px!important;gap:12px!important}
+
+/* Offlyn is the primary ticket action: white at rest, chalk/off-white on hover. */
+.ticket-stack .ticket-main{
+  background:#FFFFFF!important;
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease!important;
+}
+.ticket-stack .ticket-main:hover,
+.ticket-stack .ticket-main:focus-visible{
+  background:#F9EFDC!important;
+}
+
+/* Strong visual separation between the Three Halls section and the landing page. */
+.themes{background:#050505!important;color:#F9EFDC!important}
+.themes .headline,
+.themes .section-head p,
+.themes .section-label{color:#F9EFDC!important}
+.themes .theme{color:#050505!important}
+@media(max-width:700px){
+  .hero{padding-top:68px!important}
+  .hero-grid{gap:32px!important}
+  .hero-logo-space{margin-bottom:16px!important}
+  .hero .sub{margin-top:17px!important}
+  .hero .festival-meta{margin-top:17px!important}
+  .hero-social{margin-top:11px!important}
+  .ticket-stack{margin-top:19px!important;gap:10px!important}
+}
+</style>
+
+
+<style id="final-requested-refinements-v15">
+/* Offlyn brand-inspired purple hover; retain the black offset shadow throughout. */
+.ticket-stack .ticket-main{
+  background:#FFFFFF!important;
+  color:#211b19!important;
+  box-shadow:0 5px 0 #211b19!important;
+  transition:background .2s ease,color .2s ease,transform .2s ease!important;
+}
+.ticket-stack .ticket-main:hover,
+.ticket-stack .ticket-main:focus-visible{
+  background:#7451D8!important;
+  color:#FFFFFF!important;
+  box-shadow:0 5px 0 #211b19!important;
+  transform:translateY(-2px)!important;
+}
+.ticket-stack .ticket-main:hover .ticket-book-label,
+.ticket-stack .ticket-main:focus-visible .ticket-book-label{color:#FFFFFF!important}
+.ticket-stack .ticket-main:hover img,
+.ticket-stack .ticket-main:focus-visible img{
+  filter:brightness(0) invert(1)!important;
+}
+
+/* Bring the ticket button up by reducing only the gap after social links. */
+.ticket-stack{margin-top:7px!important}
+
+/* A more considered final-card treatment for the speaker announcement. */
+.speaker-teaser{
+  background:#211b19!important;
+  color:#F9EFDC!important;
+  border:1px solid rgba(249,239,220,.25)!important;
+  box-shadow:0 8px 24px rgba(5,5,5,.12)!important;
+  padding:28px!important;
+}
+.speaker-teaser > div,
+.speaker-teaser .teaser-copy{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:16px!important;
+}
+.speaker-teaser .announcement-spark{
+  color:#7451D8!important;
+  font-size:32px!important;
+  line-height:1!important;
+}
+.speaker-teaser .teaser-kicker{
+  color:#C4B4F3!important;
+  font-family:'Epilogue',sans-serif!important;
+  font-size:10px!important;
+  font-weight:700!important;
+  letter-spacing:.12em!important;
+  line-height:1.4!important;
+}
+.speaker-teaser strong{
+  color:#F9EFDC!important;
+  font-family:'Fraunces',Georgia,serif!important;
+  font-size:clamp(30px,3vw,43px)!important;
+  font-weight:700!important;
+  line-height:.98!important;
+  letter-spacing:normal!important;
+}
+.speaker-teaser strong em{color:#BBA7F4!important;font-style:normal!important}
+.speaker-teaser p{
+  color:#F9EFDC!important;
+  font-family:'Epilogue',sans-serif!important;
+  font-size:14px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:normal!important;
+  max-width:230px!important;
+}
+/* Supporting copy stays Epilogue; display headings retain the existing Fraunces styling. */
+.experience-bullets li,
+.themes .section-head p,
+.hero .sub,
+.partner-copy p,
+.about-pov-copy,
+.tickets .wrap > p{
+  font-family:'Epilogue',Arial,sans-serif!important;
+  letter-spacing:normal!important;
+}
+.experience-heading .headline,
+.themes .headline,
+.hero h1,
+.about-pov .headline,
+.partner .headline{
+  font-family:'Fraunces',Georgia,serif!important;
+  font-weight:700!important;
+  letter-spacing:normal!important;
+}
+</style>
+
+
+<style id="specific-final-tweaks-v16">
+/* Keep the first phrase on one line without compressing the rest of the hero. */
+
+/* Hero headline: Fraunces Black, natural letter spacing. */
+.hero h1{
+  font-family:'Fraunces',Georgia,serif!important;
+  font-weight:900!important;
+  font-variation-settings:"wght" 900!important;
+  letter-spacing:-.025em!important;
+  line-height:1.12!important;
+  font-size:clamp(29px,3.15vw,43px)!important;
+}
+.hero-tagline-first{white-space:nowrap!important}
+@media(max-width:700px){
+ .hero-tagline-first{white-space:normal!important}
+ .hero h1{font-size:clamp(32px,8vw,42px)!important}
+}
+/* Announcement: playful Fraunces headline with Epilogue supporting copy, inside the three-hall frame. */
+.speaker-teaser{
+  background:linear-gradient(#F9EFDC,#F9EFDC) padding-box,
+    linear-gradient(135deg,#09B2E4 0%,#FF538F 50%,#25AC06 100%) border-box!important;
+  border:5px solid transparent!important;
+  color:#050505!important;
+  padding:22px!important;
+  box-shadow:0 8px 24px rgba(5,5,5,.12)!important;
+}
+.speaker-teaser .teaser-copy{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:18px!important;
+  max-width:250px!important;
+}
+.speaker-teaser .teaser-copy strong{
+  display:block!important;
+  color:#050505!important;
+  font-family:'Fraunces',Georgia,serif!important;
+  font-size:clamp(27px,2.6vw,38px)!important;
+  font-weight:900!important;
+  line-height:.94!important;
+  letter-spacing:-.035em!important;
+  transform:rotate(-3deg);
+}
+.speaker-teaser .teaser-copy p{
+  
+  color:#FFFFFF!important;
+  font-family:'Epilogue',Arial,sans-serif!important;
+  font-size:clamp(13px,1.15vw,15px)!important;
+  font-weight:300!important;
+  line-height:1.55!important;
+  letter-spacing:normal!important;
+  max-width:220px!important;
+  margin:0!important;
+}
+@media(max-width:700px){
+ .speaker-teaser .teaser-copy strong{font-size:clamp(27px,7vw,36px)!important}
+ .speaker-teaser .teaser-copy p{font-size:13px!important}
+}
+</style>
+
+
+<style id="desktop-about-pov-line-spacing">
+@media(min-width:701px){
+  .about-pov-copy{line-height:1.9 !important;}
+}
+</style>
+
+
+<style id="festival-credit-desktop-line-spacing">
+@media(min-width:701px){
+  .festival-credit .section-label{
+    line-height:2 !important;
+  }
+  .festival-credit .pov-link{
+    text-underline-offset:2px !important;
+  }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Event",
+      "@id": "#lecture-festival",
+      "name": "Lecture Festival",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "location": {
+        "@type": "Place",
+        "name": "Jayamahal Palace Grounds",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressCountry": "IN"
+        }
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "When Protests Change Politics",
+      "description": "What happens between taking to the streets and actually changing politics?",
+      "creator": {
+        "@type": "Person",
+        "name": "Zoya Hasan"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "What the Hell Just Happened in AI?",
+      "description": "The great shift of 2026, and what 2027 looks like",
+      "creator": {
+        "@type": "Person",
+        "name": "Paras Chopra"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "From Ragi Mudde to Maggi: The Political Ecology of Food",
+      "description": "How do nature, culture, and power shape what we eat?",
+      "creator": {
+        "@type": "Person",
+        "name": "Amita Baviskar"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Whole Numbers & Half-Truths",
+      "description": "What data can and cannot tell us about modern India",
+      "creator": {
+        "@type": "Person",
+        "name": "Rukmini S."
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Origin of Life",
+      "description": "How dead chemicals mingle, self-organise and possibly invent life?",
+      "creator": {
+        "@type": "Person",
+        "name": "Shashi Thutupalli"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Off-roading on an Alien World",
+      "description": "Martian tales from a former NASA engineer",
+      "creator": {
+        "@type": "Person",
+        "name": "Nimisha Mittal"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Fusion Energy in a Bottle",
+      "description": "How magnetic fields could make confining fusion energy possible on Earth",
+      "creator": {
+        "@type": "Person",
+        "name": "Amitava Bhattacharjee"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "A Brief History of the Electric Guitar",
+      "description": "Chronicling the 100 years of innovation",
+      "creator": {
+        "@type": "Person",
+        "name": "Bruce Lee Mani"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Einstein's Messengers",
+      "description": "Listening to the ripples of spacetime: the fascinating story of gravitational waves",
+      "creator": {
+        "@type": "Person",
+        "name": "Parameswaran Ajith"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Why Are Animals Colourful?",
+      "description": "Understanding sex and danger in the wild",
+      "creator": {
+        "@type": "Person",
+        "name": "Maria Thaker"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Gender and Patriarchy Explained",
+      "description": "So... who decided what a man or woman should be?",
+      "creator": {
+        "@type": "Person",
+        "name": "Gita Chadha"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Brain's GPS",
+      "description": "What can AI learn from the brain?",
+      "creator": {
+        "@type": "Person",
+        "name": "Sarthak Chandra"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "What's In A Name?",
+      "description": "Great Trivia, Terrible Jokes: A Trivia Comedy Show",
+      "creator": {
+        "@type": "Person",
+        "name": "Nipun and Mohit"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Neuroscience of Perception",
+      "description": "Why we can't yet make AIs perceive like us",
+      "creator": {
+        "@type": "Person",
+        "name": "SP Arun"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Tile Me More!",
+      "description": "From dominoes to lozenges, discover the beautiful mathematics of tiling",
+      "creator": {
+        "@type": "Person",
+        "name": "Arvind Ayyer"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Draw Your Conclusions",
+      "description": "The art and science of visual thinking",
+      "creator": {
+        "@type": "Person",
+        "name": "Kaustubh Khare"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Who's Running Your Body Clock?",
+      "description": "Inside the science of sleep, circadian rhythms and body time",
+      "creator": {
+        "@type": "Person",
+        "name": "Shaon Chakrabarti"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Game of Dholes",
+      "description": "Saving India's wild dogs amidst power, poachers and predators",
+      "creator": {
+        "@type": "Person",
+        "name": "Arjun Srivathsa"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Game Theory of War",
+      "description": "Why nations fight when everyone loses, and the hidden logic behind it",
+      "creator": {
+        "@type": "Person",
+        "name": "Anand Shrivastava"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Hindi Cheeni Bhai Why?",
+      "description": "What India should do to balance its relationship with China?",
+      "creator": {
+        "@type": "Person",
+        "name": "Manoj Kewalramani"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Beyond the Psychiatrist's Couch",
+      "description": "Privilege, stigma and access to mental health care across communities",
+      "creator": {
+        "@type": "Person",
+        "name": "Mukta Gundi",
+        "jobTitle": "Public Health Researcher",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Azim Premji University"
+        }
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Much Ado About 'Mothing'",
+      "description": "Why insects crash the light party and why evolution keeps them?",
+      "creator": {
+        "@type": "Person",
+        "name": "Pritha Dey"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "What the Helix a Genome?",
+      "description": "And why does it matter?",
+      "creator": {
+        "@type": "Person",
+        "name": "Ashwini Mohan"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Why is the Indian Government the Way It Is?",
+      "description": "The Hidden Logic of India's Governance",
+      "creator": {
+        "@type": "Person",
+        "name": "Pranay Kotasthane"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Let's Get The Heat Up This December",
+      "description": "Climate change & India's growing heat crisis",
+      "creator": {
+        "@type": "Person",
+        "name": "Apekshita Varshney"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Hidden Lives of Plants",
+      "description": "How plants stay rooted yet are mysteriously dynamic",
+      "creator": {
+        "@type": "Person",
+        "name": "Meghna Krishnadas"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Extra-dimensional Explorations",
+      "description": "Branes and the world beyond dimensions in string theory",
+      "creator": {
+        "@type": "Person",
+        "name": "K. Sridhar"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "How to Think in AI (Without Losing Your Mind)",
+      "description": "A feminist standup act on AI & tech culture",
+      "creator": {
+        "@type": "Person",
+        "name": "Aruna Rajan"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Pretty Old Cars of Bangalore",
+      "description": "Tracing Bengaluru's history through its automobiles",
+      "creator": {
+        "@type": "Person",
+        "name": "T. R. Raghunandan"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Six Ways Dark Matter Can Kill You",
+      "description": "How detecting the invisible, mysterious substance filling the universe may perhaps, possibly, maybe reveal a deadly surprise",
+      "creator": {
+        "@type": "Person",
+        "name": "Nirmal Raj"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Monkey Business",
+      "description": "What villages and forests reveal about macaques, gibbons & apes",
+      "creator": {
+        "@type": "Person",
+        "name": "Ishika Ramakrishna"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Machh, Mishti & the Myth of a Casteless Bengal",
+      "description": "An incisive teardown of Bengal's bhadralok",
+      "creator": {
+        "@type": "Person",
+        "name": "Tamoghna Halder"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Ten Million Fireflies",
+      "description": "What the night reveals when we learn to look: finding wonder, purpose, and policy in the dark",
+      "creator": {
+        "@type": "Person",
+        "name": "Sriram Murali"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Sh*t That Saves Us",
+      "description": "How Bengaluru’s wastewater predicts pandemics before we do",
+      "creator": {
+        "@type": "Person",
+        "name": "Farah Ishtiaq",
+        "jobTitle": "Epidemiologist",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Tata Institute for Genetics and Society"
+        }
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Fly Me to The Moon",
+      "description": "From Apollo to Chandrayaan: the history & the future of lunar exploration",
+      "creator": {
+        "@type": "Person",
+        "name": "Jatan Mehta"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Kuch Kuch Data Hai",
+      "description": "Come, fall in love with Bollywood with data visuals!",
+      "creator": {
+        "@type": "Person",
+        "name": "Surbhi Bhatia"
+      },
+      "isPartOf": {
+        "@id": "#lecture-festival"
+      }
+    }
+  ]
+}</script>
+
+<style id="timetable-carousel-styles">
+.timetable-section{background:#050505;padding:76px 0 0;overflow:hidden;width:100%}
+.timetable-section>.wrap{width:100%;max-width:none;margin:0;padding:0}
+.timetable-heading{text-align:center;margin:0 auto 34px;padding:0 24px}
+.timetable-heading .headline{margin:0 0 10px;color:#F9EFDC}
+.timetable-heading p{font-family:'Epilogue',Arial,sans-serif;margin:0 auto;font-size:clamp(13px,1.2vw,16px);line-height:1.35;max-width:900px;color:#F9EFDC}
+.timetable-carousel-wrap{position:relative;width:100%;max-width:none;margin:0;padding:0 25px 25px;box-sizing:border-box}
+.timetable-carousel{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:0;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:0}
+.timetable-carousel::-webkit-scrollbar{display:none}
+.timetable-slide{margin:0;min-width:0;width:100%;scroll-snap-align:start;background:#050505;text-align:center}
+.timetable-slide img{display:block;width:auto;max-width:100%;height:auto;max-height:100vh;object-fit:contain;margin:0 auto}
+.timetable-slide figcaption{font-family:'Epilogue',Arial,sans-serif;font-weight:700;font-size:18px;color:#F9EFDC;text-align:center;padding:14px 0 22px}
+.timetable-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:44px;height:44px;border:1px solid #F9EFDC;border-radius:50%;background:rgba(5,5,5,.85);color:#F9EFDC;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s ease,color .2s ease}
+.timetable-arrow:hover,.timetable-arrow:focus-visible{background:#F9EFDC;color:#050505}
+.timetable-prev{left:25px}.timetable-next{right:25px}
+@media(max-width:650px){.timetable-section{padding:56px 0 0}.timetable-heading{margin-bottom:24px;padding:0 16px}.timetable-carousel{grid-auto-columns:100%}.timetable-slide img{width:100%;max-height:none}.timetable-arrow{width:34px;height:34px;font-size:20px}.timetable-prev{left:25px}.timetable-next{right:25px}.timetable-slide figcaption{font-size:16px;padding:10px 0 18px}}
+@media(prefers-reduced-motion:reduce){.timetable-carousel{scroll-behavior:auto}.timetable-arrow{transition:none}}
+</style>
+</style>
+</head>
+<body>
+<div class="topbar brand-band" aria-hidden="true"></div>
+<div class="topbar festival-topbar" aria-label="Festival dates, venue and ticket offers">
+  <div class="festival-topbar-track">
+    <span>19–20 December 2026</span><i class="sep-blue">✳</i><span>Jayamahal Palace Grounds, Bengaluru</span><i class="sep-pink">✳</i><span>Use code GEEKY for 10% off on Offlyn</span><i class="sep-green">✳</i><span>Student discount available. DM us your ID card on Instagram.</span><i class="sep-pink">✳</i>
+    <span>19–20 December 2026</span><i class="sep-blue">✳</i><span>Jayamahal Palace Grounds, Bengaluru</span><i class="sep-pink">✳</i><span>Use code GEEKY for 10% off on Offlyn</span><i class="sep-green">✳</i><span>Student discount available. DM us your ID card on Instagram.</span><i class="sep-pink">✳</i>
+  </div>
+</div>
+<nav>
+<div class="wrap navin">
+<div class="navlinks">
+<a href="#speakers">Speakers</a>
+<a href="#themes">Three halls</a>
+<a href="#experience">Festival experience</a>
+<a href="#about-pov">About</a>
+</div>
+</div>
+</nav>
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div class="hero-logo-space">
+<svg class="logo logo-svg hero-logo" fill="none" height="321" viewbox="0 0 317 321" width="317" xmlns="http://www.w3.org/2000/svg">
+<path d="M266.868 57.5103L265.74 57.8037C265.378 57.9091 265.1 58.0671 264.904 58.2777C264.709 58.4734 264.611 58.7367 264.611 59.0677V82.8131C264.611 83.385 264.761 83.7913 265.062 84.032C265.363 84.2577 265.8 84.3706 266.372 84.3706H269.125C269.938 84.3706 270.653 84.2502 271.27 84.0094C271.887 83.7687 272.466 83.3323 273.008 82.7003C273.564 82.0532 274.129 81.1353 274.701 79.9465L276.303 76.5608C276.499 76.1695 276.732 75.9062 277.003 75.7708C277.289 75.6354 277.612 75.6203 277.973 75.7256C278.365 75.831 278.636 76.0191 278.786 76.2899C278.937 76.5457 278.952 76.8918 278.831 77.3282L276.687 85.7475C276.506 86.3644 276.281 86.8159 276.01 87.1018C275.754 87.4027 275.37 87.5532 274.859 87.5532C274.543 87.5532 274.219 87.4855 273.888 87.35C273.572 87.2146 273.203 87.0792 272.782 86.9438C272.376 86.8234 271.879 86.7632 271.292 86.7632H254.228C253.746 86.7632 253.385 86.6654 253.145 86.4697C252.919 86.2591 252.806 85.9882 252.806 85.6572C252.806 85.0553 253.122 84.6414 253.754 84.4157L254.883 84.1223C255.259 84.017 255.537 83.8665 255.718 83.6709C255.913 83.4602 256.011 83.1893 256.011 82.8583V59.0677C256.011 58.7367 255.913 58.4734 255.718 58.2777C255.537 58.0671 255.259 57.9091 254.883 57.8037L253.754 57.5103C253.122 57.2846 252.806 56.8708 252.806 56.2689C252.806 55.9228 252.919 55.6519 253.145 55.4563C253.385 55.2607 253.746 55.1628 254.228 55.1628H266.394C266.876 55.1628 267.229 55.2607 267.455 55.4563C267.696 55.6519 267.816 55.9228 267.816 56.2689C267.816 56.8708 267.5 57.2846 266.868 57.5103Z" fill="#050505"></path>
+<path d="M222.961 73.7619H235.895L235.962 76.2674H222.848L222.961 73.7619ZM225.895 85.6572C225.895 85.9882 225.782 86.2591 225.557 86.4697C225.331 86.6654 224.97 86.7632 224.473 86.7632H217.205C216.724 86.7632 216.362 86.6654 216.122 86.4697C215.881 86.2591 215.761 85.9882 215.761 85.6572C215.761 85.4014 215.828 85.1907 215.964 85.0252C216.099 84.8596 216.317 84.6941 216.618 84.5286L217.228 84.2352C217.709 83.9944 218.108 83.6558 218.424 83.2194C218.74 82.768 219.056 82.0231 219.372 80.9848L225.918 60.106C226.159 59.3386 226.226 58.7818 226.121 58.4357C226.031 58.0746 225.722 57.7812 225.196 57.5554C224.804 57.3749 224.526 57.1868 224.36 56.9911C224.21 56.7955 224.135 56.5548 224.135 56.2689C224.135 55.9228 224.248 55.6519 224.473 55.4563C224.714 55.2607 225.083 55.1628 225.579 55.1628H237.994C238.49 55.1628 238.851 55.2607 239.077 55.4563C239.318 55.6519 239.438 55.9228 239.438 56.2689C239.438 56.5698 239.356 56.8181 239.19 57.0137C239.024 57.2093 238.776 57.3749 238.445 57.5103C238.069 57.6457 237.843 57.8413 237.768 58.0972C237.693 58.353 237.745 58.7593 237.926 59.316L245.172 81.7748C245.427 82.5573 245.683 83.1442 245.939 83.5354C246.195 83.9116 246.533 84.1825 246.955 84.348C247.391 84.5436 247.684 84.7317 247.835 84.9123C247.985 85.0929 248.061 85.3412 248.061 85.6572C248.061 85.9882 247.94 86.2591 247.7 86.4697C247.459 86.6654 247.09 86.7632 246.594 86.7632H235.579C235.082 86.7632 234.713 86.6654 234.473 86.4697C234.247 86.2591 234.134 85.9882 234.134 85.6572C234.134 85.3713 234.209 85.1455 234.36 84.98C234.525 84.7994 234.766 84.649 235.082 84.5286L236.098 84.2352C236.489 84.0847 236.669 83.874 236.639 83.6031C236.624 83.3323 236.527 82.8884 236.346 82.2714L228.852 58.4357L229.687 57.736L222.509 80.6011C222.299 81.2933 222.209 81.8651 222.239 82.3166C222.269 82.7529 222.434 83.1216 222.735 83.4226C223.051 83.7235 223.51 84.0094 224.112 84.2803L224.97 84.5512C225.256 84.6866 225.481 84.8371 225.647 85.0026C225.813 85.1531 225.895 85.3713 225.895 85.6572Z" fill="#050505"></path>
+<path d="M205.03 56.2689C205.03 55.9228 205.143 55.6519 205.369 55.4563C205.61 55.2607 205.971 55.1628 206.453 55.1628H213.675C214.172 55.1628 214.533 55.2607 214.759 55.4563C215 55.6519 215.12 55.9228 215.12 56.2689C215.12 56.5247 215.045 56.7353 214.894 56.9009C214.759 57.0664 214.526 57.2244 214.195 57.3749L213.45 57.6683C212.923 57.9091 212.472 58.2777 212.095 58.7743C211.719 59.2558 211.373 60.0007 211.057 61.0089L204.286 81.8651C204.09 82.467 203.955 82.9486 203.879 83.3097C203.804 83.6709 203.766 84.0471 203.766 84.4383V85.6572C203.766 86.0033 203.654 86.2741 203.428 86.4697C203.217 86.6654 202.946 86.7632 202.615 86.7632H195.663C195.317 86.7632 195.039 86.6654 194.828 86.4697C194.632 86.2741 194.535 85.9882 194.535 85.612V84.3932C194.535 84.1524 194.489 83.874 194.399 83.558C194.309 83.242 194.204 82.8884 194.083 82.4971L186.251 59.3612C186.085 58.8796 185.912 58.526 185.732 58.3003C185.551 58.0746 185.295 57.8865 184.964 57.736L184.197 57.4426C183.64 57.1868 183.362 56.7955 183.362 56.2689C183.362 55.9228 183.482 55.6519 183.723 55.4563C183.964 55.2607 184.325 55.1628 184.806 55.1628H196.747C197.243 55.1628 197.604 55.2607 197.83 55.4563C198.071 55.6519 198.191 55.9228 198.191 56.2689C198.191 56.5548 198.108 56.7805 197.943 56.946C197.792 57.1115 197.552 57.262 197.221 57.3974L196.092 57.6909C195.701 57.8413 195.453 58.0746 195.347 58.3906C195.257 58.6915 195.317 59.158 195.528 59.79L202.886 82.0231L200.674 84.0546L208.303 60.7832C208.559 60.0158 208.589 59.3837 208.394 58.8872C208.213 58.3906 207.724 57.9843 206.927 57.6683L205.979 57.3749C205.663 57.2394 205.422 57.0965 205.256 56.946C205.106 56.7955 205.03 56.5698 205.03 56.2689Z" fill="#050505"></path>
+<path d="M175.696 82.8583C175.696 83.1893 175.794 83.4602 175.989 83.6709C176.185 83.8665 176.463 84.017 176.825 84.1223L177.953 84.4157C178.585 84.6414 178.901 85.0553 178.901 85.6572C178.901 85.9882 178.781 86.2591 178.54 86.4697C178.314 86.6654 177.961 86.7632 177.479 86.7632H165.313C164.832 86.7632 164.47 86.6654 164.23 86.4697C164.004 86.2591 163.891 85.9882 163.891 85.6572C163.891 85.0553 164.207 84.6414 164.839 84.4157L165.968 84.1223C166.344 84.017 166.622 83.8665 166.803 83.6709C166.998 83.4602 167.096 83.1893 167.096 82.8583V59.0677C167.096 58.7367 166.998 58.4734 166.803 58.2777C166.622 58.0671 166.344 57.9091 165.968 57.8037L164.839 57.5103C164.207 57.2846 163.891 56.8708 163.891 56.2689C163.891 55.9228 164.004 55.6519 164.23 55.4563C164.47 55.2607 164.832 55.1628 165.313 55.1628H177.479C177.961 55.1628 178.314 55.2607 178.54 55.4563C178.781 55.6519 178.901 55.9228 178.901 56.2689C178.901 56.8708 178.585 57.2846 177.953 57.5103L176.825 57.8037C176.463 57.9091 176.185 58.0671 175.989 58.2777C175.794 58.4734 175.696 58.7367 175.696 59.0677V82.8583Z" fill="#050505"></path>
+<path d="M135.792 55.1628H152.112C152.698 55.1628 153.187 55.1026 153.579 54.9823C153.985 54.8468 154.346 54.7189 154.662 54.5985C154.993 54.4782 155.309 54.418 155.61 54.418C156.137 54.418 156.536 54.5534 156.806 54.8243C157.077 55.0801 157.296 55.524 157.461 56.156L158.928 63.8755C159.019 64.3269 158.981 64.6956 158.815 64.9815C158.665 65.2524 158.394 65.4254 158.003 65.5007C157.657 65.5759 157.341 65.5533 157.055 65.4329C156.784 65.2975 156.558 65.0342 156.378 64.6429C155.49 62.7469 154.715 61.3023 154.053 60.3092C153.406 59.316 152.781 58.6313 152.179 58.2552C151.592 57.8639 150.93 57.6683 150.193 57.6683H148.274V82.8583C148.274 83.1893 148.365 83.4602 148.545 83.6709C148.741 83.8665 149.019 84.017 149.38 84.1223L150.532 84.4157C151.164 84.6414 151.48 85.0553 151.48 85.6572C151.48 86.3945 150.998 86.7632 150.035 86.7632H137.891C137.395 86.7632 137.026 86.6654 136.785 86.4697C136.56 86.2591 136.447 85.9882 136.447 85.6572C136.447 85.0553 136.763 84.6414 137.395 84.4157L138.546 84.1223C138.907 84.017 139.178 83.8665 139.359 83.6709C139.554 83.4602 139.652 83.1893 139.652 82.8583V57.6683H137.711C137.004 57.6683 136.349 57.8639 135.747 58.2552C135.145 58.6464 134.513 59.3461 133.851 60.3543C133.204 61.3475 132.437 62.777 131.549 64.6429C131.353 65.0342 131.12 65.2975 130.849 65.4329C130.578 65.5533 130.262 65.5759 129.901 65.5007C129.525 65.4254 129.254 65.2524 129.088 64.9815C128.938 64.6956 128.908 64.3269 128.998 63.8755L130.465 56.156C130.616 55.524 130.826 55.0801 131.097 54.8243C131.368 54.5534 131.767 54.418 132.294 54.418C132.61 54.418 132.926 54.4782 133.242 54.5985C133.558 54.7189 133.911 54.8468 134.302 54.9823C134.709 55.1026 135.205 55.1628 135.792 55.1628Z" fill="#050505"></path>
+<path d="M113.168 87.4177C112.009 87.4177 111.016 87.2822 110.188 87.0114C109.361 86.7405 108.684 86.4697 108.157 86.1988C107.63 85.9279 107.216 85.7925 106.915 85.7925C106.63 85.7925 106.359 85.8828 106.103 86.0634C105.847 86.2289 105.599 86.4245 105.358 86.6502C105.117 86.8759 104.869 87.0716 104.613 87.2371C104.372 87.4177 104.109 87.508 103.823 87.508C103.477 87.508 103.184 87.4026 102.943 87.1919C102.717 86.9963 102.567 86.6578 102.491 86.1762L101.047 78.2084C100.987 77.8623 101.032 77.5689 101.182 77.3281C101.333 77.0874 101.581 76.9068 101.927 76.7864C102.303 76.651 102.627 76.6585 102.898 76.809C103.184 76.9444 103.432 77.2153 103.643 77.6216C104.636 79.5326 105.621 81.0224 106.599 82.0908C107.578 83.1441 108.556 83.889 109.534 84.3253C110.527 84.7467 111.535 84.9574 112.558 84.9574C113.973 84.9574 115.094 84.6037 115.922 83.8965C116.764 83.1892 117.186 82.2036 117.186 80.9396C117.186 80.0969 116.99 79.3521 116.599 78.705C116.223 78.0429 115.493 77.4109 114.409 76.809C113.326 76.192 111.738 75.56 109.647 74.913C107.299 74.1756 105.418 73.3179 104.004 72.3398C102.604 71.3617 101.589 70.203 100.957 68.8638C100.325 67.5245 100.009 65.9595 100.009 64.1688C100.009 62.2879 100.468 60.6326 101.385 59.2031C102.303 57.7585 103.597 56.6299 105.268 55.8173C106.938 55.0047 108.887 54.5985 111.114 54.5985C112.393 54.5985 113.461 54.7264 114.319 54.9822C115.192 55.2229 115.914 55.4712 116.486 55.727C117.058 55.9828 117.539 56.1108 117.93 56.1108C118.262 56.1108 118.563 55.9753 118.833 55.7045C119.119 55.4336 119.413 55.1627 119.714 54.8919C120.015 54.621 120.376 54.4856 120.797 54.4856C121.158 54.4856 121.459 54.5985 121.7 54.8242C121.956 55.0499 122.166 55.4788 122.332 56.1108L124.476 63.9431C124.582 64.3645 124.559 64.7331 124.409 65.0491C124.273 65.3651 124.025 65.5833 123.664 65.7037C123.288 65.8241 122.956 65.8166 122.671 65.6811C122.385 65.5307 122.144 65.2749 121.948 64.9137C120.91 62.8973 119.834 61.3173 118.721 60.1737C117.607 59.03 116.486 58.225 115.357 57.7585C114.244 57.277 113.138 57.0362 112.039 57.0362C110.67 57.0362 109.586 57.435 108.789 58.2325C107.991 59.03 107.593 60.0683 107.593 61.3474C107.593 62.16 107.773 62.9048 108.134 63.582C108.511 64.2591 109.225 64.9212 110.279 65.5683C111.332 66.2153 112.874 66.9075 114.906 67.6449C117.253 68.4725 119.127 69.3754 120.526 70.3535C121.926 71.3165 122.934 72.4226 123.551 73.6715C124.168 74.9205 124.469 76.3575 124.454 77.9827C124.454 79.7283 124.002 81.3158 123.099 82.7453C122.212 84.1749 120.925 85.311 119.24 86.1537C117.569 86.9963 115.545 87.4177 113.168 87.4177Z" fill="#050505"></path>
+<path d="M77.189 69.5183H83.5091C84.5022 69.5183 85.217 69.3226 85.6534 68.9314C86.0898 68.5251 86.4283 67.7501 86.6691 66.6065C86.7744 66.2153 86.9325 65.9369 87.1431 65.7714C87.3538 65.5908 87.6021 65.5005 87.888 65.5005C88.4899 65.4704 88.8736 65.8015 89.0391 66.4937L90.89 73.6489C90.9954 74.0552 90.9954 74.3862 90.89 74.642C90.7847 74.8828 90.5665 75.0558 90.2355 75.1612C89.9345 75.2665 89.6411 75.2816 89.3552 75.2063C89.0843 75.116 88.851 74.9279 88.6554 74.642C88.1588 73.8896 87.6999 73.3178 87.2786 72.9266C86.8723 72.5203 86.4208 72.2494 85.9242 72.114C85.4427 71.9635 84.8258 71.8883 84.0734 71.8883H77.189V69.5183ZM68.3634 56.2687C68.3634 55.9226 68.4763 55.6517 68.702 55.4561C68.9428 55.2605 69.3039 55.1627 69.7855 55.1627H87.3688C87.9407 55.1627 88.4222 55.095 88.8134 54.9595C89.2047 54.8241 89.5658 54.6887 89.8969 54.5532C90.2279 54.4178 90.5891 54.3501 90.9803 54.3501C91.4769 54.3501 91.8456 54.4931 92.0863 54.779C92.3421 55.0498 92.5603 55.5088 92.7409 56.1558L94.6369 62.8822C94.7724 63.2885 94.7724 63.6271 94.6369 63.8979C94.5166 64.1537 94.2833 64.3418 93.9372 64.4622C93.546 64.5976 93.1923 64.5976 92.8763 64.4622C92.5603 64.3117 92.297 64.0409 92.0863 63.6496C91.3941 62.3856 90.7471 61.3548 90.1452 60.5573C89.5583 59.7598 88.9714 59.1428 88.3846 58.7064C87.8127 58.27 87.2108 57.9691 86.5788 57.8036C85.9619 57.638 85.2621 57.5553 84.4797 57.5553H80.191V82.0907C80.191 82.8581 80.3867 83.4299 80.7779 83.8061C81.1842 84.1823 81.7786 84.3704 82.5611 84.3704H85.0891C86.1424 84.3704 87.0829 84.1823 87.9106 83.8061C88.7532 83.4299 89.5809 82.7152 90.3935 81.6618C91.206 80.6085 92.0939 79.0736 93.0569 77.0572C93.2375 76.6961 93.4632 76.4553 93.7341 76.3349C94.02 76.1995 94.336 76.1619 94.6821 76.2221C95.0583 76.2973 95.3367 76.4779 95.5172 76.7638C95.6978 77.0497 95.7204 77.4108 95.5849 77.8472L93.5083 85.7247C93.3278 86.3567 93.1021 86.8157 92.8312 87.1016C92.5754 87.3875 92.1841 87.5305 91.6575 87.5305C91.3114 87.5305 90.9728 87.4627 90.6417 87.3273C90.3257 87.2069 89.9646 87.079 89.5583 86.9436C89.1671 86.8232 88.6855 86.763 88.1137 86.763H69.7855C69.3039 86.763 68.9428 86.6652 68.702 86.4696C68.4763 86.2589 68.3634 85.9881 68.3634 85.657C68.3634 85.0551 68.6795 84.6413 69.3115 84.4156L70.4626 84.1221C70.8238 84.0168 71.0946 83.8663 71.2752 83.6707C71.4708 83.46 71.5686 83.1892 71.5686 82.8581V59.0676C71.5686 58.7365 71.4708 58.4732 71.2752 58.2776C71.0946 58.0669 70.8238 57.9089 70.4626 57.8036L69.3115 57.5101C68.6795 57.2844 68.3634 56.8706 68.3634 56.2687Z" fill="#050505"></path>
+<path d="M56.6219 55.1628C57.2087 55.1628 57.7053 55.1026 58.1116 54.9823C58.5329 54.8468 58.9016 54.7189 59.2176 54.5985C59.5487 54.4782 59.8647 54.418 60.1656 54.418C60.6772 54.418 61.061 54.5534 61.3168 54.8243C61.5876 55.0801 61.8133 55.524 61.9939 56.156L63.9351 63.1984C64.0404 63.5595 63.9878 63.868 63.7771 64.1238C63.5815 64.3646 63.3031 64.515 62.9419 64.5752C62.641 64.6204 62.3475 64.5903 62.0616 64.4849C61.7757 64.3646 61.535 64.1087 61.3393 63.7175C60.4816 62.0472 59.669 60.7681 58.9016 59.8803C58.1342 58.9925 57.3517 58.3831 56.5541 58.052C55.7566 57.721 54.8688 57.5554 53.8907 57.5554H50.3469V82.8583C50.3469 83.1893 50.4297 83.4677 50.5952 83.6934C50.7758 83.9191 51.0692 84.0621 51.4755 84.1223L53.2812 84.4157C53.6574 84.491 53.9283 84.6264 54.0938 84.822C54.2593 85.0026 54.3421 85.281 54.3421 85.6572C54.3421 85.9882 54.2217 86.2591 53.981 86.4697C53.7552 86.6654 53.3941 86.7632 52.8975 86.7632H39.9414C39.4598 86.7632 39.0987 86.6654 38.8579 86.4697C38.6322 86.2591 38.5193 85.9882 38.5193 85.6572C38.5193 85.0553 38.8353 84.6414 39.4673 84.4157L40.6185 84.1223C40.9797 84.017 41.2505 83.8665 41.4311 83.6709C41.6267 83.4602 41.7245 83.1893 41.7245 82.8583V59.0677C41.7245 58.7367 41.6267 58.4733 41.4311 58.2777C41.2505 58.0671 40.9797 57.9091 40.6185 57.8037L39.4673 57.5103C38.8353 57.2846 38.5193 56.8708 38.5193 56.2688C38.5193 55.9228 38.6322 55.6519 38.8579 55.4563C39.0987 55.2606 39.4598 55.1628 39.9414 55.1628H56.6219ZM47.2997 70.3536H53.7101C54.7334 70.3536 55.4707 70.1504 55.9221 69.7441C56.3736 69.3378 56.7422 68.5403 57.0281 67.3515C57.1335 67.0054 57.284 66.7647 57.4796 66.6292C57.6752 66.4788 57.9084 66.396 58.1793 66.381C58.8264 66.3659 59.2327 66.6819 59.3982 67.329L61.1362 74.5293C61.2415 74.9206 61.2265 75.2366 61.0911 75.4773C60.9707 75.7031 60.7675 75.8686 60.4816 75.9739C60.1656 76.0793 59.8722 76.0868 59.6013 75.9965C59.3305 75.8912 59.0671 75.673 58.8113 75.3419C58.3448 74.6497 57.9084 74.1155 57.5021 73.7393C57.1109 73.3481 56.6745 73.0847 56.193 72.9493C55.7115 72.7988 55.0945 72.7236 54.3421 72.7236H47.2997V70.3536Z" fill="#050505"></path>
+<path d="M255.042 23.2463H261.362C262.355 23.2463 263.07 23.0507 263.506 22.6594C263.942 22.2531 264.281 21.4782 264.522 20.3345C264.627 19.9433 264.785 19.6649 264.996 19.4994C265.206 19.3188 265.455 19.2285 265.741 19.2285C266.343 19.1984 266.726 19.5295 266.892 20.2217L268.743 27.3769C268.848 27.7832 268.848 28.1142 268.743 28.3701C268.637 28.6108 268.419 28.7839 268.088 28.8892C267.787 28.9945 267.494 29.0096 267.208 28.9344C266.937 28.8441 266.704 28.656 266.508 28.3701C266.012 27.6177 265.553 27.0459 265.131 26.6546C264.725 26.2483 264.274 25.9775 263.777 25.842C263.295 25.6916 262.678 25.6163 261.926 25.6163H255.042V23.2463ZM246.216 9.99672C246.216 9.65062 246.329 9.37976 246.555 9.18414C246.795 8.98852 247.157 8.89071 247.638 8.89071H265.222C265.793 8.89071 266.275 8.82299 266.666 8.68756C267.057 8.55213 267.418 8.4167 267.75 8.28127C268.081 8.14584 268.442 8.07812 268.833 8.07812C269.33 8.07812 269.698 8.22108 269.939 8.50699C270.195 8.77785 270.413 9.23681 270.594 9.88386L272.49 16.6102C272.625 17.0165 272.625 17.3551 272.49 17.6259C272.369 17.8818 272.136 18.0699 271.79 18.1902C271.399 18.3257 271.045 18.3257 270.729 18.1902C270.413 18.0398 270.15 17.7689 269.939 17.3777C269.247 16.1136 268.6 15.0829 267.998 14.2853C267.411 13.4878 266.824 12.8708 266.237 12.4345C265.665 11.9981 265.064 11.6971 264.432 11.5316C263.815 11.3661 263.115 11.2833 262.332 11.2833H258.044V35.8187C258.044 36.5861 258.239 37.158 258.631 37.5342C259.037 37.9104 259.631 38.0984 260.414 38.0984H262.942C263.995 38.0984 264.936 37.9104 265.763 37.5342C266.606 37.158 267.434 36.4432 268.246 35.3898C269.059 34.3365 269.947 32.8016 270.91 30.7852C271.09 30.4241 271.316 30.1833 271.587 30.0629C271.873 29.9275 272.189 29.8899 272.535 29.9501C272.911 30.0253 273.189 30.2059 273.37 30.4918C273.55 30.7777 273.573 31.1389 273.438 31.5752L271.361 39.4528C271.18 40.0848 270.955 40.5437 270.684 40.8296C270.428 41.1155 270.037 41.2585 269.51 41.2585C269.164 41.2585 268.825 41.1908 268.494 41.0553C268.178 40.935 267.817 40.807 267.411 40.6716C267.02 40.5512 266.538 40.491 265.966 40.491H247.638C247.157 40.491 246.795 40.3932 246.555 40.1976C246.329 39.9869 246.216 39.7161 246.216 39.385C246.216 38.7831 246.532 38.3693 247.164 38.1436L248.315 37.8502C248.676 37.7448 248.947 37.5943 249.128 37.3987C249.324 37.1881 249.421 36.9172 249.421 36.5861V12.7956C249.421 12.4646 249.324 12.2012 249.128 12.0056C248.947 11.7949 248.676 11.6369 248.315 11.5316L247.164 11.2382C246.532 11.0124 246.216 10.5986 246.216 9.99672Z" fill="#050505"></path>
+<path d="M239.271 19.9058C239.271 21.3203 238.948 22.6144 238.301 23.7882C237.654 24.9619 236.728 25.9475 235.524 26.7451C234.321 27.5275 232.876 28.0693 231.191 28.3702C230.544 28.4906 229.942 28.6185 229.385 28.7539C228.843 28.8894 228.294 29.0098 227.737 29.1151C227.18 29.2054 226.548 29.2505 225.841 29.2505C224.863 29.2505 223.96 29.1828 223.132 29.0474C222.32 28.9119 221.583 28.7163 220.92 28.4605C220.258 28.2047 219.664 27.9113 219.137 27.5802L219.228 25.4585C219.664 25.7594 220.13 26.0152 220.627 26.2259C221.139 26.4366 221.688 26.5946 222.275 26.6999C222.877 26.7902 223.531 26.8354 224.238 26.8354C226.18 26.8354 227.699 26.2861 228.798 25.1876C229.912 24.0741 230.468 22.3812 230.468 20.109C230.468 18.3634 230.13 16.8135 229.453 15.4592C228.79 14.1049 227.857 13.0441 226.654 12.2766C225.465 11.4941 224.103 11.1029 222.568 11.1029H221.124V36.5186C221.124 36.8647 221.199 37.1431 221.349 37.3538C221.515 37.5644 221.763 37.7299 222.094 37.8503L223.245 38.1438C223.622 38.3093 223.87 38.4823 223.99 38.6629C224.126 38.8435 224.193 39.0842 224.193 39.3852C224.193 40.1225 223.719 40.4912 222.771 40.4912H210.741C210.259 40.4912 209.898 40.3934 209.657 40.1978C209.431 39.9871 209.319 39.7163 209.319 39.3852C209.319 38.7833 209.635 38.3695 210.267 38.1438L211.395 37.8503C211.771 37.745 212.05 37.587 212.23 37.3763C212.426 37.1506 212.524 36.8647 212.524 36.5186V12.7958C212.524 12.4647 212.426 12.2014 212.23 12.0058C212.05 11.7951 211.771 11.6371 211.395 11.5318L210.267 11.2383C209.635 11.0126 209.319 10.5988 209.319 9.99688C209.319 9.65078 209.431 9.37992 209.657 9.1843C209.898 8.98868 210.259 8.89087 210.741 8.89087H222.839C226.36 8.89087 229.34 9.35735 231.777 10.2903C234.23 11.2082 236.089 12.4948 237.353 14.1501C238.632 15.8053 239.271 17.7239 239.271 19.9058ZM225.028 28.2574L233.357 27.3094L238.955 36.5863C239.226 37.0377 239.489 37.3763 239.745 37.602C240.001 37.8278 240.34 38.0159 240.761 38.1663C241.137 38.3168 241.401 38.4823 241.551 38.6629C241.701 38.8435 241.777 39.0842 241.777 39.3852C241.777 39.7163 241.656 39.9871 241.416 40.1978C241.175 40.3934 240.806 40.4912 240.31 40.4912H229.701C228.783 40.4912 228.324 40.1225 228.324 39.3852C228.324 39.1896 228.369 39.0241 228.459 38.8886C228.565 38.7381 228.723 38.6027 228.933 38.4823L229.453 38.3018C229.754 38.1212 229.927 37.9331 229.972 37.7375C230.032 37.5268 229.957 37.2258 229.746 36.8346L225.028 28.2574Z" fill="#050505"></path>
+<path d="M198.57 26.7225L197.758 14.2855C197.697 13.488 197.509 12.871 197.193 12.4346C196.877 11.9832 196.381 11.6747 195.704 11.5092L194.823 11.306C194.357 11.1706 194.033 11.0051 193.853 10.8095C193.672 10.6138 193.582 10.3505 193.582 10.0195C193.582 9.67336 193.695 9.4025 193.92 9.20687C194.161 8.9962 194.492 8.89087 194.914 8.89087H203.22C203.656 8.89087 203.995 8.9962 204.236 9.20687C204.477 9.4025 204.597 9.67336 204.597 10.0195C204.597 10.3505 204.492 10.6138 204.281 10.8095C204.085 10.99 203.762 11.148 203.31 11.2835L202.498 11.4866C201.67 11.7274 201.106 12.0885 200.805 12.5701C200.504 13.0516 200.376 13.6761 200.421 14.4435L201.279 26.6322C201.354 27.4147 201.407 28.1896 201.437 28.9571C201.482 29.7095 201.505 30.492 201.505 31.3045C201.535 33.2006 201.113 34.901 200.241 36.4057C199.368 37.9105 198.021 39.0993 196.2 39.9721C194.379 40.8448 192.047 41.2812 189.203 41.2812C186.254 41.2812 183.801 40.8749 181.845 40.0623C179.888 39.2498 178.421 38.1061 177.443 36.6315C176.465 35.1417 175.983 33.4037 175.999 31.4174C175.999 31.0863 176.014 30.6725 176.044 30.176C176.074 29.6794 176.104 29.085 176.134 28.3928C176.179 27.7006 176.232 26.9031 176.292 26.0002L177.105 12.8635C177.135 12.4722 177.052 12.1788 176.856 11.9832C176.661 11.7725 176.315 11.6145 175.818 11.5092L174.712 11.306C173.869 11.1104 173.448 10.6816 173.448 10.0195C173.448 9.67336 173.561 9.4025 173.787 9.20687C174.027 8.9962 174.373 8.89087 174.825 8.89087H187.939C188.39 8.89087 188.729 8.9962 188.955 9.20687C189.195 9.4025 189.316 9.67336 189.316 10.0195C189.316 10.3505 189.218 10.6214 189.022 10.832C188.827 11.0277 188.503 11.1781 188.052 11.2835L186.901 11.5092C186.509 11.5995 186.224 11.7499 186.043 11.9606C185.862 12.1562 185.757 12.4497 185.727 12.8409L184.937 26.0228C184.862 27.031 184.817 27.9564 184.802 28.7991C184.786 29.6418 184.779 30.3641 184.779 30.966C184.749 33.5993 185.313 35.5179 186.472 36.7217C187.631 37.9256 189.218 38.5275 191.234 38.5275C192.784 38.5275 194.124 38.2416 195.252 37.6698C196.381 37.0829 197.246 36.2477 197.848 35.1643C198.465 34.0809 198.766 32.7943 198.751 31.3045C198.751 30.2361 198.728 29.3559 198.683 28.6637C198.653 27.9715 198.615 27.3244 198.57 26.7225Z" fill="#050505"></path>
+<path d="M145.733 8.89086H162.052C162.639 8.89086 163.128 8.83067 163.519 8.71029C163.925 8.57486 164.287 8.44695 164.603 8.32657C164.934 8.20619 165.25 8.146 165.551 8.146C166.077 8.146 166.476 8.28143 166.747 8.55229C167.018 8.8081 167.236 9.25201 167.401 9.88402L168.869 17.6035C168.959 18.055 168.921 18.4236 168.756 18.7095C168.605 18.9804 168.334 19.1535 167.943 19.2287C167.597 19.3039 167.281 19.2814 166.995 19.161C166.724 19.0255 166.499 18.7622 166.318 18.371C165.43 16.4749 164.655 15.0304 163.993 14.0372C163.346 13.0441 162.722 12.3594 162.12 11.9832C161.533 11.5919 160.871 11.3963 160.133 11.3963H158.215V36.5863C158.215 36.9174 158.305 37.1882 158.486 37.3989C158.681 37.5945 158.96 37.745 159.321 37.8503L160.472 38.1437C161.104 38.3695 161.42 38.7833 161.42 39.3852C161.42 40.1225 160.938 40.4912 159.975 40.4912H147.832C147.335 40.4912 146.967 40.3934 146.726 40.1978C146.5 39.9871 146.387 39.7162 146.387 39.3852C146.387 38.7833 146.703 38.3695 147.335 38.1437L148.486 37.8503C148.847 37.745 149.118 37.5945 149.299 37.3989C149.495 37.1882 149.592 36.9174 149.592 36.5863V11.3963H147.651C146.944 11.3963 146.289 11.5919 145.687 11.9832C145.086 12.3744 144.454 13.0741 143.791 14.0823C143.144 15.0755 142.377 16.505 141.489 18.371C141.293 18.7622 141.06 19.0255 140.789 19.161C140.519 19.2814 140.203 19.3039 139.841 19.2287C139.465 19.1535 139.194 18.9804 139.029 18.7095C138.878 18.4236 138.848 18.055 138.939 17.6035L140.406 9.88402C140.556 9.25201 140.767 8.8081 141.038 8.55229C141.309 8.28143 141.707 8.146 142.234 8.146C142.55 8.146 142.866 8.20619 143.182 8.32657C143.498 8.44695 143.852 8.57486 144.243 8.71029C144.649 8.83067 145.146 8.89086 145.733 8.89086Z" fill="#050505"></path>
+<path d="M134.734 31.6204C134.704 32.7941 134.381 33.9603 133.764 35.119C133.162 36.2626 132.297 37.3084 131.168 38.2564C130.04 39.1894 128.678 39.9343 127.083 40.491C125.503 41.0478 123.719 41.3262 121.733 41.3262C118.468 41.3262 115.639 40.634 113.246 39.2496C110.869 37.8502 109.033 35.9165 107.739 33.4487C106.445 30.9808 105.797 28.1368 105.797 24.9166C105.797 22.4789 106.181 20.2367 106.949 18.1902C107.731 16.1437 108.822 14.3681 110.222 12.8633C111.621 11.3435 113.261 10.1698 115.142 9.34214C117.038 8.49946 119.092 8.07812 121.304 8.07812C122.749 8.07812 123.923 8.21356 124.825 8.48442C125.743 8.75528 126.473 9.03366 127.015 9.31957C127.557 9.59043 127.978 9.72586 128.279 9.72586C128.655 9.72586 128.979 9.60548 129.25 9.36471C129.52 9.1089 129.791 8.85309 130.062 8.59727C130.333 8.34146 130.649 8.21356 131.01 8.21356C131.296 8.21356 131.529 8.31137 131.71 8.50699C131.905 8.68756 132.063 8.99604 132.184 9.43243L134.509 17.5582C134.614 17.9194 134.576 18.2429 134.396 18.5288C134.215 18.8147 133.944 18.9953 133.583 19.0705C133.192 19.1608 132.838 19.1307 132.522 18.9802C132.221 18.8298 131.988 18.5589 131.823 18.1677C131.01 16.2867 130.122 14.812 129.159 13.7436C128.196 12.6602 127.173 11.8927 126.089 11.4413C125.006 10.9748 123.87 10.7416 122.681 10.7416C121.462 10.7416 120.356 11.0275 119.363 11.5993C118.37 12.1711 117.512 12.9987 116.79 14.0822C116.068 15.1506 115.511 16.4447 115.12 17.9645C114.728 19.4843 114.533 21.1998 114.533 23.1109C114.533 26.1355 114.962 28.6785 115.819 30.7401C116.677 32.7866 117.851 34.329 119.341 35.3673C120.845 36.4056 122.576 36.9247 124.532 36.9247C126.353 36.9247 127.97 36.4582 129.385 35.5253C130.799 34.5773 131.898 33.2154 132.68 31.4398C132.861 31.0787 133.057 30.8379 133.267 30.7175C133.493 30.5971 133.741 30.5595 134.012 30.6047C134.268 30.6498 134.449 30.7627 134.554 30.9432C134.674 31.1088 134.734 31.3345 134.734 31.6204Z" fill="#050505"></path>
+<path d="M83.2938 23.2463H89.6138C90.607 23.2463 91.3218 23.0507 91.7582 22.6594C92.1945 22.2531 92.5331 21.4782 92.7739 20.3345C92.8792 19.9433 93.0372 19.6649 93.2479 19.4994C93.4586 19.3188 93.7068 19.2285 93.9928 19.2285C94.5947 19.1984 94.9784 19.5295 95.1439 20.2217L96.9948 27.3769C97.1001 27.7832 97.1001 28.1142 96.9948 28.3701C96.8895 28.6108 96.6713 28.7839 96.3402 28.8892C96.0393 28.9945 95.7458 29.0096 95.4599 28.9344C95.1891 28.8441 94.9558 28.656 94.7602 28.3701C94.2636 27.6177 93.8047 27.0459 93.3833 26.6546C92.977 26.2483 92.5256 25.9775 92.029 25.842C91.5475 25.6916 90.9305 25.6163 90.1781 25.6163H83.2938V23.2463ZM74.4682 9.99672C74.4682 9.65062 74.5811 9.37976 74.8068 9.18414C75.0476 8.98852 75.4087 8.89071 75.8902 8.89071H93.4736C94.0454 8.89071 94.5269 8.82299 94.9182 8.68756C95.3094 8.55213 95.6706 8.4167 96.0016 8.28127C96.3327 8.14584 96.6938 8.07812 97.0851 8.07812C97.5817 8.07812 97.9503 8.22108 98.1911 8.50699C98.4469 8.77785 98.6651 9.23681 98.8457 9.88386L100.742 16.6102C100.877 17.0165 100.877 17.3551 100.742 17.6259C100.621 17.8818 100.388 18.0699 100.042 18.1902C99.6507 18.3257 99.2971 18.3257 98.9811 18.1902C98.6651 18.0398 98.4018 17.7689 98.1911 17.3777C97.4989 16.1136 96.8518 15.0829 96.2499 14.2853C95.6631 13.4878 95.0762 12.8708 94.4893 12.4345C93.9175 11.9981 93.3156 11.6971 92.6836 11.5316C92.0666 11.3661 91.3669 11.2833 90.5844 11.2833H86.2958V35.8187C86.2958 36.5861 86.4914 37.158 86.8827 37.5342C87.289 37.9104 87.8833 38.0984 88.6658 38.0984H91.1939C92.2472 38.0984 93.1877 37.9104 94.0153 37.5342C94.858 37.158 95.6856 36.4432 96.4982 35.3898C97.3108 34.3365 98.1986 32.8016 99.1617 30.7852C99.3423 30.4241 99.568 30.1833 99.8388 30.0629C100.125 29.9275 100.441 29.8899 100.787 29.9501C101.163 30.0253 101.441 30.2059 101.622 30.4918C101.803 30.7777 101.825 31.1389 101.69 31.5752L99.6131 39.4528C99.4325 40.0848 99.2068 40.5437 98.936 40.8296C98.6801 41.1155 98.2889 41.2585 97.7622 41.2585C97.4161 41.2585 97.0776 41.1908 96.7465 41.0553C96.4305 40.935 96.0694 40.807 95.6631 40.6716C95.2718 40.5512 94.7903 40.491 94.2185 40.491H75.8902C75.4087 40.491 75.0476 40.3932 74.8068 40.1976C74.5811 39.9869 74.4682 39.7161 74.4682 39.385C74.4682 38.7831 74.7842 38.3693 75.4162 38.1436L76.5674 37.8502C76.9285 37.7448 77.1994 37.5943 77.38 37.3987C77.5756 37.1881 77.6734 36.9172 77.6734 36.5861V12.7956C77.6734 12.4646 77.5756 12.2012 77.38 12.0056C77.1994 11.7949 76.9285 11.6369 76.5674 11.5316L75.4162 11.2382C74.7842 11.0124 74.4682 10.5986 74.4682 9.99672Z" fill="#050505"></path>
+<path d="M57.893 11.2383L56.7644 11.5318C56.4033 11.6371 56.1249 11.7951 55.9293 12.0058C55.7337 12.2014 55.6358 12.4647 55.6358 12.7958V36.5412C55.6358 37.113 55.7863 37.5193 56.0873 37.76C56.3882 37.9858 56.8246 38.0986 57.3964 38.0986H60.1502C60.9628 38.0986 61.6775 37.9782 62.2945 37.7375C62.9115 37.4967 63.4908 37.0603 64.0325 36.4283C64.5893 35.7813 65.1536 34.8633 65.7254 33.6746L67.328 30.2888C67.5236 29.8976 67.7569 29.6342 68.0277 29.4988C68.3136 29.3634 68.6372 29.3483 68.9983 29.4537C69.3895 29.559 69.6604 29.7471 69.8109 30.018C69.9614 30.2738 69.9764 30.6199 69.856 31.0563L67.7117 39.4755C67.5311 40.0924 67.3054 40.5439 67.0346 40.8298C66.7788 41.1307 66.395 41.2812 65.8834 41.2812C65.5674 41.2812 65.2439 41.2135 64.9128 41.0781C64.5968 40.9426 64.2282 40.8072 63.8068 40.6718C63.4005 40.5514 62.9039 40.4912 62.3171 40.4912H45.2529C44.7713 40.4912 44.4102 40.3934 44.1694 40.1978C43.9437 39.9871 43.8308 39.7163 43.8308 39.3852C43.8308 38.7833 44.1468 38.3695 44.7789 38.1438L45.9074 37.8503C46.2836 37.745 46.562 37.5945 46.7426 37.3989C46.9382 37.1882 47.036 36.9174 47.036 36.5863V12.7958C47.036 12.4647 46.9382 12.2014 46.7426 12.0058C46.562 11.7951 46.2836 11.6371 45.9074 11.5318L44.7789 11.2383C44.1468 11.0126 43.8308 10.5988 43.8308 9.99688C43.8308 9.65078 43.9437 9.37992 44.1694 9.1843C44.4102 8.98868 44.7713 8.89087 45.2529 8.89087H57.419C57.9005 8.89087 58.2542 8.98868 58.4799 9.1843C58.7207 9.37992 58.841 9.65078 58.841 9.99688C58.841 10.5988 58.525 11.0126 57.893 11.2383Z" fill="#050505"></path>
+<path d="M301.432 202.535C302.984 201.967 304.704 202.764 305.272 204.317C306.251 206.991 307.205 211.439 307.103 216.482C307.001 221.544 305.828 227.401 302.34 232.688C298.25 238.888 294.759 241.461 290.644 242.271C288.806 242.633 286.944 242.609 285.371 242.627C283.72 242.646 282.096 242.7 280.231 243.078C276.751 243.784 275.871 245.238 275.589 246.099C275.204 247.272 275.545 248.523 275.759 248.904C276.28 249.831 277.972 252.673 278.882 255.866C279.755 258.929 280.232 263.532 276.67 266.797C275.206 268.139 273.586 269.017 271.804 269.373C270.039 269.726 268.329 269.525 266.74 269.048C263.711 268.14 260.633 266.057 257.735 264.064C254.552 261.876 252.095 260.128 249.748 259.454C248.68 259.147 247.773 259.115 246.929 259.336C246.082 259.558 245.057 260.098 243.858 261.322C241.182 264.053 240.339 265.958 239.91 267.498C239.667 268.374 239.548 269.147 239.346 270.218C239.155 271.234 238.901 272.42 238.381 273.7C236.406 278.562 231.388 283.149 226.315 285.617C223.344 287.063 220.704 287.157 218.223 286.883C217.054 286.754 215.846 286.533 214.76 286.351C213.632 286.163 212.521 285.995 211.327 285.912C209.452 285.781 207.403 285.06 205.524 284.212C203.587 283.338 201.569 282.207 199.687 281.044C195.94 278.728 192.504 276.141 190.995 274.838C187.989 272.242 184.244 269.081 179.348 271.307C173.941 273.765 172.298 278.236 171.076 284.958C170.669 287.199 171.427 288.719 172.899 289.894C174.529 291.196 177.098 292.068 179.96 292.289C182.574 292.49 183.843 291.888 184.668 291.226C185.693 290.401 186.346 289.286 187.516 287.493C187.349 287.39 187.17 287.312 187.041 287.27C185.468 286.761 184.605 285.074 185.114 283.501C185.623 281.928 187.311 281.065 188.884 281.574C189.919 281.909 191.528 282.69 192.604 284.16C193.184 284.952 193.637 285.992 193.659 287.235C193.68 288.472 193.268 289.635 192.588 290.675C191.676 292.069 190.401 294.298 188.419 295.891C186.219 297.66 183.372 298.556 179.501 298.258C175.877 297.979 172.023 296.856 169.163 294.572C166.144 292.161 164.346 288.505 165.186 283.886C166.458 276.888 168.558 269.635 176.87 265.857C185.694 261.846 192.426 268.164 194.908 270.308C196.143 271.374 199.317 273.777 202.835 275.951C204.586 277.033 206.365 278.023 207.986 278.755C209.665 279.512 210.938 279.883 211.744 279.939C213.231 280.043 214.569 280.249 215.748 280.447C216.969 280.651 217.928 280.827 218.88 280.932C220.64 281.126 222.053 281.033 223.696 280.234C227.853 278.211 231.567 274.567 232.834 271.446C233.125 270.73 233.292 270.014 233.463 269.109C233.624 268.258 233.809 267.091 234.143 265.893C234.868 263.286 236.269 260.513 239.581 257.133C241.375 255.301 243.312 254.095 245.412 253.545C247.515 252.994 249.539 253.165 251.401 253.7C254.916 254.709 258.322 257.203 261.126 259.131C264.214 261.254 266.5 262.726 268.46 263.314C269.365 263.585 270.057 263.618 270.63 263.503C271.186 263.392 271.843 263.1 272.624 262.384C273.552 261.533 273.842 260.025 273.125 257.506C272.444 255.118 271.143 252.908 270.541 251.839C269.633 250.225 268.914 247.236 269.901 244.231C270.99 240.913 273.915 238.251 279.041 237.211C281.479 236.716 283.566 236.661 285.302 236.641C287.116 236.62 288.318 236.627 289.488 236.397C291.392 236.022 293.7 234.914 297.343 229.391C300.042 225.299 301.031 220.636 301.118 216.361C301.204 212.067 300.376 208.357 299.65 206.375C299.082 204.822 299.879 203.103 301.432 202.535Z" fill="#050505"></path>
+<path d="M197.691 180.899C193.899 184.092 193.617 187.801 193.949 189.256C197.566 191.75 198.938 188.757 200.934 186.762C202.929 184.766 204.177 183.768 206.671 182.022C209.166 180.276 215.527 171.42 217.522 167.678C219.518 163.937 219.019 158.449 218.77 152.961C218.52 147.473 220.142 146.849 222.137 144.729C224.133 142.608 223.883 141.112 225.255 138.867C226.627 136.622 229.496 130.136 229.621 124.274C229.746 118.412 223.135 115.418 220.89 118.412C218.645 121.405 213.406 125.646 211.536 127.766C209.665 129.886 203.428 139.241 201.183 143.482C198.938 147.722 200.435 153.335 198.938 156.952C197.441 160.569 189.334 164.934 184.47 167.678C179.606 170.422 174.866 177.532 173.245 179.278C171.623 181.024 169.004 185.015 166.509 188.508C164.015 192 161.271 190.628 160.024 190.628C158.777 190.628 153.912 184.766 145.057 186.637C136.201 188.508 129.092 193.871 127.345 197.987C125.599 202.103 124.851 204.847 124.851 211.582C124.851 218.317 131.96 222.433 135.328 223.68C138.696 224.928 139.693 226.3 143.061 227.048C146.429 227.796 149.297 226.923 149.173 228.669C149.048 230.416 141.065 243.637 138.945 247.753C136.825 251.868 137.074 257.731 131.96 266.711C126.847 275.691 129.092 278.56 130.588 282.302C132.085 286.043 137.448 286.293 142.188 284.796C146.928 283.299 150.545 276.19 150.545 271.575C150.545 266.96 153.289 266.087 155.409 263.343C157.529 260.599 158.402 256.608 160.024 254.114C161.645 251.619 171.374 236.402 172.372 230.54C173.369 224.678 174.866 223.431 178.483 222.433C182.1 221.435 197.691 215.199 204.676 208.963C211.66 202.726 219.892 193.621 223.883 187.635C227.875 181.648 230.993 175.536 233.363 173.915C235.732 172.293 242.093 166.182 245.711 166.182C249.328 166.182 253.069 170.422 257.061 171.67C261.052 172.917 262.923 172.667 268.411 172.418C273.899 172.169 277.64 167.304 281.257 167.304C284.794 167.304 286.542 168.497 289.184 170.299L289.365 170.422C292.109 172.293 295.726 173.915 298.345 173.915C300.964 173.915 309.82 173.416 314.809 166.182C319.798 158.948 312.938 158.449 307.575 162.939C302.211 167.429 297.846 166.556 295.726 166.182C293.605 165.808 289.115 160.943 283.378 160.569C277.64 160.195 275.645 162.689 270.531 164.934C265.417 167.179 258.557 165.059 253.069 161.816C247.581 158.573 240.971 160.07 238.851 161.816C236.73 163.562 228.498 169.05 226.877 170.422C225.255 171.794 223.135 177.656 220.89 179.652C218.645 181.648 216.026 189.256 205.923 198.985C195.82 208.713 191.081 209.961 181.726 214.076C172.372 218.192 171.499 217.195 169.004 220.438C166.509 223.68 166.135 229.543 162.144 237.4C158.153 245.258 153.538 249.623 152.291 253.24C151.043 256.858 148.549 260.849 146.304 263.343C144.059 265.838 143.435 269.33 143.061 272.573C142.687 275.816 138.82 279.682 136.326 277.936C133.831 276.19 138.945 269.33 141.065 264.715C143.186 260.1 144.308 252.742 148.549 244.634C152.79 236.527 156.033 227.547 156.407 225.427C156.781 223.306 162.144 218.691 158.402 215.698C154.661 212.704 152.415 217.694 150.545 218.691C148.674 219.689 135.577 218.691 133.831 212.33C132.085 205.969 134.081 201.604 140.442 197.987C146.803 194.37 151.917 194.869 155.159 197.987C158.402 201.105 156.157 208.09 160.647 207.715C164.24 207.416 164.306 199.775 163.89 195.991C170.875 194.869 172.247 192.125 174.118 189.256C175.989 186.387 183.971 176.783 186.84 174.039C189.709 171.295 194.573 171.42 200.435 166.182C206.297 160.943 205.674 151.09 205.923 148.471C206.172 145.851 214.28 136.123 217.523 131.632C220.765 127.142 224.382 124.398 224.757 125.646C225.131 126.893 221.888 133.254 220.142 136.123C218.396 138.991 217.772 138.742 214.28 144.729C210.787 150.716 213.905 156.952 212.284 163.562C210.663 170.173 202.431 176.908 197.691 180.899Z" fill="#050505"></path>
+<path d="M0.670303 152.944C1.71282 151.661 3.59819 151.466 4.88127 152.508C8.17933 155.188 15.9047 160.739 18.5843 163.213C20.3181 164.813 21.3067 165 22.5203 165.537C23.575 166.004 24.7311 166.803 27.4876 166.262C30.0857 165.753 32.5304 164.983 35.7373 163.213C38.6858 161.585 42.3331 159.707 46.4813 159.822C48.8425 159.887 51.404 160.981 53.6679 162.172C56.0287 163.415 58.544 165.03 60.8955 166.564C63.3025 168.133 65.5207 169.604 67.4662 170.706C68.4316 171.254 69.2585 171.669 69.9449 171.944C70.6667 172.233 71.0464 172.291 71.1671 172.294C71.8497 172.311 73.1029 172.044 75.0229 171.367C76.8588 170.719 78.9337 169.837 81.1746 168.895C83.3682 167.972 85.7075 166.998 87.9069 166.258C90.0575 165.535 92.3543 164.934 94.4178 164.934C99.2111 164.934 102.143 166.185 104.651 167.67C107.237 169.202 108.699 170.047 110.757 169.924C111.682 169.868 113.328 170.061 115.116 169.142C116.859 168.246 118.749 167.05 120.781 165.74C122.763 164.462 124.89 163.068 126.934 161.929C128.95 160.804 131.808 159.513 133.945 159.11C138.529 158.245 142.626 159.889 145.306 161.929C146.494 162.833 147.384 164.435 148.424 165.257C149.641 166.219 150.339 166.756 151.542 167.332C152.267 167.68 153.107 167.849 154.644 167.569C156.183 167.289 157.963 166.643 159.957 165.74C161.944 164.839 163.98 164.36 166.077 163.265C168.125 162.196 170.25 161.101 172.241 160.291C173.208 159.898 174.347 159.693 175.369 159.568C176.438 159.437 177.601 159.369 178.721 159.335C180.924 159.267 182.251 158.823 183.472 158.823C185.125 158.823 186.466 160.163 186.466 161.816C186.466 163.469 185.125 164.81 183.472 164.81C182.033 164.81 180.993 165.254 178.905 165.319C177.879 165.351 176.915 165.41 176.096 165.51C175.229 165.616 174.719 165.746 174.497 165.836C172.809 166.523 170.927 167.486 168.848 168.572C166.817 169.633 164.604 170.806 162.429 171.792C160.26 172.775 157.963 173.65 155.718 174.059C153.47 174.469 151.02 174.458 148.752 173.371C146.962 172.514 145.411 171.397 144.059 170.329C142.531 169.12 141.651 168.315 140.36 167.332C138.081 165.599 135.359 166.049 133.332 166.431C132.165 166.652 130.658 167.293 128.796 168.331C126.962 169.355 126.082 169.97 124.025 171.296C122.019 172.589 119.895 173.942 117.853 174.991C115.856 176.017 113.628 176.397 111.435 176.529C107.256 176.779 103.48 175.263 101.171 173.895C98.7828 172.481 96.7338 171.367 93.6694 171.367C92.6148 171.367 91.5217 171.756 89.5135 172.431C87.5542 173.091 85.411 173.98 83.1924 174.913C81.0212 175.826 79.622 176.78 77.5798 177.501C75.6217 178.191 73.4604 178.813 71.5861 178.767C70.4284 178.739 68.7149 177.901 67.7164 177.501C66.6825 177.086 64.7213 176.529 63.6384 175.915C61.4875 174.695 58.0696 173.089 55.7527 171.579C53.3802 170.032 51.961 168.564 49.8823 167.47C47.7068 166.326 46.5316 166.588 45.6499 166.564C43.3123 166.499 41.2982 168.014 38.291 169.674C35.5423 171.192 32.7278 172.586 28.9648 173.324C25.3604 174.03 22.2273 173.348 19.7585 172.255C17.4486 171.233 15.6931 169.525 14.1841 168.132C11.675 165.816 4.45985 159.88 1.10587 157.155C-0.177196 156.112 -0.3722 154.227 0.670303 152.944Z" fill="#050505"></path>
+<path d="M240.516 180.207C242.074 179.593 244.275 179.037 246.485 179.629C247.825 179.988 249.255 180.871 250.418 181.619C251.771 182.49 253.014 183.356 254.533 184.289C257.534 186.133 260.504 187.51 263.297 187.51C265.849 187.51 267.45 186.386 269.357 184.743C270.245 183.978 271.415 182.898 272.648 182.099C273.978 181.236 275.615 180.525 277.64 180.525C281.131 180.525 284.236 182.251 286.649 183.781C287.277 184.18 287.894 184.59 288.48 184.98C289.075 185.376 289.633 185.75 290.186 186.104C291.301 186.821 292.261 187.376 293.135 187.74C296.639 189.2 303.195 188.745 306.705 183.48C307.622 182.104 309.481 181.732 310.856 182.649C312.232 183.566 312.604 185.425 311.687 186.8C306.217 195.005 296.309 195.548 290.833 193.266C289.461 192.695 288.145 191.909 286.949 191.141C286.346 190.753 285.74 190.348 285.161 189.962C284.573 189.571 284.007 189.195 283.443 188.838C281.085 187.343 279.264 186.512 277.64 186.512C277.109 186.512 276.594 186.675 275.906 187.121C275.119 187.632 274.403 188.298 273.264 189.279C271.118 191.128 268.104 193.497 263.297 193.497C258.731 193.497 254.537 191.319 251.399 189.39C249.848 188.437 248.278 187.361 247.178 186.654C245.888 185.824 245.225 185.49 244.936 185.412C244.54 185.306 243.785 185.353 242.71 185.777C241.695 186.176 240.787 186.758 240.324 187.121C239.023 188.142 237.141 187.914 236.121 186.613C235.101 185.312 235.328 183.431 236.629 182.41C237.491 181.735 238.897 180.844 240.516 180.207Z" fill="#050505"></path>
+<path d="M42.2823 178.031C45.9982 178.031 49.1944 178.461 52.1069 179.566C55.0453 180.682 57.0168 181.932 59.3697 184.285C63.0326 187.948 67.0037 189.395 71.4718 189.395C71.9952 189.395 72.8829 189.611 73.9654 188.948C75.0394 188.291 76.1707 187.364 77.4512 186.263C78.6615 185.223 80.4134 184.034 81.7766 183.037C83.121 182.054 84.7809 181.042 86.6414 180.699C90.1043 180.062 93.1138 180.941 95.2908 182.271C97.5555 183.655 99.249 184.232 101.959 185.362C104.319 186.345 107.015 186.363 109.936 185.922C112.962 185.466 115.093 185.177 115.916 184.285C117.038 183.071 118.931 183.566 120.146 184.687C121.361 185.808 121.437 187.702 120.315 188.917C118.145 191.268 114.414 192.642 110.83 193.183C107.14 193.739 102.88 193.531 99.2534 192.019C95.9769 190.654 93.4296 188.758 91.7654 187.741C90.0137 186.671 89.7539 187.43 88.4772 187.665C87.968 187.759 87.1956 188.119 86.0611 188.948C84.9454 189.764 83.688 190.335 82.3415 191.493C81.0651 192.59 79.6083 193.807 78.0787 194.744C76.5575 195.675 74.0629 195.867 71.9671 195.867C65.9582 195.867 60.4501 193.822 55.6316 189.003C53.7439 187.115 51.97 187.071 49.9817 186.316C47.9675 185.551 45.551 185.17 42.2823 185.17C39.8062 185.17 37.1333 185.536 33.6036 187.729C31.9815 188.738 30.1785 189.874 28.3741 190.728C26.5652 191.585 24.4873 192.294 22.2662 192.249C18.9559 192.183 15.1822 190.444 12.1568 188.715C8.99921 186.911 6.08555 184.776 4.33464 183.336C3.05802 182.285 2.87455 180.399 3.9249 179.122C4.97528 177.846 6.86166 177.662 8.1383 178.713C9.67185 179.974 12.3085 181.906 15.1273 183.517C18.0784 185.204 20.7073 186.23 22.3861 186.263C23.283 186.281 24.3858 185.992 25.8119 185.317C27.2426 184.64 28.7293 183.71 30.4436 182.644C33.5867 180.691 37.7738 178.031 42.2823 178.031Z" fill="#050505"></path>
+<path d="M13.4298 200.356C14.188 198.887 15.9936 198.311 17.4627 199.069C18.9318 199.827 19.5082 201.633 18.7499 203.102C18.2174 204.133 17.4453 206.11 17.0425 208.402C16.637 210.71 16.6547 213.057 17.3938 215.016C18.5519 218.085 21.0076 222.959 23.9214 227.673C26.877 232.454 30.0551 236.66 32.5648 238.69C38.8073 243.737 45.6425 250.525 56.2683 248.79C59.0672 248.333 61.0353 248.008 62.3867 247.783L62.4026 247.716L64.4094 247.412C64.6851 247.371 65.0962 247.308 65.2893 247.292C65.315 247.289 65.3743 247.284 65.4484 247.282C65.4845 247.281 65.5532 247.279 65.6391 247.281C65.6842 247.282 65.9116 247.287 66.1931 247.348C66.3064 247.372 66.6835 247.456 67.1022 247.708C67.5005 247.947 68.5964 248.776 68.5534 250.356C68.5182 251.646 67.7029 252.375 67.5519 252.51C67.5204 252.538 67.4889 252.564 67.4581 252.589C67.2309 253.847 67.0231 255.369 66.9461 256.843C66.8898 257.918 66.9078 258.887 67.0106 259.67C67.0615 260.057 67.1282 260.36 67.1984 260.584C67.2328 260.694 67.2649 260.775 67.2908 260.831C67.3035 260.859 67.3142 260.879 67.3217 260.893C67.3288 260.905 67.3328 260.911 67.3332 260.912C69.7978 264.536 73.5306 272.762 83.4559 274.488C88.3909 275.347 92.9497 274.113 97.2564 272.512C99.2252 271.779 101.602 270.782 103.414 270.154C105.303 269.5 107.447 268.908 109.525 269.093C113.424 269.439 116.062 271.633 117.795 273.78C119.375 275.738 120.635 278.325 121.044 278.995C121.475 279.7 122.177 281.222 122.866 282.603C123.637 284.148 124.61 285.994 125.801 287.866C128.243 291.701 131.346 295.226 135.081 296.74C138.587 298.161 142.049 297.362 145.199 295.943C146.78 295.231 148.128 294.437 149.37 293.743C149.947 293.421 150.589 293.071 151.178 292.825C151.476 292.7 151.857 292.559 152.28 292.472C152.651 292.395 153.267 292.313 153.969 292.483L154.111 292.52L154.222 292.554C154.771 292.73 155.195 293.012 155.429 293.18C155.722 293.39 156 293.628 156.248 293.856C156.744 294.313 157.293 294.891 157.854 295.507C158.967 296.73 160.381 298.39 161.823 300.036C164.854 303.495 168.113 307 170.765 308.732C176.638 312.567 181.189 312.952 183.736 311.332C184.877 310.606 186.294 309.863 187.589 309.157C188.943 308.419 190.291 307.658 191.552 306.791C194.097 305.043 195.963 303.084 196.684 300.562C197.358 298.203 198.661 296.422 200.601 295.462C202.426 294.561 204.342 294.626 205.811 294.881C207.297 295.139 208.691 295.657 209.659 296.033C210.197 296.241 210.538 296.38 210.84 296.487C210.897 296.508 210.943 296.523 210.979 296.534C211.295 296.561 211.563 296.619 211.721 296.656C211.974 296.715 212.237 296.79 212.478 296.862C212.911 296.993 213.597 297.216 214.163 297.391C215.429 297.783 217.004 298.23 218.79 298.525C222.373 299.118 226.621 299.073 230.696 296.878C235.172 294.468 236.47 292.81 237.417 291.289C238.508 289.538 239.621 286.929 243.087 283.816C245.042 282.061 246.338 279.709 247.145 277.36C247.955 275.003 248.205 272.843 248.205 271.7C248.205 270.047 249.545 268.707 251.199 268.707C252.852 268.707 254.192 270.047 254.192 271.7C254.192 273.509 253.831 276.326 252.807 279.305C251.781 282.292 250.021 285.636 247.087 288.271C244.442 290.646 243.933 292.153 242.498 294.455C240.92 296.988 238.787 299.321 233.535 302.15C227.881 305.194 222.151 305.149 217.814 304.432C215.639 304.072 213.769 303.537 212.392 303.11C211.638 302.876 211.203 302.731 210.752 302.595C210.586 302.545 210.476 302.515 210.405 302.497C209.72 302.448 209.093 302.22 208.836 302.129C208.427 301.983 207.913 301.777 207.495 301.615C206.554 301.25 205.64 300.927 204.788 300.78C203.918 300.629 203.464 300.726 203.254 300.829C203.16 300.876 202.764 301.075 202.44 302.207C201.165 306.671 197.98 309.639 194.943 311.725C193.413 312.776 191.838 313.66 190.453 314.415C189.007 315.202 187.867 315.8 186.95 316.383C181.265 320.001 173.843 317.892 167.492 313.744C164.033 311.485 160.245 307.32 157.32 303.981C155.784 302.228 154.493 300.708 153.427 299.537C153.148 299.231 152.903 298.969 152.689 298.749C152.568 298.815 152.435 298.889 152.288 298.971C151.184 299.587 149.538 300.554 147.658 301.401C143.886 303.1 138.555 304.608 132.831 302.288C127.336 300.06 123.392 295.228 120.751 291.081C119.402 288.962 118.324 286.91 117.509 285.275C116.611 283.475 116.191 282.534 115.936 282.117C114.973 280.541 114.424 279.137 113.136 277.54C112 276.132 110.709 275.208 108.995 275.056C108.267 274.991 107.153 275.195 105.374 275.811C103.518 276.454 101.818 277.202 99.3434 278.123C94.7634 279.826 88.9699 281.524 82.4301 280.387C69.4059 278.121 64.1584 266.89 62.3824 264.278C61.5736 263.089 61.2342 261.662 61.0749 260.449C60.9083 259.18 60.8998 257.819 60.9672 256.53C61.0109 255.695 61.0884 254.858 61.186 254.05C60.0994 254.229 58.7937 254.443 57.2328 254.698C43.4125 256.954 34.2825 247.777 28.8008 243.345C25.4484 240.635 21.8288 235.674 18.8288 230.82C15.787 225.899 13.1289 220.67 11.7925 217.129C10.5361 213.799 10.6369 210.264 11.146 207.366C11.6579 204.453 12.6319 201.902 13.4298 200.356ZM210.57 302.505L210.663 302.507L210.568 302.505C210.569 302.505 210.569 302.505 210.57 302.505ZM151.945 298.049C151.929 298.037 151.931 298.04 151.949 298.052C151.948 298.051 151.946 298.05 151.945 298.049Z" fill="#050505"></path>
+<path d="M230.291 201.087C236.238 197.428 241.19 195.991 245.596 196.937C250.002 197.882 252.95 201.029 255.29 204.148C257.984 207.741 259.361 212.416 258.672 216.71C257.948 221.227 254.93 225.134 249.468 226.458C247.251 226.995 245.23 227.286 243.445 227.266C241.684 227.247 239.92 226.923 238.429 226.006C236.835 225.024 235.826 223.528 235.435 221.762C235.07 220.111 235.27 218.371 235.722 216.716C236.193 214.988 237.976 213.969 239.704 214.44C241.432 214.912 242.45 216.694 241.979 218.422C241.682 219.511 241.712 220.11 241.767 220.361C241.798 220.497 241.802 220.466 241.829 220.482C241.96 220.563 242.425 220.769 243.517 220.781C244.585 220.793 246.041 220.615 247.94 220.155C250.71 219.483 251.932 217.778 252.268 215.683C252.64 213.367 251.896 210.434 250.101 208.04C247.95 205.172 246.221 203.704 244.235 203.278C242.249 202.852 239.093 203.286 233.69 206.611C223.717 212.748 222.793 222.098 223.69 226.384C223.825 227.029 224.401 228.279 225.66 229.927C226.864 231.503 228.512 233.208 230.45 234.762C234.419 237.946 239.078 240.094 243.186 239.899C247.795 239.679 249.822 238.566 251.518 236.971C252.494 236.054 253.417 234.916 254.635 233.374C255.821 231.874 257.227 230.073 259.035 228.1C262.782 224.012 265.973 222.146 269.19 221.281C270.716 220.871 272.149 220.716 273.38 220.592C274.661 220.464 275.716 220.37 276.851 220.132C279.192 219.642 280.985 218.811 282.17 217.636C283.272 216.544 284.126 214.886 284.126 212.081C284.126 211.442 283.942 211.102 283.715 210.845C283.431 210.525 282.915 210.17 282.072 209.87C280.338 209.252 278.054 209.162 276.466 209.321C274.684 209.499 273.095 208.199 272.917 206.417C272.739 204.635 274.039 203.046 275.821 202.867C277.975 202.652 281.304 202.711 284.247 203.759C285.743 204.292 287.331 205.148 288.568 206.542C289.86 207.999 290.612 209.876 290.612 212.081C290.612 216.385 289.221 219.779 286.737 222.242C284.337 224.621 281.202 225.848 278.18 226.481C276.634 226.804 275.194 226.929 274.027 227.046C272.811 227.168 271.843 227.285 270.874 227.545C269.102 228.021 266.93 229.086 263.816 232.482C262.195 234.251 260.935 235.864 259.723 237.396C258.545 238.887 257.34 240.4 255.961 241.696C252.949 244.529 249.363 246.098 243.495 246.377C237.127 246.68 230.934 243.465 226.391 239.821C224.072 237.961 222.049 235.885 220.505 233.863C219.361 232.366 218.36 230.741 217.764 229.146C217.446 229.006 216.983 228.838 216.352 228.689C214.978 228.364 212.941 228.165 210.204 228.518C203.256 229.415 197.925 232.549 193.536 235.87C190.97 237.812 188.14 239.322 185.379 240.266C182.661 241.196 179.783 241.653 177.202 241.223C175.435 240.928 174.242 239.258 174.536 237.491C174.83 235.724 176.501 234.531 178.268 234.825C179.428 235.019 181.166 234.852 183.28 234.129C185.352 233.421 187.574 232.249 189.622 230.699C194.464 227.035 200.856 223.185 209.374 222.086C212.337 221.703 214.891 221.809 216.99 222.197C217.391 215.603 220.619 207.039 230.291 201.087Z" fill="#050505"></path>
+<path d="M44.0677 196.677C50.1747 194.512 55.1592 196.135 58.7057 198.621C62.1107 201.008 64.2391 204.216 65.0394 205.385C66.138 206.991 66.1128 208.915 65.9081 210.258C65.6831 211.735 65.1291 213.27 64.3814 214.669C62.9753 217.301 60.3295 220.425 56.6048 221.129C51.497 222.096 47.7782 219.496 46.3605 217.724C45.2417 216.325 45.4684 214.285 46.8669 213.166C48.2655 212.047 50.3062 212.274 51.425 213.672C51.425 213.672 51.4331 213.682 51.4504 213.701C51.4676 213.72 51.4918 213.744 51.5235 213.775C51.5874 213.836 51.6745 213.911 51.7848 213.994C52.007 214.161 52.2988 214.34 52.6506 214.491C53.3356 214.784 54.2522 214.974 55.3992 214.757C56.2894 214.588 57.6348 213.534 58.6609 211.613C59.1293 210.736 59.4019 209.901 59.4964 209.281C59.53 209.061 59.5351 208.913 59.5334 208.825C58.6796 207.582 57.1774 205.471 54.9824 203.932C52.7915 202.396 49.9806 201.462 46.2343 202.79C42.5555 204.093 40.3106 207.185 39.0318 210.709C38.3996 212.451 38.0456 214.199 37.8864 215.674C37.7202 217.214 37.7894 218.232 37.8538 218.554C37.8959 218.765 38.1636 219.536 38.9254 220.692C39.6478 221.788 40.7119 223.073 42.1446 224.33C44.9919 226.828 49.2688 229.198 55.2112 229.809C60.7965 230.383 65.4851 228.259 69.9449 225.42C72.3644 223.879 74.0774 222.575 76.3849 221.051C78.417 219.708 80.6802 218.367 83.0426 217.787C84.7546 217.367 86.4427 216.784 88.6694 216.141C90.7335 215.545 93.0793 214.96 95.4229 214.83C97.7935 214.698 100.371 215.019 102.739 216.434C105.135 217.866 106.946 220.197 108.172 223.392C110.448 229.325 110.521 234.333 109.197 238.442C107.885 242.513 105.311 245.364 102.862 247.219C99.7905 249.546 95.6269 249.867 92.0563 248.782C88.4015 247.671 84.9337 244.975 83.2838 240.685C80.8655 234.397 82.9637 229.835 86.1077 228.263L86.1829 228.227C87.7701 227.483 89.67 228.137 90.4584 229.714C91.2436 231.284 90.6348 233.187 89.1013 234.016C89.0706 234.049 88.9325 234.198 88.8263 234.555C88.6701 235.08 88.5335 236.266 89.3374 238.357C90.182 240.552 91.9527 241.972 93.9418 242.576C96.0149 243.206 97.9006 242.841 98.9452 242.05C100.612 240.787 102.216 238.96 103.024 236.452C103.821 233.982 103.956 230.509 102.117 225.715C101.285 223.547 100.289 222.526 99.4114 222.001C98.5054 221.46 97.3407 221.219 95.7824 221.306C94.1972 221.394 92.427 221.807 90.4687 222.372C88.673 222.891 86.4322 223.633 84.5895 224.086C83.3972 224.379 81.9342 225.158 79.9595 226.462C78.2601 227.585 75.6857 229.453 73.428 230.89C68.5334 234.007 62.3084 237.059 54.5481 236.261C47.1449 235.5 41.6306 232.507 37.8674 229.205C35.995 227.562 34.5489 225.838 33.5095 224.26C32.5096 222.743 31.7637 221.175 31.494 219.826C31.2465 218.589 31.238 216.833 31.4382 214.978C31.6454 213.058 32.1021 210.792 32.9354 208.496C34.5877 203.943 37.8931 198.865 44.0677 196.677Z" fill="#050505"></path>
+<path d="M184.816 253.059C185.049 252.946 185.565 252.556 186.627 251.526C187.542 250.639 188.83 249.316 190.226 248.049C193.105 245.436 197.03 242.491 202.372 241.119C212.48 238.524 219.124 240.763 223.419 244.581C225.778 246.677 227.358 250.034 228.117 253.282C228.881 256.549 228.974 260.39 227.621 263.604C226.481 266.31 224.635 269.185 221.474 270.754C218.223 272.368 214.311 272.247 209.841 270.473C207.784 269.657 206.178 268.458 205.051 266.93C203.93 265.409 203.41 263.733 203.254 262.148C202.953 259.089 203.981 256.181 204.955 254.417C205.821 252.849 207.794 252.28 209.361 253.146C210.929 254.012 211.498 255.985 210.632 257.552C210.069 258.574 209.575 260.156 209.708 261.514C209.77 262.138 209.955 262.652 210.272 263.082C210.583 263.504 211.146 264.014 212.233 264.445C215.62 265.789 217.508 265.482 218.591 264.944C219.764 264.362 220.787 263.121 221.643 261.087C222.285 259.562 222.379 257.228 221.801 254.758C221.22 252.27 220.118 250.325 219.11 249.428C216.669 247.259 212.338 245.257 203.985 247.401C200.099 248.399 197.1 250.568 194.585 252.851C193.284 254.032 192.257 255.101 191.141 256.183C190.178 257.116 188.947 258.271 187.62 258.908C186.104 259.635 184.308 259.711 182.929 259.683C181.443 259.652 179.804 259.469 178.332 259.3C176.791 259.123 175.418 258.961 174.218 258.909C172.933 258.853 172.317 258.955 172.126 259.026C172.006 259.07 171.568 259.308 170.81 259.96C170.108 260.563 169.32 261.354 168.508 262.249C166.886 264.037 165.332 266.053 164.411 267.345C163.373 268.804 161.348 269.144 159.889 268.105C158.43 267.066 158.089 265.041 159.128 263.583C160.162 262.131 161.876 259.906 163.706 257.89C164.62 256.882 165.606 255.881 166.582 255.042C167.5 254.252 168.646 253.398 169.873 252.944C171.366 252.391 173.104 252.368 174.501 252.429C175.982 252.494 177.619 252.69 179.07 252.856C180.592 253.031 181.931 253.175 183.064 253.198C183.622 253.21 184.058 253.19 184.387 253.147C184.683 253.109 184.805 253.063 184.816 253.059Z" fill="#050505"></path>
+<path d="M50.2489 265.164C51.5854 264.191 53.4578 264.486 54.4309 265.822C57.8874 270.57 66.0895 281.097 71.7013 286.043C78.0393 291.629 87.166 292.188 94.4032 289.587C96.3412 288.891 97.7601 288.308 98.9198 287.849C99.9371 287.447 101.104 286.986 102.153 286.86C102.764 286.787 103.506 286.798 104.284 287.08C105.075 287.367 105.662 287.846 106.092 288.332C106.806 289.137 107.326 290.272 107.73 291.134C109.758 295.46 111.507 303.121 122.001 309.28C132.653 315.533 141.581 314.574 145.128 313.909C146.358 313.678 147.266 313.272 147.878 312.9C148.538 312.498 148.769 312.191 148.723 312.256C149.676 310.905 151.544 310.583 152.894 311.537C154.245 312.49 154.567 314.358 153.614 315.708C152.608 317.134 150.085 319.071 146.232 319.793C141.797 320.625 131.267 321.661 118.97 314.443C106.514 307.132 104.023 297.331 102.309 293.675C102.2 293.442 102.105 293.243 102.021 293.071C101.772 293.162 101.477 293.276 101.122 293.417C100.025 293.851 98.4811 294.484 96.428 295.222C87.7002 298.358 76.1223 297.92 67.7427 290.534C61.5804 285.103 53.036 274.078 49.5909 269.346C48.6179 268.01 48.9124 266.137 50.2489 265.164Z" fill="#050505"></path>
+<path d="M110.258 252.492C113.398 252.492 116.081 253.156 118.277 254.923C120.382 256.616 121.634 259.008 122.629 261.529C123.286 263.195 122.469 265.078 120.803 265.736C119.137 266.394 117.254 265.576 116.596 263.91C115.72 261.691 114.977 260.592 114.212 259.977C113.54 259.436 112.481 258.978 110.258 258.978C109.57 258.978 108.56 259.222 107.128 259.829C105.722 260.426 104.217 261.233 102.523 262.136C100.893 263.004 99.0859 263.963 97.3062 264.685C95.5484 265.399 93.5301 266.007 91.477 265.962C88.2822 265.891 85.1986 264.285 82.9037 262.734C80.5223 261.123 78.4905 259.225 77.3006 257.916C76.0959 256.591 76.1935 254.54 77.5186 253.336C78.8438 252.131 80.8949 252.228 82.0996 253.554C82.9885 254.531 84.6361 256.076 86.5369 257.361C88.5242 258.705 90.3259 259.449 91.6212 259.478C92.3743 259.494 93.4275 259.26 94.8658 258.676C96.2821 258.101 97.7959 257.306 99.4716 256.412C101.083 255.554 102.868 254.591 104.595 253.858C106.296 253.137 108.265 252.492 110.258 252.492ZM79.4706 200.623C81.5683 198.721 84.6115 196.844 88.3111 196.992C95.482 197.278 101.605 200.462 109.02 205.239C111.49 206.829 113.004 206.893 113.707 206.778C114.451 206.657 114.722 206.28 114.718 206.286C115.645 204.754 117.639 204.263 119.171 205.191C120.703 206.118 121.194 208.112 120.266 209.644C119.306 211.23 117.406 212.748 114.748 213.18C112.047 213.619 108.926 212.892 105.509 210.691C98.2067 205.988 93.3536 203.684 88.0519 203.472C86.7624 203.421 85.3155 204.079 83.8273 205.428C82.3676 206.752 81.2501 208.406 80.7115 209.451C79.8907 211.043 77.9348 211.668 76.343 210.847C74.7512 210.026 74.1261 208.071 74.9469 206.479C75.7803 204.862 77.3445 202.551 79.4706 200.623Z" fill="#050505"></path>
+<path d="M151.667 283.798C152.166 282.002 154.702 280.14 155.908 279.433C157.528 278.311 159.649 282.426 156.656 285.42C153.663 288.413 151.043 286.044 151.667 283.798Z" fill="#050505"></path>
+<path d="M128.218 255.984C128.218 254.188 129.383 252.492 129.965 251.869C130.671 252.409 131.86 253.989 130.962 255.984C129.84 258.479 128.218 258.23 128.218 255.984Z" fill="#050505"></path>
+<path d="M119.238 238.024C121.433 237.026 122.398 239.271 122.606 240.518C121.358 243.013 118.615 244.759 116.494 243.761C114.374 242.764 116.494 239.271 119.238 238.024Z" fill="#050505"></path>
+<path d="M118.365 226.799C120.111 227.422 124.851 222.309 121.608 220.687C118.365 219.066 114.623 224.803 118.365 226.799Z" fill="#050505"></path>
+<path d="M133.332 230.79C131.436 231.289 130.297 233.742 129.965 234.906C129.417 236.278 130.339 237.276 131.337 237.276C132.334 237.276 133.956 237.026 135.328 234.282C136.7 231.538 135.702 230.166 133.332 230.79Z" fill="#050505"></path>
+<path d="M133.208 180.026C130.813 181.024 130.547 183.186 130.713 184.142C130.713 186.138 134.081 185.889 134.205 184.641C134.33 183.394 136.45 182.271 136.825 181.024C137.199 179.777 136.201 178.779 133.208 180.026Z" fill="#050505"></path>
+<circle cx="287.949" cy="7.9768" r="7.59692" stroke="#050505" stroke-width="0.759692"></circle>
+<path d="M286.452 5.54665H284.6L284.881 5.07426V10.9128H283.982V5.07426L284.293 5.54665H282.416V4.80078H286.452V5.54665ZM291.624 4.80078H293.161V10.9128H292.308V5.43063L292.332 5.43892L290.894 10.9128H289.66L288.209 5.43477L288.234 5.42234V10.9128H287.376V4.80078H288.914L290.285 10.3327H290.244L291.624 4.80078Z" fill="#050505"></path>
+</svg>
+</div>
+<div class="hero-grid">
+<div>
+<h1><span class="hero-tagline-first">Imagine Going Back to School</span><br/>But With a <em>Drink in Hand.</em></h1>
+<p class="sub">India's First Festival of Learning Over Drinks</p>
+<div class="meta festival-meta">
+<span>19–20 December 2026</span>
+<span class="meta-divider" aria-hidden="true">✳</span>
+<span>Jayamahal Palace Grounds, Bengaluru</span>
+</div>
+<div aria-label="Follow Lecture Festival" class="hero-social lecture-social">
+
+<a aria-label="Lecture Festival on Instagram" href="https://instagram.com/lecturefestival" rel="noopener noreferrer" target="_blank">
+<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igBrand" x1="0" y1="24" x2="24" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#igBrand)" stroke-width="2.4"/><circle cx="12" cy="12" r="4" fill="none" stroke="url(#igBrand)" stroke-width="2.4"/><circle cx="17.5" cy="6.5" r="1.3" fill="#D62976"/></svg>
+</a>
+<a aria-label="Lecture Festival on LinkedIn" href="https://linkedin.com/showcase/lecture-festival1" rel="noopener noreferrer" target="_blank">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0A66C2" d="M5 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5ZM3 10h4v11H3zM10 10h3.8v1.5h.1c.5-.9 1.7-1.9 3.6-1.9 3.9 0 4.6 2.5 4.6 5.7V21h-4v-5.1c0-1.2 0-2.8-1.8-2.8s-2.1 1.3-2.1 2.7V21h-4z"/></svg>
+</a>
+<a aria-label="Lecture Festival on X" href="https://x.com/lecturefestival" rel="noopener noreferrer" target="_blank">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111111" d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.4L6.47 22H3.35l7.24-8.28L2.8 2h6.4l4.42 5.84L18.9 2Zm-1.1 17.65h1.73L8.25 4.2H6.39L17.8 19.65Z"/></svg>
+</a>
+</div>
+
+<div class="hero-actions ticket-stack">
+<a class="cta ticket-subscribe ticket-primary ticket-main" href="https://offlyn.life/e/baKbCAn" rel="noopener noreferrer" target="_blank" aria-label="Book on Offlyn">
+  <span class="ticket-book-label">Book on</span><img alt="Offlyn" src="assets/offlyn-logo.png"/>
+</a>
+<div class="ticket-secondary">
+<a class="cta ticket-partner" href="https://www.district.in/events/lecture-festival-curated-by-pint-of-view-dec19-2026-buy-tickets?srsltid=AY6E9636Y_2EpbanhJI0DOtVWBNpZMhFZxYticf0Q98IW4W7cbr1IIDP" rel="noopener noreferrer" target="_blank" aria-label="Book on District"><span class="ticket-book-label">Book on</span><img alt="District" src="assets/district-logo.png"/></a>
+<a class="cta ticket-partner" href="https://in.bookmyshow.com/activities/lecture-festival-curated-by-pint-of-view/eto3317u6a" rel="noopener noreferrer" target="_blank" aria-label="Book on BookMyShow"><span class="ticket-book-label">Book on</span><img alt="BookMyShow" src="assets/bookmyshow-logo.png"/></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="Festival partners" class="festival-partners">
+<div class="wrap">
+<div class="partner-logos">
+<div class="partner-logo">
+<img alt="Geist Brewing Co." src="assets/image-01.png"/>
+<span>Craft Beer Partner</span>
+</div>
+<div class="partner-logo">
+<img alt="Local Ferment Co." src="assets/image-02.png"/>
+<span>Kombucha Partner</span>
+</div>
+</div>
+</div>
+</section>
+<section class="themes" id="themes">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="section-label">Three Halls. Three Ways to Explore the World.</div>
+<h2 class="headline">Three <em>halls.</em></h2>
+<p>36 lectures. Three halls. One weekend.</p>
+</div>
+</div>
+<div class="theme-grid">
+<article class="theme things">
+<span class="theme-num">ALL ABOUT SCIENCES.</span>
+<div>
+<h3>Things</h3>
+<p>How the world works.</p>
+<div class="tags">
+<span>Physics</span><span>Biology</span><span>AI</span>
+<span>Space</span><span>Engineering</span>
+</div>
+</div>
+</article>
+<article class="theme people">
+<span class="theme-num">ALL ABOUT ARTS.</span>
+<div>
+<h3>People</h3>
+<p>How we think, create and remember.</p>
+<div class="tags">
+<span>Sociology</span><span>Economics</span><span>Data</span>
+<span>History</span><span>Music</span>
+</div>
+</div>
+</article>
+<article class="theme planet">
+<span class="theme-num">ALL ABOUT POLICY &amp; WILDLIFE.</span>
+<div>
+<h3>Planet</h3>
+<p>How we live together.</p>
+<div class="tags">
+<span>Climate</span><span>Wildlife</span><span>Ecology</span>
+<span>General Knowledge</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+
+<section class="speakers-section" id="speakers">
+<div class="wrap">
+<div class="section-head speakers-heading"><h2 class="headline">Meet the <em>speakers</em></h2></div>
+<div class="hall-dot-filters" role="group" aria-label="Filter speakers by hall">
+  <button class="hall-dot hall-dot-all" type="button" data-hall-filter="all" aria-label="Show all halls" aria-pressed="true" title="All halls"><img src="assets/festival-icon-1.svg" alt="Lecture Festival logo"/></button>
+  <button class="hall-dot hall-dot-things" type="button" data-hall-filter="things" aria-label="Things" aria-pressed="true" title="Things"></button>
+  <button class="hall-dot hall-dot-people" type="button" data-hall-filter="people" aria-label="People" aria-pressed="true" title="People"></button>
+  <button class="hall-dot hall-dot-planet" type="button" data-hall-filter="planet" aria-label="Planet" aria-pressed="true" title="Planet"></button>
+</div>
+<div aria-label="Filter speakers by subject" class="speaker-filters" role="group"><button aria-pressed="true" class="speaker-filter" data-filter="all" type="button">All</button><button aria-pressed="false" class="speaker-filter" data-filter="activism" type="button">Activism</button><button aria-pressed="false" class="speaker-filter" data-filter="ai" type="button">AI</button><button aria-pressed="false" class="speaker-filter" data-filter="anthropology" type="button">Anthropology</button><button aria-pressed="false" class="speaker-filter" data-filter="biology" type="button">Biology</button><button aria-pressed="false" class="speaker-filter" data-filter="caste" type="button">Caste</button><button aria-pressed="false" class="speaker-filter" data-filter="chemistry" type="button">Chemistry</button><button aria-pressed="false" class="speaker-filter" data-filter="climate" type="button">Climate</button><button aria-pressed="false" class="speaker-filter" data-filter="data" type="button">Data</button><button aria-pressed="false" class="speaker-filter" data-filter="design" type="button">Design</button><button aria-pressed="false" class="speaker-filter" data-filter="ecology" type="button">Ecology</button><button aria-pressed="false" class="speaker-filter" data-filter="economics" type="button">Economics</button><button aria-pressed="false" class="speaker-filter" data-filter="epidemiology" type="button">Epidemiology</button><button aria-pressed="false" class="speaker-filter" data-filter="films" type="button">Films</button><button aria-pressed="false" class="speaker-filter" data-filter="gender-studies" type="button">Gender Studies</button><button aria-pressed="false" class="speaker-filter" data-filter="general-knowledge" type="button">General knowledge</button><button aria-pressed="false" class="speaker-filter" data-filter="geopolitics" type="button">Geopolitics</button><button aria-pressed="false" class="speaker-filter" data-filter="history" type="button">History</button><button aria-pressed="false" class="speaker-filter" data-filter="history-of-science" type="button">History of Science</button><button aria-pressed="false" class="speaker-filter" data-filter="math" type="button">Math</button><button aria-pressed="false" class="speaker-filter" data-filter="mental-health" type="button">Mental health</button><button aria-pressed="false" class="speaker-filter" data-filter="music" type="button">Music</button><button aria-pressed="false" class="speaker-filter" data-filter="neuroscience" type="button">Neuroscience</button><button aria-pressed="false" class="speaker-filter" data-filter="physics" type="button">Physics</button><button aria-pressed="false" class="speaker-filter" data-filter="political-science" type="button">Political science</button><button aria-pressed="false" class="speaker-filter" data-filter="psychology" type="button">Psychology</button><button aria-pressed="false" class="speaker-filter" data-filter="sociology" type="button">Sociology</button><button aria-pressed="false" class="speaker-filter" data-filter="space" type="button">Space</button><button aria-pressed="false" class="speaker-filter" data-filter="wildlife" type="button">Wildlife</button></div>
+<div aria-label="Festival speakers" class="speakers-grid">
+<article class="speaker-card" data-subjects="political-science" data-hall="people"><img alt="Zoya Hasan speaker announcement" loading="lazy" src="assets/zoya-hasan.png"/></article>
+<article class="speaker-card" data-subjects="ai" data-hall="things"><img alt="Paras Chopra speaker announcement" loading="lazy" src="assets/paras-chopra.png"/></article>
+<article class="speaker-card" data-subjects="ecology sociology anthropology" data-hall="planet"><img alt="Amita Baviskar speaker announcement" loading="lazy" src="assets/k-sridhar.png"/></article>
+<article class="speaker-card" data-subjects="physics plasma-physics" data-hall="things"><img alt="Amitava Bhattacharjee speaker announcement" loading="lazy" src="assets/amitava-bhattacharjee.webp"/></article>
+<article class="speaker-card" data-subjects="data" data-hall="people"><img alt="Rukmini S. speaker announcement" loading="lazy" src="assets/rukmini-s.png"/></article>
+<article class="speaker-card" data-subjects="biology chemistry history-of-science" data-hall="planet"><img alt="Shashi Thutupalli speaker announcement" loading="lazy" src="assets/shashi-thutupalli.png"/></article>
+<article class="speaker-card" data-subjects="space" data-hall="things"><img alt="Nimisha Mittal speaker announcement" loading="lazy" src="assets/nimisha-mittal.jpg"/></article>
+<article class="speaker-card" data-subjects="music history" data-hall="people"><img alt="Bruce Lee Mani speaker announcement" loading="lazy" src="assets/bruce-lee-mani.png"/></article>
+
+<article class="speaker-card" data-subjects="ecology wildlife" data-hall="planet"><img alt="Maria Thaker speaker announcement" loading="lazy" src="assets/maria-thakker.png"/></article>
+<article class="speaker-card" data-subjects="sociology gender-studies" data-hall="people"><img alt="Gita Chadha speaker announcement" loading="lazy" src="assets/gita-chadha.png"/></article>
+<article class="speaker-card" data-subjects="ai neuroscience biology" data-hall="things"><img alt="Sarthak Chandra speaker announcement" loading="lazy" src="assets/sarthak-chandra.png"/></article>
+<article class="speaker-card" data-subjects="general-knowledge" data-hall="planet"><img alt="Nipun and Mohit speaker announcement" loading="lazy" src="assets/nipun-and-mohit.png"/></article>
+<article class="speaker-card" data-subjects="neuroscience" data-hall="things"><img alt="SP Arun speaker announcement" loading="lazy" src="assets/sp-arun.png"/></article>
+<article class="speaker-card" data-subjects="math" data-hall="things"><img alt="Arvind Ayyer speaker announcement" loading="lazy" src="assets/arvind-ayyer.png"/></article>
+<article class="speaker-card" data-subjects="biology" data-hall="things"><img alt="Shaon Chakrabarti speaker announcement" loading="lazy" src="assets/shaon-chakrabarti.png"/></article>
+<article class="speaker-card" data-subjects="wildlife ecology" data-hall="planet"><img alt="Arjun Srivathsa speaker announcement" loading="lazy" src="assets/arjun-srivathsa.png"/></article>
+<article class="speaker-card" data-subjects="economics geopolitics psychology" data-hall="people"><img alt="Anand Shrivastava speaker announcement" loading="lazy" src="assets/anand-shrivastava.png"/></article>
+<article class="speaker-card" data-subjects="geopolitics political-science" data-hall="people"><img alt="Manoj Kewalramani speaker announcement" loading="lazy" src="assets/manoj-kewalramani.png"/></article>
+<article class="speaker-card" data-subjects="mental-health psychology public-health" data-hall="people"><img alt="Mukta Gundi speaker announcement" loading="lazy" src="assets/mukta-gundi.png"/></article>
+<article class="speaker-card" data-subjects="wildlife biology ecology" data-hall="planet"><img alt="Pritha Dey speaker announcement" loading="lazy" src="assets/pritha-dey.png"/></article>
+<article class="speaker-card" data-subjects="biology" data-hall="things"><img alt="Ashwini Mohan speaker announcement" loading="lazy" src="assets/ashwini-mohan.png"/></article>
+<article class="speaker-card" data-subjects="political-science" data-hall="people"><img alt="Pranay Kotasthane" loading="lazy" src="assets/pranay-kotasthane.png"/></article>
+<article class="speaker-card" data-subjects="climate activism data" data-hall="planet"><img alt="Apekshita Varshney speaker announcement" loading="lazy" src="assets/apekshita-varshney.png"/></article>
+<article class="speaker-card" data-subjects="ecology" data-hall="planet"><img alt="Meghna Krishnadas speaker announcement" loading="lazy" src="assets/meghna-krishnadas.png"/></article>
+<article class="speaker-card" data-subjects="physics history-of-science" data-hall="things"><img alt="K. Sridhar speaker announcement" loading="lazy" src="assets/amita-baviskar.png"/></article>
+<article class="speaker-card" data-subjects="ai" data-hall="things"><img alt="Aruna Rajan speaker announcement" loading="lazy" src="assets/aruna-rajan.png"/></article>
+<article class="speaker-card" data-subjects="physics" data-hall="things"><img alt="Nirmal Raj speaker announcement" loading="lazy" src="assets/nirmal-raj.png"/></article>
+<article class="speaker-card" data-subjects="wildlife ecology" data-hall="planet"><img alt="Ishika Ramakrishna speaker announcement" loading="lazy" src="assets/ishika-ramakrishna.png"/></article>
+<article class="speaker-card" data-subjects="economics sociology caste" data-hall="people"><img alt="Tamoghna Halder speaker announcement" loading="lazy" src="assets/tamoghna-halder.png"/></article>
+<article class="speaker-card" data-subjects="wildlife ecology" data-hall="planet"><img alt="Sriram Murali speaker announcement" loading="lazy" src="assets/sriram-murali.png"/></article>
+<article class="speaker-card" data-subjects="space history history-of-science" data-hall="planet"><img alt="Jatan Mehta speaker announcement" loading="lazy" src="assets/jatan-mehta.png"/></article>
+<article class="speaker-card" data-subjects="biology chemistry history-of-science epidemiology public-health" data-hall="planet"><img alt="Farah Ishtiaq speaker announcement" loading="lazy" src="assets/farah-ishtiaq.png"/></article>
+<article class="speaker-card" data-subjects="data films" data-hall="people"><img alt="Surbhi Bhatia speaker announcement" loading="lazy" src="assets/surbhi-bhatia.png"/></article>
+<article class="speaker-card" data-subjects="design" data-hall="people"><img alt="Kaustubh Khare speaker announcement" loading="lazy" src="assets/kaustubh-khare.png"/></article>
+<article class="speaker-card" data-subjects="history" data-hall="people"><img alt="T. R. Raghunandan speaker announcement" loading="lazy" src="assets/t-r-raghunandan.png"/></article>
+<article class="speaker-card" data-subjects="physics" data-hall="things"><img alt="Parameswaran Ajith speaker announcement" loading="lazy" src="assets/parameswaran-ajith.png"/></article>
+<div class="speaker-teaser" aria-label="36/36 done. Check the time-table to catch your favourite talk." hidden>
+  <div class="teaser-copy">
+    <strong>36/36 done!</strong>
+    <p>Check the time-table to catch your favourite talk.</p>
+  </div>
+</div>
+</div>
+<div class="speaker-pagination" aria-label="Speaker pages">
+  <button type="button" class="speaker-page-arrow" data-speaker-prev aria-label="Previous speakers">←</button>
+  <span class="speaker-page-status" aria-live="polite">1 / 3</span>
+  <button type="button" class="speaker-page-arrow" data-speaker-next aria-label="Next speakers">→</button>
+</div>
+
+</div>
+</section>
+
+<section class="timetable-section" id="time-table" aria-labelledby="time-table-title">
+  <div class="wrap">
+    <div class="section-head timetable-heading">
+      <h2 class="headline" id="time-table-title">Time-table</h2>
+      <p><em>Each talk has one hour of lecture, followed by an hour of discussion. Use the discussion hour to explore talks in other halls.</em></p>
+    </div>
+    <div class="timetable-carousel-wrap">
+      <button class="timetable-arrow timetable-prev" type="button" aria-label="Previous timetable" data-timetable-prev>←</button>
+      <div class="timetable-carousel" data-timetable-carousel tabindex="0" aria-label="Lecture Festival timetable images">
+        <figure class="timetable-slide">
+          <img src="assets/time-table-overview.webp" alt="Lecture Festival timetable cover" loading="lazy">
+          <figcaption>Time-table</figcaption>
+        </figure>
+        <figure class="timetable-slide">
+          <img src="assets/time-table-day-1.webp" alt="Lecture Festival Day 1 timetable across Things, People and Planet halls" loading="lazy">
+          <figcaption>Day 1</figcaption>
+        </figure>
+        <figure class="timetable-slide">
+          <img src="assets/time-table-day-2.webp" alt="Lecture Festival Day 2 timetable across Things, People and Planet halls" loading="lazy">
+          <figcaption>Day 2</figcaption>
+        </figure>
+      </div>
+      <button class="timetable-arrow timetable-next" type="button" aria-label="Next timetable" data-timetable-next>→</button>
+    </div>
+  </div>
+</section>
+</div>
+
+
+
+<section class="no-panels-section">
+<div class="wrap">
+<div class="section-label">Lecture Festival™</div>
+<h2>No Panels!<br/><em>Only Lectures.</em></h2>
+</div>
+</section>
+<section class="experience" id="experience">
+<div class="wrap">
+  <div class="experience-heading">
+    <div class="section-label">The Festival Experience</div>
+    <h2 class="headline">School, <span class="pink">on our own terms.</span></h2>
+  </div>
+  <div class="experience-bullets-compact" aria-label="Festival experience highlights">
+    <p><span class="experience-star star-blue">✳</span> Bells ring after every lecture <span class="experience-star star-pink">✳</span> The food court is called the <strong>Canteen</strong>.</p>
+    <p><span class="experience-star star-green">✳</span> <span class="labs-line"><strong>Lab</strong> is where deep-tech startups and tinkerers showcase their work.</span><br/><span class="experience-star star-blue">✳</span> <span class="cooler-line">Alongside the water cooler, we have the <strong>beer cooler</strong>.</span></p>
+  </div>
+  <div class="experience-slider" aria-label="Festival experience gallery">
+  <div class="experience-slides">
+    <div class="experience-slide is-active" aria-hidden="false">
+      <img src="assets/festival-experience-07.jpg" alt="Lecture Festival experience render 7" loading="eager"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-08.jpg" alt="Lecture Festival experience render 8" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-01.jpg" alt="Lecture Festival experience render 1" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-02.jpg" alt="Lecture Festival experience render 2" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-03.jpg" alt="Lecture Festival experience render 3" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-04.jpg" alt="Lecture Festival experience render 4" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-05.jpg" alt="Lecture Festival experience render 5" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-06.jpg" alt="Lecture Festival experience render 6" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-09.jpg" alt="Lecture Festival experience render 9" loading="lazy"/>
+    </div>
+    <div class="experience-slide" aria-hidden="true">
+      <img src="assets/festival-experience-10.jpg" alt="Lecture Festival experience render 10" loading="lazy"/>
+    </div>
+  </div>
+  <div class="experience-slider-controls">
+    <button type="button" class="experience-prev" aria-label="Previous image">←</button>
+    <div class="experience-slider-dots" aria-label="Choose gallery image">
+      <button type="button" class="experience-slider-dot is-active" data-slide="0" aria-label="Show image 1" aria-pressed="true"></button>
+      <button type="button" class="experience-slider-dot" data-slide="1" aria-label="Show image 2" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="2" aria-label="Show image 3" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="3" aria-label="Show image 4" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="4" aria-label="Show image 5" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="5" aria-label="Show image 6" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="6" aria-label="Show image 7" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="7" aria-label="Show image 8" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="8" aria-label="Show image 9" aria-pressed="false"></button>
+      <button type="button" class="experience-slider-dot" data-slide="9" aria-label="Show image 10" aria-pressed="false"></button>
+    </div>
+    <button type="button" class="experience-next" aria-label="Next image">→</button>
+  </div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="stats">
+<div class="stat">
+<strong>5000+</strong>
+<span>Attendees</span>
+</div>
+<div class="stat">
+<strong>2</strong>
+<span>Days · Entire weekend</span>
+</div>
+<div class="stat">
+<strong>36</strong>
+<span>Lectures</span>
+</div>
+<div class="stat bangalore-stat">
+<strong>Bangalore</strong>
+<span>City</span>
+</div>
+</div>
+</div>
+</section>
+<section class="only-lectures">
+<div class="wrap">
+<div class="section-label">Lecture Festival™</div>
+<h2>
+<span class="manifesto-aside">Neither Motivational Nor Biographical.</span><br/>
+<span class="manifesto-aside">No Startup Gyaan, Not Even Corporate Bigwigs.</span><br/>
+<em>Strictly Academic Lectures Rooted in Original Research.</em>
+</h2>
+</div>
+</section>
+
+
+
+<section class="audience">
+<div class="wrap aud-grid">
+<div>
+<div class="section-label">Who Shows Up</div>
+<h2 class="headline">India's most<br/>intellectually <em>curious <span class="rebellious"><span class="rebellious-amp">&amp;</span> <i>rebellious.</i></span></em></h2>
+</div>
+</div>
+</section>
+<section class="partner">
+<div class="wrap partner-inner">
+<div>
+<div class="section-label">Lecture Festival™</div>
+<h2 class="headline">Partner <em>With Us.</em></h2>
+</div>
+<div class="partner-copy">
+<p>Let's build India's first and only festival of learning together.</p>
+<a class="cta" href="https://wa.me/9958340757" rel="noopener noreferrer" target="_blank">Get in touch</a>
+</div>
+</div>
+</section>
+<div aria-label="Lecture Festival™ messages" class="marquee">
+<div class="track">
+<span class="ticker-seriously">SERIOUSLY <i>fun</i></span>
+<span class="ticker-dive">DIVE<span>IN</span></span>
+<span class="ticker-everyone">everyone's <strong>INVITED</strong></span>
+<span class="ticker-seriously">SERIOUSLY <i>fun</i></span>
+<span class="ticker-dive">DIVE<span>IN</span></span>
+<span class="ticker-everyone">everyone's <strong>INVITED</strong></span>
+</div>
+</div>
+
+
+<section class="tickets" id="tickets">
+<div class="wrap">
+<div class="section-label">19–20 December 2026 · Jayamahal Palace Grounds, Bengaluru</div>
+<h2>Tickets <em>Are Live.</em></h2>
+<p>Book your passes for two days of ideas, conversations and learning.</p>
+<div class="ticket-options ticket-stack">
+<a class="cta ticket-subscribe ticket-primary ticket-main" href="https://offlyn.life/e/baKbCAn" rel="noopener noreferrer" target="_blank" aria-label="Book on Offlyn">
+  <span class="ticket-book-label">Book on</span><img alt="Offlyn" src="assets/offlyn-logo.png"/>
+</a>
+<div class="ticket-secondary">
+<a class="cta ticket-partner" href="https://www.district.in/events/lecture-festival-curated-by-pint-of-view-dec19-2026-buy-tickets?srsltid=AY6E9636Y_2EpbanhJI0DOtVWBNpZMhFZxYticf0Q98IW4W7cbr1IIDP" rel="noopener noreferrer" target="_blank" aria-label="Book on District"><span class="ticket-book-label">Book on</span><img alt="District" src="assets/district-logo.png"/></a>
+<a class="cta ticket-partner" href="https://in.bookmyshow.com/activities/lecture-festival-curated-by-pint-of-view/eto3317u6a" rel="noopener noreferrer" target="_blank" aria-label="Book on BookMyShow"><span class="ticket-book-label">Book on</span><img alt="BookMyShow" src="assets/bookmyshow-logo.png"/></a>
+</div>
+</div>
+</div>
+</section>
+<section class="festival-credit">
+<div class="wrap">
+<div class="section-label"><span>Curated by <a class="pov-link" href="https://pintofview.club" rel="noopener noreferrer" target="_blank">Pint of View</a><span class="pov-tm">™</span></span><br/><span>India's largest lecture community</span></div>
+</div>
+</section>
+<section class="about-pov" id="about-pov">
+<div class="wrap about-pov-inner">
+<div class="section-label">About Pint of View™</div>
+<h2 class="headline">From packed lecture halls <span class="white-phrase">to a festival of ideas.</span></h2>
+<p class="about-pov-copy">
+<a class="pov-link" href="https://pintofview.club" rel="noopener noreferrer" target="_blank">Pint of View</a><span class="pov-tm">™</span> is India's largest lecture community, bringing people together
+      around ideas, research and the pure joy of learning over drinks.
+    </p>
+<div class="about-pov-stats">
+<div><strong>300+</strong><span>Lectures hosted</span></div>
+<div><strong>16</strong><span>Cities</span></div>
+<div><strong>30,000+</strong><span>Attendees across chapters</span></div>
+</div>
+</div>
+</section>
+</main>
+<section class="dive-in">
+<div class="wrap dive-in-inner">
+<h2>DIVE<span>IN.</span></h2>
+</div>
+</section>
+<footer class="site-footer">
+<div class="wrap footerin">
+<a class="footer-brand" href="https://pintofview.club" rel="noopener noreferrer" target="_blank">
+      pintofview.club
+    </a>
+
+<div class="footer-contact">
+<a href="mailto:pintofview.club@gmail.com">pintofview.club@gmail.com</a>
+<a href="tel:+919958340757">+91 99583 40757</a>
+</div>
+</div>
+</footer>
+<script>
+(() => {
+  const track = document.querySelector('.carousel-track');
+  const slides = Array.from(document.querySelectorAll('.carousel-slide'));
+  const dots = document.querySelector('.carousel-dots');
+  const prev = document.querySelector('.carousel-prev');
+  const next = document.querySelector('.carousel-next');
+  if (!track || !slides.length || !dots || !prev || !next) return;
+
+  let index = 0;
+
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'carousel-dot' + (i === 0 ? ' is-active' : '');
+    dot.setAttribute('aria-label', `Show image ${i + 1}`);
+    dot.addEventListener('click', () => goTo(i));
+    dots.appendChild(dot);
+  });
+
+  function goTo(nextIndex) {
+    index = (nextIndex + slides.length) % slides.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dots.querySelectorAll('.carousel-dot').forEach((dot, i) => {
+      dot.classList.toggle('is-active', i === index);
+    });
+  }
+
+  prev.addEventListener('click', () => goTo(index - 1));
+  next.addEventListener('click', () => goTo(index + 1));
+
+  setInterval(() => goTo(index + 1), 5000);
+})();
+</script>
+<script id="speaker-lightbox-script">
+(() => {
+  const cards = Array.from(document.querySelectorAll('.speaker-card:not(.speaker-teaser) img'));
+  if (!cards.length) return;
+  const lightbox = document.createElement('div');
+  lightbox.className = 'speaker-lightbox';
+  lightbox.setAttribute('role', 'dialog');
+  lightbox.setAttribute('aria-modal', 'true');
+  lightbox.setAttribute('aria-label', 'Speaker announcement image viewer');
+  lightbox.innerHTML = '<button class="speaker-lightbox-close" type="button" aria-label="Close image">&times;</button><button class="speaker-lightbox-nav speaker-lightbox-prev" type="button" aria-label="Previous speaker">&#8592;</button><img alt=""><button class="speaker-lightbox-nav speaker-lightbox-next" type="button" aria-label="Next speaker">&#8594;</button><div class="speaker-lightbox-caption">Use the arrows or keyboard to browse speakers. Press Esc to close.</div>';
+  document.body.appendChild(lightbox);
+  const enlarged = lightbox.querySelector('img');
+  const closeButton = lightbox.querySelector('.speaker-lightbox-close');
+  const previousButton = lightbox.querySelector('.speaker-lightbox-prev');
+  const nextButton = lightbox.querySelector('.speaker-lightbox-next');
+  let currentIndex = 0;
+  let previousFocus = null;
+  function showImage(index) {
+    currentIndex = (index + cards.length) % cards.length;
+    const source = cards[currentIndex];
+    enlarged.src = source.currentSrc || source.src;
+    enlarged.alt = source.alt || 'Speaker announcement';
+    lightbox.setAttribute('aria-label', 'Speaker announcement ' + (currentIndex + 1) + ' of ' + cards.length);
+  }
+  function openImage(source) {
+    previousFocus = document.activeElement;
+    showImage(cards.indexOf(source));
+    lightbox.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    closeButton.focus();
+  }
+  function closeImage() {
+    lightbox.classList.remove('is-open');
+    document.body.style.overflow = '';
+    enlarged.removeAttribute('src');
+    if (previousFocus && previousFocus.focus) previousFocus.focus();
+  }
+  cards.forEach(img => {
+    img.setAttribute('tabindex', '0');
+    img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', 'Zoom in on ' + (img.alt || 'speaker announcement'));
+    img.addEventListener('click', () => openImage(img));
+    img.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openImage(img); }
+    });
+  });
+  previousButton.addEventListener('click', () => showImage(currentIndex - 1));
+  nextButton.addEventListener('click', () => showImage(currentIndex + 1));
+  closeButton.addEventListener('click', closeImage);
+  lightbox.addEventListener('click', event => { if (event.target === lightbox) closeImage(); });
+  document.addEventListener('keydown', event => {
+    if (!lightbox.classList.contains('is-open')) return;
+    if (event.key === 'Escape') closeImage();
+    else if (event.key === 'ArrowLeft') showImage(currentIndex - 1);
+    else if (event.key === 'ArrowRight') showImage(currentIndex + 1);
+  });
+})();
+</script>
+<script id="speaker-subject-filter-script">
+(function(){
+ const grid=document.querySelector('.speakers-grid');
+ if(!grid) return;
+ const subjectButtons=[...document.querySelectorAll('.speaker-filter')];
+ const hallButtons=[...document.querySelectorAll('.hall-dot')];
+ const cards=[...grid.querySelectorAll('.speaker-card')];
+ const teaser=grid.querySelector('.speaker-teaser');
+ const prev=document.querySelector('[data-speaker-prev]');
+ const next=document.querySelector('[data-speaker-next]');
+ const status=document.querySelector('.speaker-page-status');
+ if(!cards.length || !prev || !next || !status) return;
+
+ let selectedSubject='all';
+ let selectedHalls=new Set(['things','people','planet']);
+ let page=0;
+ let pageSize=10;
+ let touchStartX=null;
+
+ function getPageSize(){
+   return window.matchMedia('(max-width: 650px)').matches ? 1 : 10;
+ }
+ function matchingCards(){
+   return cards.filter(card=>{
+     const tags=(card.dataset.subjects||'').trim().split(/\s+/);
+     return (selectedSubject==='all'||tags.includes(selectedSubject)) &&
+       selectedHalls.has(card.dataset.hall);
+   });
+ }
+ function applyFilters(resetPage){
+   const matches=matchingCards();
+   pageSize=getPageSize();
+   const pageCount=Math.max(1,Math.ceil(matches.length/pageSize));
+   if(resetPage) page=0;
+   page=Math.max(0,Math.min(page,pageCount-1));
+   const first=page*pageSize;
+   const visible=new Set(matches.slice(first,first+pageSize));
+   cards.forEach(card=>{card.hidden=!visible.has(card)});
+   if(teaser){
+     teaser.hidden=!(selectedSubject==='all' && selectedHalls.size===3 &&
+       page===pageCount-1);
+   }
+   status.textContent=(page+1)+' / '+pageCount;
+   prev.disabled=page===0;
+   next.disabled=page>=pageCount-1;
+   hallButtons.forEach(button=>{
+     const hall=button.dataset.hallFilter;
+     button.setAttribute('aria-pressed',String(
+       hall==='all' ? selectedHalls.size===3 : selectedHalls.size===1 && selectedHalls.has(hall)
+     ));
+   });
+   if(grid) grid.setAttribute('aria-label','Festival speakers, page '+(page+1)+' of '+pageCount);
+ }
+ subjectButtons.forEach(button=>button.addEventListener('click',()=>{
+   selectedSubject=button.dataset.filter||'all';
+   selectedHalls=new Set(['things','people','planet']);
+   subjectButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+   applyFilters(true);
+ }));
+ hallButtons.forEach(button=>button.addEventListener('click',()=>{
+   const hall=button.dataset.hallFilter;
+   if(hall==='all'){
+     selectedHalls=new Set(['things','people','planet']);
+   }else if(selectedHalls.size===1 && selectedHalls.has(hall)){
+     selectedHalls=new Set(['things','people','planet']);
+   }else{
+     selectedHalls=new Set([hall]);
+   }
+   applyFilters(true);
+ }));
+ prev.addEventListener('click',()=>{page--;applyFilters(false)});
+ next.addEventListener('click',()=>{page++;applyFilters(false)});
+ grid.addEventListener('touchstart',event=>{
+   if(event.changedTouches && event.changedTouches.length) touchStartX=event.changedTouches[0].clientX;
+ },{passive:true});
+ grid.addEventListener('touchend',event=>{
+   if(touchStartX===null || !event.changedTouches || !event.changedTouches.length) return;
+   const delta=event.changedTouches[0].clientX-touchStartX;
+   touchStartX=null;
+   if(Math.abs(delta)<45) return;
+   const count=Math.max(1,Math.ceil(matchingCards().length/getPageSize()));
+   if(delta<0 && page<count-1){page++;applyFilters(false)}
+   else if(delta>0 && page>0){page--;applyFilters(false)}
+ },{passive:true});
+ window.addEventListener('resize',()=>applyFilters(false),{passive:true});
+ applyFilters(true);
+})();
+</script>
+
+<script id="experience-slider-script">
+(() => {
+  const root = document.querySelector('.experience-slider');
+  if (!root) return;
+  const slides = [...root.querySelectorAll('.experience-slide')];
+  const dots = [...root.querySelectorAll('.experience-slider-dot')];
+  const prev = root.querySelector('.experience-prev');
+  const next = root.querySelector('.experience-next');
+  if (!slides.length || !dots.length) return;
+  let current = 0;
+  let timer = null;
+  const show = (index) => {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide,i) => {
+      slide.classList.toggle('is-active',i===current);
+      slide.setAttribute('aria-hidden',i===current?'false':'true');
+    });
+    dots.forEach((dot,i) => {
+      dot.classList.toggle('is-active',i===current);
+      dot.setAttribute('aria-pressed',i===current?'true':'false');
+    });
+  };
+  const stop = () => { if (timer) window.clearInterval(timer); timer=null; };
+  const start = () => {
+    stop();
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      timer=window.setInterval(()=>show(current+1),3000);
+    }
+  };
+  dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);start();}));
+  prev?.addEventListener('click',()=>{show(current-1);start();});
+  next?.addEventListener('click',()=>{show(current+1);start();});
+  root.addEventListener('mouseenter',stop);
+  root.addEventListener('mouseleave',start);
+  root.addEventListener('focusin',stop);
+  root.addEventListener('focusout',start);
+  show(0);
+  start();
+})();
+</script>
+
+
+<script id="timetable-carousel-controls">
+(() => {
+  const carousel=document.querySelector('[data-timetable-carousel]');
+  if(!carousel) return;
+  const slides=[...carousel.querySelectorAll('.timetable-slide')];
+  const prev=document.querySelector('[data-timetable-prev]');
+  const next=document.querySelector('[data-timetable-next]');
+  if(slides.length<2) return;
+  let current=0;
+  let timer=null;
+  function goTo(index){
+    current=(index+slides.length)%slides.length;
+    carousel.scrollTo({left:slides[current].offsetLeft-carousel.offsetLeft,behavior:'smooth'});
+  }
+  function start(){
+    stop();
+    timer=window.setInterval(()=>goTo(current+1),3000);
+  }
+  function stop(){
+    if(timer!==null){window.clearInterval(timer);timer=null;}
+  }
+  function sync(){
+    const center=carousel.scrollLeft+carousel.clientWidth/2;
+    let nearest=0, distance=Infinity;
+    slides.forEach((slide,i)=>{
+      const midpoint=slide.offsetLeft+slide.offsetWidth/2;
+      const d=Math.abs(midpoint-center);
+      if(d<distance){distance=d;nearest=i;}
+    });
+    current=nearest;
+  }
+  if(prev) prev.addEventListener('click',()=>{goTo(current-1);start()});
+  if(next) next.addEventListener('click',()=>{goTo(current+1);start()});
+  carousel.addEventListener('scroll',sync,{passive:true});
+  carousel.addEventListener('mouseenter',stop);
+  carousel.addEventListener('mouseleave',start);
+  carousel.addEventListener('focusin',stop);
+  carousel.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else start()});
+  let touchTimer=null;
+  carousel.addEventListener('touchstart',()=>{stop();if(touchTimer)clearTimeout(touchTimer)},{passive:true});
+  carousel.addEventListener('touchend',()=>{touchTimer=window.setTimeout(start,3000)},{passive:true});
+  start();
+})();
+</script>
+</body>
+</html>
+
+<style id="hero-brand-pink-and-spacing-v19">
+.hero h1 em{
+  color:#FF538F!important;
+}
+.hero .sub{
+  margin-top:8px!important;
+}
+@media(max-width:700px){
+  .hero .sub{margin-top:6px!important}
+}
+</style>
+
+<style id="experience-compact-highlights-v20">
+.experience .experience-bullets-compact{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:5px!important;
+  margin:14px 0 20px!important;
+  max-width:900px!important;
+}
+.experience .experience-bullets-compact p{
+  margin:0!important;
+  padding:0!important;
+  color:inherit!important;
+  font-family:'Epilogue',Arial,sans-serif!important;
+  font-size:clamp(11px,.92vw,13px)!important;
+  font-weight:400!important;
+  line-height:1.55!important;
+  letter-spacing:normal!important;
+}
+.experience .experience-bullets-compact strong{
+  font-weight:600!important;
+}
+.experience .experience-bullets-compact i{
+  font-style:normal!important;
+  padding:0 7px!important;
+  color:#FF538F!important;
+  font-weight:700!important;
+}
+@media(max-width:700px){
+ .experience .experience-bullets-compact{gap:7px!important;margin:12px 0 16px!important}
+ .experience .experience-bullets-compact p{font-size:11px!important;line-height:1.5!important}
+}
+</style>
+
+<style id="speaker-teaser-black-card-v22">
+.speaker-teaser{
+  background:linear-gradient(#050505,#050505) padding-box,
+    linear-gradient(135deg,#09B2E4 0%,#FF538F 50%,#25AC06 100%) border-box!important;
+  color:#FFFFFF!important;
+}
+.speaker-teaser .teaser-copy strong{
+  color:#F9EFDC!important;
+}
+.speaker-teaser .teaser-copy p{
+  color:#FFFFFF!important;
+}
+</style>
+
+<style id="experience-copy-center-v23">
+.experience .experience-bullets-compact{
+  width:100%!important;
+  max-width:100%!important;
+  align-items:center!important;
+  text-align:center!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+.experience .experience-bullets-compact p{
+  width:100%!important;
+  text-align:center!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+.experience .experience-bullets-compact .experience-separator{
+  display:inline-block!important;
+  padding:0 5px!important;
+}
+</style>
+
+<style id="experience-stars-and-spacing-v24">
+.experience .experience-heading{margin-bottom:8px!important}
+.experience .experience-bullets-compact{margin-top:4px!important;margin-bottom:18px!important}
+.experience .experience-bullets-compact p{line-height:1.5!important}
+.experience .experience-star{
+  display:inline-block!important;
+  font-family:'Epilogue',Arial,sans-serif!important;
+  font-size:1em!important;
+  font-weight:700!important;
+  padding:0 7px!important;
+  vertical-align:baseline!important;
+}
+.experience .experience-star.star-blue{color:#09B2E4!important}
+.experience .experience-star.star-pink{color:#FF538F!important}
+.experience .experience-star.star-green{color:#25AC06!important}
+</style>
+
+<style id="mobile-spacing-refinements-v26">
+@media(max-width:700px){
+  /* Keep the hero headline to two deliberate lines with comfortable side margins. */
+  .hero .wrap{padding-left:16px!important;padding-right:16px!important}
+  .hero h1{
+    width:100%!important;
+    max-width:100%!important;
+    padding:0 2px!important;
+    font-size:clamp(25px,6.15vw,30px)!important;
+    line-height:1.08!important;
+    letter-spacing:-.025em!important;
+    overflow-wrap:normal!important;
+    word-break:normal!important;
+  }
+  .hero-tagline-first{white-space:normal!important}
+  .hero .sub{margin-top:10px!important}
+
+  /* Compact, legible highlights. Keep the Labs description on one line. */
+  .experience .experience-bullets-compact{
+    padding:0 10px!important;
+    margin-top:7px!important;
+    margin-bottom:13px!important;
+    gap:5px!important;
+  }
+  .experience .experience-bullets-compact p{
+    font-size:10.5px!important;
+    line-height:1.45!important;
+  }
+  .experience .experience-bullets-compact .labs-line{
+    white-space:nowrap!important;
+    font-size:9.7px!important;
+    letter-spacing:-.015em!important;
+  }
+  .experience .experience-bullets-compact .cooler-line{
+    white-space:nowrap!important;
+    font-size:10px!important;
+  }
+
+  /* Two-line footer credit, with breathing room between the lines. */
+  .festival-credit .section-label{
+    font-size:12px!important;
+    line-height:1.8!important;
+    letter-spacing:.11em!important;
+    text-align:center!important;
+  }
+}
+</style>
+
+<style id="mobile-nav-partners-lab-v27">
+@media(max-width:700px){
+  /* Keep all four navigation links in one centered row. */
+  nav .navin{justify-content:center!important}
+  nav .navlinks{
+    width:100%!important;
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    justify-content:center!important;
+    align-items:center!important;
+    gap:clamp(8px,2.2vw,15px)!important;
+    text-align:center!important;
+  }
+  nav .navlinks a{
+    display:inline-block!important;
+    white-space:nowrap!important;
+    font-size:clamp(8px,2.45vw,10px)!important;
+    letter-spacing:.06em!important;
+    text-align:center!important;
+  }
+
+  /* Push partner marks lower so Geist is less prominent in the first view. */
+  .festival-partners{
+    padding-top:34px!important;
+    margin-top:24px!important;
+  }
+  .festival-partners .partner-logos{
+    margin-top:10px!important;
+  }
+
+  /* Keep Lab bold and the requested line compact. */
+  .experience .experience-bullets-compact .labs-line strong{
+    font-weight:800!important;
+  }
+}
+</style>
+
+<style id="academic-manifesto-mobile-v28">
+@media(max-width:600px){
+  .only-lectures h2 em{
+    font-size:1.1em!important;
+    line-height:1.05!important;
+    max-width:100%!important;
+    letter-spacing:-.055em!important;
+    margin-top:6px!important;
+  }
+}
+</style>
+
+<style id="carousel-arrow-centering-v29">
+/* Centre arrow glyphs precisely inside both circular carousel controls. */
+.carousel-btn,
+.experience-prev,
+.experience-next{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:0!important;
+  line-height:1!important;
+  text-align:center!important;
+  vertical-align:middle!important;
+}
+</style>
+
+<style id="nav-asterisk-separators-v30">
+/* Brand-colour asterisks separate the four primary navigation links. */
+nav .navlinks a{
+  display:inline-flex!important;
+  align-items:center!important;
+  white-space:nowrap!important;
+}
+nav .navlinks a:not(:last-child)::after{
+  content:"✳";
+  display:inline-block;
+  margin-left:clamp(10px,1.6vw,20px);
+  font-size:.95em;
+  line-height:1;
+  color:#FF538F;
+}
+nav .navlinks a:nth-child(2)::after{color:#09B2E4}
+nav .navlinks a:nth-child(3)::after{color:#25AC06}
+@media(max-width:700px){
+  nav .navlinks{
+    gap:0!important;
+    justify-content:center!important;
+    width:100%!important;
+  }
+  nav .navlinks a{
+    font-size:clamp(8px,2.35vw,10px)!important;
+    padding:7px 0!important;
+  }
+  nav .navlinks a:not(:last-child)::after{
+    margin-left:clamp(7px,2vw,12px)!important;
+    margin-right:clamp(7px,2vw,12px)!important;
+    font-size:1em!important;
+  }
+}
+</style>
+
+<style id="nav-asterisk-mobile-only-v31">
+/* Desktop navigation remains clean; asterisk separators are mobile-only. */
+@media(min-width:701px){
+  nav .navlinks a:not(:last-child)::after{
+    content:none!important;
+    display:none!important;
+  }
+}
+</style>
