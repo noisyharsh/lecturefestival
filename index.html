@@ -9,8 +9,8 @@
 <link rel="icon" type="image/png" sizes="144x144" href="/favicon.png"/>
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"/>
 <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png"/>
-<meta name="description" content="Join Lecture Festival in Bengaluru on 19–20 December 2026 for 36 talks across science, culture and public life."/>
-<title>Lecture Festival™ | 19–20 December 2026, Bengaluru</title>
+<meta name="description" content="Join Lecture Festival in Bengaluru on 11–12 December 2027 for 36 talks across science, culture and public life."/>
+<title>Lecture Festival™ | 11–12 December 2027, Bengaluru</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;600;700;900&amp;display=swap" rel="stylesheet"/>
@@ -154,7 +154,9 @@ nav{
   from{transform:translateX(0)}
   to{transform:translateX(-50%)}
 }
-.marquee:hover .track{animation-play-state:paused}
+.marquee .track{gap:0!important;justify-content:flex-start!important;animation:lectureTicker 28s linear infinite!important;width:max-content!important}
+.marquee .track>span{margin:0!important;padding:0!important}
+.marquee:hover .track{animation-play-state:running!important}
 
 section{padding:115px 0}
 .section-label{
@@ -1827,18 +1829,18 @@ nav{padding-top:18px !important;padding-bottom:18px !important}
 <link rel="canonical" href="https://lecturefestival.com/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Lecture Festival"/>
-<meta property="og:title" content="Lecture Festival™ | 19–20 December 2026, Bengaluru"/>
-<meta property="og:description" content="Join Lecture Festival in Bengaluru on 19–20 December 2026 for 36 talks across science, culture and public life."/>
+<meta property="og:title" content="Lecture Festival™ | 11–12 December 2027, Bengaluru"/>
+<meta property="og:description" content="Join Lecture Festival in Bengaluru on 11–12 December 2027 for 36 talks across science, culture and public life."/>
 <meta property="og:url" content="https://lecturefestival.com/"/>
 <meta property="og:image" content="https://lecturefestival.com/assets/og-lecture-festival.png"/>
 <meta property="og:image:secure_url" content="https://lecturefestival.com/assets/og-lecture-festival.png"/>
 <meta property="og:image:type" content="image/png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="Lecture Festival logo on a warm cream background with the dates 19–20 December 2026 and Jayamahal Palace, Bengaluru."/>
+<meta property="og:image:alt" content="Lecture Festival logo on a warm cream background with the dates 11–12 December 2027 and Jayamahal Palace Grounds, Bengaluru."/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Lecture Festival™ | 19–20 December 2026, Bengaluru"/>
-<meta name="twitter:description" content="Join Lecture Festival in Bengaluru on 19–20 December 2026 for 36 talks across science, culture and public life."/>
+<meta name="twitter:title" content="Lecture Festival™ | 11–12 December 2027, Bengaluru"/>
+<meta name="twitter:description" content="Join Lecture Festival in Bengaluru on 11–12 December 2027 for 36 talks across science, culture and public life."/>
 <meta name="twitter:image" content="https://lecturefestival.com/assets/og-lecture-festival.png"/>
 <style id="speaker-lightbox-styles">
 .speaker-card:not(.speaker-teaser) img{cursor:zoom-in;transition:transform .2s ease}
@@ -2185,6 +2187,9 @@ h1,h2,h3,.headline,.no-panels-section h2,.theme h3 {
   width:100%;height:100%;
   object-fit:cover;
 }
+.experience-slide-pair{display:grid;grid-template-columns:1fr 1fr;gap:5px;background:#050505}
+.experience-slide-pair img{min-width:0}
+@media(max-width:700px){.experience-slide-pair{grid-template-columns:1fr 1fr;gap:3px}}
 .experience-slider-controls{
   display:flex;
   justify-content:center;
@@ -2212,6 +2217,7 @@ h1,h2,h3,.headline,.no-panels-section h2,.theme h3 {
   background:rgba(249,239,220,.35);
   cursor:pointer;
 }
+.experience-slider-dot[hidden]{display:none !important;}
 .experience-slider-dot.is-active{
   background:var(--sprout);
   transform:scale(1.45);
@@ -2227,6 +2233,48 @@ h1,h2,h3,.headline,.no-panels-section h2,.theme h3 {
 }
 @media(prefers-reduced-motion:reduce){
   .experience-slide{transition:none}
+}
+</style>
+<style id="experience-controls-visibility-fix">
+.experience .experience-slider-controls{
+  display:flex!important; visibility:visible!important; opacity:1!important;
+  position:relative!important; z-index:20!important;
+  width:100%!important; min-height:48px!important;
+  justify-content:center!important; align-items:center!important;
+  gap:18px!important; margin:18px auto 0!important;
+}
+.experience .experience-prev,
+.experience .experience-next{
+  display:grid!important; visibility:visible!important; opacity:1!important;
+  flex:0 0 42px!important; width:42px!important; height:42px!important;
+  min-width:42px!important; place-items:center!important;
+  border:1px solid #F9EFDC!important; border-radius:50%!important;
+  background:#171717!important; color:#F9EFDC!important;
+  font-size:22px!important; line-height:1!important; cursor:pointer!important;
+}
+.experience .experience-slider-dots{
+  display:flex!important; visibility:visible!important; opacity:1!important;
+  align-items:center!important; justify-content:center!important;
+  gap:9px!important; min-height:20px!important;
+}
+.experience .experience-slider-dot{
+  display:block!important; visibility:visible!important; opacity:1!important;
+  appearance:none!important; -webkit-appearance:none!important;
+  width:9px!important; height:9px!important; min-width:9px!important;
+  padding:0!important; border:1px solid #F9EFDC!important;
+  border-radius:50%!important; background:rgba(249,239,220,.5)!important;
+  cursor:pointer!important;
+}
+.experience .experience-slider-dot.is-active{
+  background:#B8F05A!important; border-color:#B8F05A!important;
+  transform:scale(1.35)!important;
+}
+.experience .experience-slider-dot[hidden]{display:none!important}
+@media(max-width:700px){
+ .experience .experience-slider-controls{gap:10px!important}
+ .experience .experience-prev,.experience .experience-next{flex-basis:38px!important;width:38px!important;height:38px!important;min-width:38px!important}
+ .experience .experience-slider-dots{gap:6px!important}
+ .experience .experience-slider-dot{width:7px!important;height:7px!important;min-width:7px!important}
 }
 </style>
 
@@ -2481,8 +2529,8 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
       "@type": "Event",
       "@id": "#lecture-festival",
       "name": "Lecture Festival",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
+      "startDate": "2027-12-11",
+      "endDate": "2027-12-12",
       "location": {
         "@type": "Place",
         "name": "Jayamahal Palace Grounds",
@@ -2991,21 +3039,131 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 }
 </style>
 
+
+<style id="experience-second-fold-and-moving-dots">
+/* Place the 2026 experience directly after the landing page, with breathing room below Offlyn. */
+#experience{margin-top:42px!important;padding-top:58px!important}
+#experience .experience-slider{width:min(100%,1180px)}
+#experience .experience-slides{aspect-ratio:16/9}
+#experience .experience-slide img{object-fit:contain;background:#050505}
+#experience .experience-slider-dots{display:flex;align-items:center;justify-content:center;gap:9px}
+#experience .experience-slider-dot{display:block;width:8px;height:8px;min-width:8px;flex:0 0 8px}
+@media(max-width:700px){
+  #experience{margin-top:28px!important;padding-top:42px!important}
+  #experience .experience-slides{aspect-ratio:4/3}
+}
+</style>
+
+<style id="top-ticker-uppercase-only">
+.festival-topbar,.festival-topbar-track,.festival-topbar-track *{
+  text-transform:uppercase!important;
+}
+</style>
+<style id="experience-controls-below-photos">
+.experience-slider{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+.experience .experience-slides{order:1!important;position:relative!important}
+.experience .experience-slider-controls{
+  order:2!important;position:relative!important;inset:auto!important;
+  display:flex!important;visibility:visible!important;opacity:1!important;
+  margin:18px auto 0!important;width:100%!important;min-height:48px!important;
+  justify-content:center!important;align-items:center!important;z-index:5!important;
+}
+</style>
+<style id="carousel-controls-true-below-viewport-and-no-panels-strip">
+.experience-slider{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+.experience-slider>.experience-slides{order:1!important;width:100%!important}
+.experience-slider>.experience-slider-controls{
+  order:2!important;position:relative!important;inset:auto!important;
+  display:flex!important;visibility:visible!important;opacity:1!important;
+  width:100%!important;min-height:52px!important;margin:18px auto 0!important;
+  justify-content:center!important;align-items:center!important;gap:18px!important;
+  z-index:10!important;
+}
+.no-panels-strip{background:#171717;color:#F9EFDC;padding:30px 0;text-align:center}
+.no-panels-strip .wrap{display:flex;justify-content:center;align-items:center;gap:.35em;flex-wrap:wrap}
+.no-panels-strip span,.no-panels-strip strong{font-family:inherit;font-size:clamp(24px,4vw,52px);font-weight:800;letter-spacing:-.04em;line-height:1;text-transform:uppercase}
+.no-panels-strip strong{color:#F29AB7}
+</style>
+<style id="carousel-controls-visible-below-photo-v93">
+.experience .experience-slider-controls{
+ display:flex!important; position:relative!important; visibility:visible!important;
+ opacity:1!important; z-index:30!important; width:100%!important;
+ min-height:54px!important; margin:18px auto 8px!important;
+ align-items:center!important; justify-content:center!important; gap:16px!important;
+ clear:both!important; background:transparent!important;
+}
+.experience .experience-slider-controls button.experience-prev,
+.experience .experience-slider-controls button.experience-next{
+ display:inline-flex!important; visibility:visible!important; opacity:1!important;
+ width:42px!important; height:42px!important; min-width:42px!important;
+ flex:0 0 42px!important; align-items:center!important; justify-content:center!important;
+ border:1px solid #F9EFDC!important; border-radius:50%!important;
+ background:#171717!important; color:#F9EFDC!important; font-size:22px!important;
+ line-height:1!important; padding:0!important; cursor:pointer!important;
+}
+.experience .experience-slider-dots{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:20px!important}
+.experience .experience-slider-dot{display:block!important;visibility:visible!important;opacity:1!important;width:9px!important;height:9px!important;min-width:9px!important;padding:0!important;border:1px solid #F9EFDC!important;border-radius:50%!important;background:rgba(249,239,220,.5)!important}
+.experience .experience-slider-dot.is-active{background:#B8F05A!important;border-color:#B8F05A!important}
+</style>
+<style id="carousel-controls-outside-photo-viewport-v94">
+.experience-slider{display:block!important;overflow:visible!important}
+.experience-slider>.experience-slides{display:block!important;position:relative!important;overflow:hidden!important}
+.experience-slider>.experience-slider-controls{
+ display:flex!important;position:static!important;visibility:visible!important;opacity:1!important;
+ width:100%!important;min-height:54px!important;margin:18px auto 10px!important;
+ clear:both!important;align-items:center!important;justify-content:center!important;gap:18px!important;
+}
+.experience-slider>.experience-slider-controls .experience-prev,
+.experience-slider>.experience-slider-controls .experience-next{
+ display:inline-flex!important;visibility:visible!important;opacity:1!important;
+ position:static!important;inset:auto!important;transform:none!important;
+ width:42px!important;height:42px!important;min-width:42px!important;flex:0 0 42px!important;
+ align-items:center!important;justify-content:center!important;padding:0!important;
+ border:1px solid #F9EFDC!important;border-radius:50%!important;
+ background:#171717!important;color:#F9EFDC!important;font-size:22px!important;line-height:1!important;
+}
+.experience-slider>.experience-slider-controls .experience-slider-dots{
+ display:flex!important;visibility:visible!important;opacity:1!important;
+ align-items:center!important;justify-content:center!important;gap:9px!important;min-height:20px!important;
+}
+.experience-slider>.experience-slider-controls .experience-slider-dot{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:9px!important;height:9px!important;min-width:9px!important;padding:0!important;
+ border:1px solid #F9EFDC!important;border-radius:50%!important;background:rgba(249,239,220,.5)!important;
+}
+.experience-slider>.experience-slider-controls .experience-slider-dot.is-active{background:#B8F05A!important;border-color:#B8F05A!important}
+</style>
+<style id="carousel-controls-visible-v95">
+.experience-slider{display:block!important;overflow:visible!important}
+.experience-slider>.experience-slides{display:block!important;position:relative!important;overflow:hidden!important}
+.experience-slider>.experience-slider-controls{display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;inset:auto!important;z-index:50!important;width:100%!important;min-height:54px!important;margin:18px auto 12px!important;align-items:center!important;justify-content:center!important;gap:18px!important}
+.experience-slider>.experience-slider-controls .experience-prev,.experience-slider>.experience-slider-controls .experience-next{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:static!important;width:42px!important;height:42px!important;min-width:42px!important;flex:0 0 42px!important;align-items:center!important;justify-content:center!important;padding:0!important;border:1px solid #F9EFDC!important;border-radius:50%!important;background:#171717!important;color:#F9EFDC!important;font-size:22px!important;line-height:1!important;cursor:pointer!important}
+.experience-slider>.experience-slider-controls .experience-slider-dots{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:20px!important}
+.experience-slider>.experience-slider-controls .experience-slider-dot{display:block!important;visibility:visible!important;opacity:1!important;width:9px!important;height:9px!important;min-width:9px!important;height:9px!important;padding:0!important;border:1px solid #F9EFDC!important;border-radius:50%!important;background:rgba(249,239,220,.5)!important;cursor:pointer!important}
+.experience-slider>.experience-slider-controls .experience-slider-dot.is-active{background:#B8F05A!important;border-color:#B8F05A!important}
+</style>
+<style id="bottom-ticker-phrase-spacing-v96">
+.marquee .track{gap:clamp(42px,6vw,90px)!important;justify-content:flex-start!important;width:max-content!important;animation:lectureTicker 34s linear infinite!important}
+.marquee .track>span{margin:0!important;padding:0!important;flex:0 0 auto!important}
+.marquee{overflow:hidden!important}
+.marquee:hover .track{animation-play-state:running!important}
+.festival-topbar{overflow:hidden!important}
+.festival-topbar-track{display:flex!important;flex:0 0 auto!important;width:max-content!important;gap:28px!important;animation:festivalTopbarScroll 38s linear infinite!important;white-space:nowrap!important}
+</style>
 </head>
 <body>
 <div class="topbar brand-band" aria-hidden="true"></div>
 <div class="topbar festival-topbar" aria-label="Festival dates, venue and ticket offers">
   <div class="festival-topbar-track">
-    <span>19–20 December 2026</span><i class="sep-blue">✳</i><span>Jayamahal Palace Grounds, Bengaluru</span><i class="sep-pink">✳</i><span>Use code GEEKY for 10% off on Offlyn</span><i class="sep-green">✳</i><span>Student discount available. DM us your ID card on Instagram.</span><i class="sep-pink">✳</i>
-    <span>19–20 December 2026</span><i class="sep-blue">✳</i><span>Jayamahal Palace Grounds, Bengaluru</span><i class="sep-pink">✳</i><span>Use code GEEKY for 10% off on Offlyn</span><i class="sep-green">✳</i><span>Student discount available. DM us your ID card on Instagram.</span><i class="sep-pink">✳</i>
-  </div>
+<span>11–12 December 2027</span><i class="sep-blue">✳</i><span>Jayamahal Palace Grounds, Bengaluru</span><i class="sep-pink">✳</i><span>SUPER EARLY BELIEVER PASSES FOR ONLY ₹1,999 · LIVE UNTIL MID-JAN</span><i class="sep-green">✳</i><span>11–12 December 2027</span><i class="sep-blue">✳</i><span>Jayamahal Palace Grounds, Bengaluru</span><i class="sep-pink">✳</i><span>SUPER EARLY BELIEVER PASSES FOR ONLY ₹1,999 · LIVE UNTIL MID-JAN</span><i class="sep-green">✳</i>
+</div>
 </div>
 <nav>
 <div class="wrap navin">
 <div class="navlinks">
+<a href="#experience">Festival experience</a>
 <a href="#speakers">Speakers</a>
 <a href="#themes">Three halls</a>
-<a href="#experience">Festival experience</a>
 <a href="#about-pov">About</a>
 </div>
 </div>
@@ -3056,7 +3214,7 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 <h1><span class="hero-tagline-first">Imagine Going Back to School</span><br/>But With a <em>Drink in Hand.</em></h1>
 <p class="sub">India's First Festival of Learning Over Drinks</p>
 <div class="meta festival-meta">
-<span>19–20 December 2026</span>
+<span>11–12 December 2027</span>
 <span class="meta-divider" aria-hidden="true">✳</span>
 <span>Jayamahal Palace Grounds, Bengaluru</span>
 </div>
@@ -3074,83 +3232,66 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 </div>
 
 <div class="hero-actions ticket-stack">
-<a class="cta ticket-subscribe ticket-primary ticket-main" href="https://offlyn.life/e/baKbCAn" rel="noopener noreferrer" target="_blank" aria-label="Book on Offlyn">
+<a class="cta ticket-subscribe ticket-primary ticket-main" href="https://offlyn.life/e/lecturefestival2027" rel="noopener noreferrer" target="_blank" aria-label="Book on Offlyn">
   <span class="ticket-book-label">Book on</span><img alt="Offlyn" src="assets/offlyn-logo.png"/>
 </a>
-<div class="ticket-secondary">
-<a class="cta ticket-partner" href="https://www.district.in/events/lecture-festival-curated-by-pint-of-view-dec19-2026-buy-tickets?srsltid=AY6E9636Y_2EpbanhJI0DOtVWBNpZMhFZxYticf0Q98IW4W7cbr1IIDP" rel="noopener noreferrer" target="_blank" aria-label="Book on District"><span class="ticket-book-label">Book on</span><img alt="District" src="assets/district-logo.png"/></a>
-<a class="cta ticket-partner" href="https://in.bookmyshow.com/activities/lecture-festival-curated-by-pint-of-view/eto3317u6a" rel="noopener noreferrer" target="_blank" aria-label="Book on BookMyShow"><span class="ticket-book-label">Book on</span><img alt="BookMyShow" src="assets/bookmyshow-logo.png"/></a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section aria-label="Festival partners" class="festival-partners">
-<div class="wrap">
-<div class="partner-logos">
-<div class="partner-logo">
-<img alt="Geist Brewing Co." src="assets/image-01.png"/>
-<span>Craft Beer Partner</span>
-</div>
-<div class="partner-logo">
-<img alt="Local Ferment Co." src="assets/image-02.png"/>
-<span>Kombucha Partner</span>
-</div>
-</div>
-</div>
-</section>
-<section class="themes" id="themes">
-<div class="wrap">
-<div class="section-head">
-<div>
-<div class="section-label">Three Halls. Three Ways to Explore the World.</div>
-<h2 class="headline">Three <em>halls.</em></h2>
-<p>36 lectures. Three halls. One weekend.</p>
-</div>
-</div>
-<div class="theme-grid">
-<article class="theme things">
-<span class="theme-num">ALL ABOUT SCIENCES.</span>
-<div>
-<h3>Things</h3>
-<p>How the world works.</p>
-<div class="tags">
-<span>Physics</span><span>Biology</span><span>AI</span>
-<span>Space</span><span>Engineering</span>
-</div>
-</div>
-</article>
-<article class="theme people">
-<span class="theme-num">ALL ABOUT ARTS.</span>
-<div>
-<h3>People</h3>
-<p>How we think, create and remember.</p>
-<div class="tags">
-<span>Sociology</span><span>Economics</span><span>Data</span>
-<span>History</span><span>Music</span>
-</div>
-</div>
-</article>
-<article class="theme planet">
-<span class="theme-num">ALL ABOUT POLICY &amp; WILDLIFE.</span>
-<div>
-<h3>Planet</h3>
-<p>How we live together.</p>
-<div class="tags">
-<span>Climate</span><span>Wildlife</span><span>Ecology</span>
-<span>General Knowledge</span>
-</div>
-</div>
-</article>
 </div>
 </div>
 </section>
 
+<section class="experience" id="experience">
+<div class="wrap">
+  <div class="experience-heading">
+    <div class="section-label">The Festival Experience 2026</div>
+    <h2 class="headline">School, <span class="pink">on our own terms.</span></h2>
+  </div>
+  <div class="experience-bullets-compact" aria-label="Festival experience highlights">
+    <p><span class="experience-star star-blue">✳</span> Bells ring after every lecture <span class="experience-star star-pink">✳</span> The food court is called the <strong>Canteen</strong>.</p>
+    <p><span class="experience-star star-green">✳</span> <span class="labs-line"><strong>Lab</strong> is where deep-tech startups and tinkerers showcase their work.</span><br/><span class="experience-star star-blue">✳</span> <span class="cooler-line">Alongside the water cooler, we have the <strong>beer cooler</strong>.</span></p>
+  </div>
+  <div class="experience-slider" aria-label="Festival experience gallery">
+  <div class="experience-slides">
+<div class="experience-slide is-active" aria-hidden="false"><img src="assets/festival-experience-new-13.webp" alt="Lecture Festival 2026 event photograph" loading="eager"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-10.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-02.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-11.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-04.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-09.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-06.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-07.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-03.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-new-05.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+
+
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-01.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-02.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-03.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-04.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-05.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-06.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-07.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-08.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-09.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-10.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-11.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+<div class="experience-slide" aria-hidden="true"><img src="assets/festival-experience-extra-12.webp" alt="Lecture Festival 2026 event photograph" loading="lazy"/></div>
+
+
+
+</div>
+<div class="experience-slider-controls">
+  <button type="button" class="experience-prev" aria-label="Previous image">←</button>
+  <div class="experience-slider-dots" aria-label="Gallery images"><button type="button" class="experience-slider-dot is-active" data-dot-index="0" aria-label="Show image 1" aria-pressed="true"></button><button type="button" class="experience-slider-dot" data-dot-index="1" aria-label="Show image 2" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="2" aria-label="Show image 3" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="3" aria-label="Show image 4" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="4" aria-label="Show image 5" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="5" aria-label="Show image 6" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="6" aria-label="Show image 7" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="7" aria-label="Show image 8" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="8" aria-label="Show image 9" aria-pressed="false"></button><button type="button" class="experience-slider-dot" data-dot-index="9" aria-label="Show image 10" aria-pressed="false"></button></div>
+  <button type="button" class="experience-next" aria-label="Next image">→</button>
+</div>
+</div>
+</div>
+</section>
 
 <section class="speakers-section" id="speakers">
 <div class="wrap">
-<div class="section-head speakers-heading"><h2 class="headline">Meet the <em>speakers</em></h2></div>
+<div class="section-head speakers-heading"><h2 class="headline">2026 <em>Speakers.</em></h2></div>
 <div class="hall-dot-filters" role="group" aria-label="Filter speakers by hall">
   <button class="hall-dot hall-dot-all" type="button" data-hall-filter="all" aria-label="Show all halls" aria-pressed="true" title="All halls"><img src="assets/festival-icon-1.svg" alt="Lecture Festival logo"/></button>
   <button class="hall-dot hall-dot-things" type="button" data-hall-filter="things" aria-label="Things" aria-pressed="true" title="Things"></button>
@@ -3212,10 +3353,62 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 </div>
 </section>
 
+
+
+<section class="themes" id="themes">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="section-label">Three Halls. Three Ways to Explore the World.</div>
+<h2 class="headline">Three <em>halls.</em></h2>
+<p>36 lectures. Three halls. One weekend.</p>
+</div>
+</div>
+<div class="theme-grid">
+<article class="theme things">
+<span class="theme-num">ALL ABOUT SCIENCES.</span>
+<div>
+<h3>Things</h3>
+<p>How the world works.</p>
+<div class="tags">
+<span>Physics</span><span>Biology</span><span>AI</span>
+<span>Space</span><span>Engineering</span>
+</div>
+</div>
+</article>
+<article class="theme people">
+<span class="theme-num">ALL ABOUT ARTS.</span>
+<div>
+<h3>People</h3>
+<p>How we think, create and remember.</p>
+<div class="tags">
+<span>Sociology</span><span>Economics</span><span>Data</span>
+<span>History</span><span>Music</span>
+</div>
+</div>
+</article>
+<article class="theme planet">
+<span class="theme-num">ALL ABOUT POLICY &amp; WILDLIFE.</span>
+<div>
+<h3>Planet</h3>
+<p>How we live together.</p>
+<div class="tags">
+<span>Climate</span><span>Wildlife</span><span>Ecology</span>
+<span>General Knowledge</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+
+
+
 <section class="timetable-section" id="time-table" aria-labelledby="time-table-title">
   <div class="wrap">
     <div class="section-head timetable-heading">
-      <h2 class="headline" id="time-table-title">Time-table</h2>
+      <h2 class="headline" id="time-table-title">2026 <em>Time-table.</em></h2>
       <p><em>Each talk has one hour of lecture, followed by an hour of discussion. Use the discussion hour to explore talks in other halls.</em></p>
     </div>
     <div class="timetable-carousel-wrap">
@@ -3242,74 +3435,16 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 
 
 
+
+
+
 <section class="no-panels-section">
 <div class="wrap">
 <div class="section-label">Lecture Festival™</div>
 <h2>No Panels!<br/><em>Only Lectures.</em></h2>
 </div>
 </section>
-<section class="experience" id="experience">
-<div class="wrap">
-  <div class="experience-heading">
-    <div class="section-label">The Festival Experience</div>
-    <h2 class="headline">School, <span class="pink">on our own terms.</span></h2>
-  </div>
-  <div class="experience-bullets-compact" aria-label="Festival experience highlights">
-    <p><span class="experience-star star-blue">✳</span> Bells ring after every lecture <span class="experience-star star-pink">✳</span> The food court is called the <strong>Canteen</strong>.</p>
-    <p><span class="experience-star star-green">✳</span> <span class="labs-line"><strong>Lab</strong> is where deep-tech startups and tinkerers showcase their work.</span><br/><span class="experience-star star-blue">✳</span> <span class="cooler-line">Alongside the water cooler, we have the <strong>beer cooler</strong>.</span></p>
-  </div>
-  <div class="experience-slider" aria-label="Festival experience gallery">
-  <div class="experience-slides">
-    <div class="experience-slide is-active" aria-hidden="false">
-      <img src="assets/festival-experience-07.jpg" alt="Lecture Festival experience render 7" loading="eager"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-08.jpg" alt="Lecture Festival experience render 8" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-01.jpg" alt="Lecture Festival experience render 1" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-02.jpg" alt="Lecture Festival experience render 2" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-03.jpg" alt="Lecture Festival experience render 3" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-04.jpg" alt="Lecture Festival experience render 4" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-05.jpg" alt="Lecture Festival experience render 5" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-06.jpg" alt="Lecture Festival experience render 6" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-09.jpg" alt="Lecture Festival experience render 9" loading="lazy"/>
-    </div>
-    <div class="experience-slide" aria-hidden="true">
-      <img src="assets/festival-experience-10.jpg" alt="Lecture Festival experience render 10" loading="lazy"/>
-    </div>
-  </div>
-  <div class="experience-slider-controls">
-    <button type="button" class="experience-prev" aria-label="Previous image">←</button>
-    <div class="experience-slider-dots" aria-label="Choose gallery image">
-      <button type="button" class="experience-slider-dot is-active" data-slide="0" aria-label="Show image 1" aria-pressed="true"></button>
-      <button type="button" class="experience-slider-dot" data-slide="1" aria-label="Show image 2" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="2" aria-label="Show image 3" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="3" aria-label="Show image 4" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="4" aria-label="Show image 5" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="5" aria-label="Show image 6" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="6" aria-label="Show image 7" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="7" aria-label="Show image 8" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="8" aria-label="Show image 9" aria-pressed="false"></button>
-      <button type="button" class="experience-slider-dot" data-slide="9" aria-label="Show image 10" aria-pressed="false"></button>
-    </div>
-    <button type="button" class="experience-next" aria-label="Next image">→</button>
-  </div>
-</div>
-</div>
-</section>
+
 <section>
 <div class="wrap">
 <div class="stats">
@@ -3379,17 +3514,14 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 
 <section class="tickets" id="tickets">
 <div class="wrap">
-<div class="section-label">19–20 December 2026 · Jayamahal Palace Grounds, Bengaluru</div>
+<div class="section-label">11–12 December 2027 · Jayamahal Palace Grounds, Bengaluru</div>
 <h2>Tickets <em>Are Live.</em></h2>
 <p>Book your passes for two days of ideas, conversations and learning.</p>
 <div class="ticket-options ticket-stack">
-<a class="cta ticket-subscribe ticket-primary ticket-main" href="https://offlyn.life/e/baKbCAn" rel="noopener noreferrer" target="_blank" aria-label="Book on Offlyn">
+<a class="cta ticket-subscribe ticket-primary ticket-main" href="https://offlyn.life/e/lecturefestival2027" rel="noopener noreferrer" target="_blank" aria-label="Book on Offlyn">
   <span class="ticket-book-label">Book on</span><img alt="Offlyn" src="assets/offlyn-logo.png"/>
 </a>
-<div class="ticket-secondary">
-<a class="cta ticket-partner" href="https://www.district.in/events/lecture-festival-curated-by-pint-of-view-dec19-2026-buy-tickets?srsltid=AY6E9636Y_2EpbanhJI0DOtVWBNpZMhFZxYticf0Q98IW4W7cbr1IIDP" rel="noopener noreferrer" target="_blank" aria-label="Book on District"><span class="ticket-book-label">Book on</span><img alt="District" src="assets/district-logo.png"/></a>
-<a class="cta ticket-partner" href="https://in.bookmyshow.com/activities/lecture-festival-curated-by-pint-of-view/eto3317u6a" rel="noopener noreferrer" target="_blank" aria-label="Book on BookMyShow"><span class="ticket-book-label">Book on</span><img alt="BookMyShow" src="assets/bookmyshow-logo.png"/></a>
-</div>
+
 </div>
 </div>
 </section>
@@ -3616,38 +3748,62 @@ nav{top:34px!important;padding:12px 0!important;z-index:19!important}
 (() => {
   const root = document.querySelector('.experience-slider');
   if (!root) return;
-  const slides = [...root.querySelectorAll('.experience-slide')];
-  const dots = [...root.querySelectorAll('.experience-slider-dot')];
-  const prev = root.querySelector('.experience-prev');
-  const next = root.querySelector('.experience-next');
+  const track = root.querySelector('.experience-slides');
+  let slides = [...root.querySelectorAll('.experience-slide')];
+  const dots = [...document.querySelectorAll('.experience-slider-dot')];
+  const prev = document.querySelector('.experience-prev');
+  const next = document.querySelector('.experience-next');
   if (!slides.length || !dots.length) return;
+  // Alternate the four clearly night/evening photographs with daytime photographs.
+  const nightNames = ['festival-experience-new-13.webp','festival-experience-new-11.webp','festival-experience-extra-11.webp','festival-experience-extra-12.webp'];
+  const nightSlides = slides.filter(slide => nightNames.some(name => slide.querySelector('img')?.src.endsWith(name)));
+  const daySlides = slides.filter(slide => !nightSlides.includes(slide));
+  const orderedSlides = [];
+  const nightFirst = true;
+  for (let i = 0; i < Math.max(nightSlides.length, daySlides.length); i++) {
+    if (nightFirst && nightSlides[i]) orderedSlides.push(nightSlides[i]);
+    if (daySlides[i]) orderedSlides.push(daySlides[i]);
+    if (!nightFirst && nightSlides[i]) orderedSlides.push(nightSlides[i]);
+  }
+  orderedSlides.forEach(slide => track.appendChild(slide));
+  slides = orderedSlides;
   let current = 0;
   let timer = null;
-  const show = (index) => {
-    current = (index + slides.length) % slides.length;
-    slides.forEach((slide,i) => {
-      slide.classList.toggle('is-active',i===current);
-      slide.setAttribute('aria-hidden',i===current?'false':'true');
-    });
-    dots.forEach((dot,i) => {
-      dot.classList.toggle('is-active',i===current);
-      dot.setAttribute('aria-pressed',i===current?'true':'false');
+  const renderDots = () => {
+    const windowStart = Math.max(0, Math.min(current - 4, slides.length - dots.length));
+    dots.forEach((dot, i) => {
+      const slideIndex = windowStart + i;
+      dot.hidden = slideIndex >= slides.length;
+      dot.dataset.slide = slideIndex;
+      dot.setAttribute('aria-label', `Show image ${slideIndex + 1}`);
+      dot.classList.toggle('is-active', slideIndex === current);
+      dot.setAttribute('aria-pressed', slideIndex === current ? 'true' : 'false');
     });
   };
-  const stop = () => { if (timer) window.clearInterval(timer); timer=null; };
+  const show = (index) => {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('is-active', i === current);
+      slide.setAttribute('aria-hidden', i === current ? 'false' : 'true');
+    });
+    renderDots();
+  };
+  const stop = () => { if (timer) window.clearInterval(timer); timer = null; };
   const start = () => {
     stop();
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      timer=window.setInterval(()=>show(current+1),3000);
+      timer = window.setInterval(() => show(current + 1), 3000);
     }
   };
-  dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);start();}));
-  prev?.addEventListener('click',()=>{show(current-1);start();});
-  next?.addEventListener('click',()=>{show(current+1);start();});
-  root.addEventListener('mouseenter',stop);
-  root.addEventListener('mouseleave',start);
-  root.addEventListener('focusin',stop);
-  root.addEventListener('focusout',start);
+  dots.forEach(dot => dot.addEventListener('click', () => {
+    if (!dot.hidden) { show(Number(dot.dataset.slide)); start(); }
+  }));
+  prev?.addEventListener('click', () => { show(current - 1); start(); });
+  next?.addEventListener('click', () => { show(current + 1); start(); });
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', start);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', start);
   show(0);
   start();
 })();
